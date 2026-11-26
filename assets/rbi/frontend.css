@@ -156,7 +156,7 @@ input[type=button].reset:hover,input[type=button].reset:active{color:#f88}
 .canBreak{white-space:normal;overflow-wrap:break-word;word-break:break-all}
 .flexrow{display:flex;flex-direction:row}
 .flexin{margin-{FE_Align}:-1px;margin-{FE_Align_Reverse}:1px;width:auto;flex-grow:1}
-.comCat::before,.showlink::before,.shownlink::before,.unshownlink::before{filter:invert(17%) sepia(41%) saturate(1027%) hue-rotate(23deg) brightness(99%) contrast(101%)}
+.auxbl,.comCat::before,.showlink::before,.shownlink::before,.unshownlink::before{filter:invert(17%) sepia(41%) saturate(1027%) hue-rotate(23deg) brightness(99%) contrast(101%)}
 .capitalize{text-transform:capitalize}
 input[type=checkbox],input[type=radio]{accent-color:#009}
 .clockBlock{display:inline-block;width:16px;height:16px;transition:none}
@@ -184,7 +184,7 @@ input[type=hidden],script{display:none}
 @keyframes fmDeleteAnim{0%{opacity:1}100%{filter:brightness(0);opacity:0;display:none}}
 .fmDelete{transform-origin:top;animation:fmDeleteAnim .5s cubic-bezier(0,0,.1,1);animation-iteration-count:1;animation-fill-mode:forwards}
 .smicon{display:inline-block;background-repeat:no-repeat;position:relative;top:1px;width:12px;height:12px}
-.smicon.red{filter:invert(12%) sepia(86%) saturate(7400%) hue-rotate(2deg) brightness(109%) contrast(114%)}
+.auxrd,.smicon.red{filter:invert(12%) sepia(86%) saturate(7400%) hue-rotate(2deg) brightness(109%) contrast(114%)}
 .smicon.delete{background-image:url(data:image/svg+xml;base64,{Base64Encode}{Asset:delete.svg}{/Base64Encode})}
 .smicon.duplicate{background-image:url(data:image/svg+xml;base64,{Base64Encode}{Asset:duplicate.svg}{/Base64Encode})}
 .smicontxt{padding:0 1px 0 1px}
@@ -193,3 +193,4 @@ input.clpbrdbtn{padding-{FE_Align}:21px;background-position:top 1px {FE_Align} 4
 input[type=checkbox],input[type=checkbox]:active,input[type=checkbox]:hover,input[type=radio],input[type=radio]:active,input[type=radio]:hover{width:13px;height:13px;padding:0}
 .duo>.duo:hover>.h1.canHighlight,.duo>.duo:has(+.h1f.canHighlight:hover)>.h1.canHighlight,.quad>.h1.canHighlight:hover,.quad>.h1.canHighlight:hover+.h1.canHighlight,.quad>.h1.canHighlight:hover+.h1.canHighlight+.h1.canHighlight,.quad>.h1.canHighlight:has(+.h1.canHighlight:hover,+.h1.canHighlight+.h1.canHighlight:hover,+.h1.canHighlight+.h1.canHighlight+.h1f.canHighlight:hover,+.h1.canHighlight+.h1f.canHighlight:hover,+.h1f.canHighlight:hover){background-color:#adf}
 .duo>.duo:hover+.h1f.canHighlight,.duo>.h1f.canHighlight:hover,.quad>.h1f.canHighlight:hover,.quad>.h1.canHighlight:hover+.h1f.canHighlight,.quad>.h1.canHighlight:hover+.h1.canHighlight+.h1f.canHighlight,.quad>.h1.canHighlight:hover+.h1.canHighlight+.h1.canHighlight+.h1f.canHighlight{background:linear-gradient({90deg},#adf,#6af)}
+.auxgn{filter:invert(31%) sepia(96%) saturate(1280%) hue-rotate(92deg) brightness(99%) contrast(107%)}

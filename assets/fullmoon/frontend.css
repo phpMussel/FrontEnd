@@ -149,7 +149,7 @@ input[type=button].reset:hover,input[type=button].reset:active{color:#fcefcf}
 .canBreak{white-space:normal;overflow-wrap:break-word;word-break:break-all}
 .flexrow{display:flex;flex-direction:row}
 .flexin{margin-{FE_Align}:-1px;margin-{FE_Align_Reverse}:1px;width:auto;flex-grow:1}
-.navicon,.comCat::before,.showlink::before,.shownlink::before,.unshownlink::before{display:inline-block;background-repeat:no-repeat;filter:invert(79%) sepia(28%) saturate(328%) hue-rotate(13deg) brightness(90%) contrast(89%);position:relative;top:1px;width:16px;height:16px}
+.navicon,.auxbl,.comCat::before,.showlink::before,.shownlink::before,.unshownlink::before{display:inline-block;background-repeat:no-repeat;filter:invert(79%) sepia(28%) saturate(328%) hue-rotate(13deg) brightness(90%) contrast(89%);position:relative;top:1px;width:16px;height:16px}
 a:hover>.navicon,a:active>.navicon,a:focus>.navicon,.navicon[onclick]:hover,.navicon[onclick]:active,.navicon[onclick]:focus{filter:invert(93%) sepia(7%) saturate(1611%) hue-rotate(-15deg) brightness(105%) contrast(103%)}
 nav a .navicon{position:relative;top:-1px}
 .capitalize{text-transform:capitalize}
@@ -178,7 +178,7 @@ input[type=checkbox],input[type=radio]{accent-color:#cca}
 @keyframes fmDeleteAnim{0%{opacity:1}100%{filter:brightness(0);opacity:0;display:none}}
 .fmDelete{transform-origin:top;animation:fmDeleteAnim .5s cubic-bezier(0,0,.1,1);animation-iteration-count:1;animation-fill-mode:forwards}
 .smicon{display:inline-block;background-repeat:no-repeat;position:relative;top:1px;width:12px;height:12px}
-.smicon.red{filter:invert(90%) sepia(63%) saturate(4751%) hue-rotate(-59deg) brightness(96%) contrast(87%)}
+.auxrd,.smicon.red{filter:invert(90%) sepia(63%) saturate(4751%) hue-rotate(-59deg) brightness(96%) contrast(87%)}
 .smicon.delete{background-image:url(data:image/svg+xml;base64,{Base64Encode}{Asset:delete.svg}{/Base64Encode})}
 .smicon.duplicate{background-image:url(data:image/svg+xml;base64,{Base64Encode}{Asset:duplicate.svg}{/Base64Encode})}
 .smicontxt{padding:0 1px 0 1px}
@@ -187,3 +187,4 @@ input.clpbrdbtn{padding-{FE_Align}:21px;background-position:top 1px {FE_Align} 4
 input[type=checkbox],input[type=checkbox]:active,input[type=checkbox]:hover,input[type=radio],input[type=radio]:active,input[type=radio]:hover{width:13px;height:13px;padding:0}
 .duo>.duo:hover>.h1.canHighlight,.duo>.duo:has(+.h1f.canHighlight:hover)>.h1.canHighlight,.quad>.h1.canHighlight:hover,.quad>.h1.canHighlight:hover+.h1.canHighlight,.quad>.h1.canHighlight:hover+.h1.canHighlight+.h1.canHighlight,.quad>.h1.canHighlight:has(+.h1.canHighlight:hover,+.h1.canHighlight+.h1.canHighlight:hover,+.h1.canHighlight+.h1.canHighlight+.h1f.canHighlight:hover,+.h1.canHighlight+.h1f.canHighlight:hover,+.h1f.canHighlight:hover){background-color:rgba(92,89,120,.5)}
 .duo>.duo:hover+.h1f.canHighlight,.duo>.h1f.canHighlight:hover,.quad>.h1f.canHighlight:hover,.quad>.h1.canHighlight:hover+.h1f.canHighlight,.quad>.h1.canHighlight:hover+.h1.canHighlight+.h1f.canHighlight,.quad>.h1.canHighlight:hover+.h1.canHighlight+.h1.canHighlight+.h1f.canHighlight{background:linear-gradient({90deg},rgba(92,89,120,.5),#446)}
+.auxgn{filter:invert(91%) sepia(88%) saturate(358%) hue-rotate(26deg) brightness(89%) contrast(94%)}
