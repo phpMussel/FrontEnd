@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: English language data (last modified: 2026.11.13).
+# This file: English language data (last modified: 2026.11.27).
 ##/
 
 Glossary: !lazy
@@ -94,6 +94,8 @@ config:
  files_filetype_blacklist: "Blacklist:"
  files_filetype_greylist: "Greylist:"
  files_filetype_whitelist: "Whitelist:"
+ files_max_decompressed_entry_size: "Maximum size that any single piece of content extracted from a PDF document or an OLE compound file (such as a legacy Microsoft Office document) may be decompressed or decoded to when phpMussel scans the contents of those files. Content which would exceed this size is cut off at this size. Default = 32MB. A value of zero or less restores the default (there is deliberately no setting for "no limit", because that would leave phpMussel exposed to decompression bombs). This value shouldn't be more than the total size limit."
+ files_max_decompressed_total_size: "Maximum combined size that all of the content extracted from a single PDF document or OLE compound file (such as a legacy Microsoft Office document) may be decompressed or decoded to when phpMussel scans the contents of that file. Once this size is reached, any further content isn't extracted. Default = 128MB. A value of zero or less restores the default. This directive exists to stop a small file from using up excessive memory when decoded. PDF documents are additionally limited according to the memory that PHP has available."
  files_max_files_in_archives: "Maximum number of files to scan from within archives before aborting the scan. Default = 0 (no maximum)."
  files_max_recursion: "Maximum recursion depth limit for archives. Default = 3."
  files_only_allow_images: "When set to true, any files encountered by the scanner which aren't images will be flagged immediately, without being scanned. This may help reduce the time needed to complete a scan in some cases. Set to false by default."
