@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: Front-end handler (last modified: 2026.09.05).
+ * This file: Front-end handler (last modified: 2026.12.01).
  */
 
 namespace phpMussel\FrontEnd;
@@ -466,7 +466,7 @@ class FrontEnd
                             ($TwoFactorMessage = $this->Loader->L10N->getString('msg_template_2fa')) &&
                             ($TwoFactorSubject = $this->Loader->L10N->getString('msg_subject_2fa'))
                         ) {
-                            if ($this->Loader->Events->assigned('sendEmail')) {
+                            if ($this->Loader->Events->assigned('sendMail')) {
                                 $TwoFactorState = ['Number' => $this->twoFactorNumber()];
                                 $TwoFactorState['Hash'] = \password_hash($TwoFactorState['Number'], $this->DefaultAlgo);
                                 $this->Loader->Cache->setEntry('TwoFactorState:' . $Cookie, '0' . $TwoFactorState['Hash'], self::TWO_FACTOR_TTL);
