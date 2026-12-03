@@ -260,7 +260,7 @@ __*Why "v3.0.0" instead of "v1.0.0?"*__ Prior to phpMussel v3, the "phpMussel Co
 - [2026.09.10]: Very slightly adjusted the spacing between some fields at the configuration page.
 - [2026.11.08]: Added PHP 8.6 to workflows.
 
-### In development (v3.9.0)
+### v3.9.0
 
 #### Bugs fixed.
 - [2026.11.26]: The footer clock's colour filter CSS had disappeared (I assume I must've accidentally deleted it during an earlier CSS update); I've now restored it.
