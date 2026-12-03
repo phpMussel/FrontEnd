@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: German language data (last modified: 2026.10.02).
+# This file: German language data (last modified: 2026.12.03).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -98,6 +98,8 @@ config:
  files_filetype_blacklist: "Blacklist:"
  files_filetype_greylist: "Greylist:"
  files_filetype_whitelist: "Whitelist:"
+ files_max_decompressed_entry_size: "Maximale Größe auf die ein einzelnes Inhaltselement entpackt oder decodiert werden darf, wenn phpMussel komprimierte Dateien (GZ, BZ, LZF) sowie die Inhalte von PDF-Dokumenten und OLE-Verbunddateien (wie etwa ältere Microsoft Office-Dokumente) untersucht. Inhalte die diese Größe überschreiten würden werden bei dieser Größe abgeschnitten. Standardeinstellung = 32MB. Ein Wert von null oder weniger stellt den Standardwert wieder her (es gibt bewusst keine Einstellung für „kein Limit“, da phpMussel dadurch anfällig für sogenannte Dekompressionsbomben wäre). Der Scanvorgang benötigt ein Vielfaches des Arbeitsspeichers der für die zu scannenden Daten selbst erforderlich ist, daher sollte dieser Wert, ähnlich wie bei der Direktive scannable_threshold, nicht mehr als etwa ein Fünftel des PHP zugewiesenen Arbeitsspeichers betragen (phpMussel reduziert das Limit bei Bedarf automatisch, falls PHP nur über wenig Arbeitsspeicher verfügt). Dieser Wert sollte nicht größer als das Gesamtgrößenlimit sein."
+ files_max_decompressed_total_size: "Maximale Gesamtgröße die sämtliche aus einem einzelnen PDF-Dokument oder einer OLE-Verbunddatei (etwa einem älteren Microsoft Office-Dokument) extrahierten Inhalte nach der Dekomprimierung oder Dekodierung erreichen dürfen, wenn phpMussel den Inhalt dieser Datei untersucht. Sobald diese Größe erreicht ist, werden keine weiteren Inhalte mehr extrahiert. Standardeinstellung = 128MB. Ein Wert von null oder weniger stellt den Standardwert wieder her. Diese Richtlinie dient dazu zu verhindern, dass eine kleine Datei bei der Dekodierung übermäßig viel Arbeitsspeicher beansprucht. Zudem sind PDF-Dokumente durch den für PHP verfügbaren Arbeitsspeicher begrenzt."
  files_max_files_in_archives: "Maximale Anzahl Dateien, die aus Archiven gescannt werden sollen, bevor der Scan abgebrochen wird. Standardwert = 0 (kein Maximum)."
  files_max_recursion: "Maximale Grenze der Rekursionstiefe von Archiven. Standardwert = 3."
  files_only_allow_images: "Wenn auf true gesetzt, alle vom Scanner gefundenen Dateien die keine Bilder sind, werden sofort markiert, ohne gescannt zu werden. Dies kann in einigen Fällen hilfreich sein für die Durchführung eines Scans erforderliche Zeit zu verkürzen. Standardmäßig auf false gesetzt."

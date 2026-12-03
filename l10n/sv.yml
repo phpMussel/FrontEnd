@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Swedish language data (last modified: 2026.11.13).
+# This file: Swedish language data (last modified: 2026.12.03).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -97,6 +97,8 @@ config:
  files_filetype_blacklist: "Svartlista:"
  files_filetype_greylist: "Grålista:"
  files_filetype_whitelist: "Vitlista:"
+ files_max_decompressed_entry_size: "Maximal storlek som en enskild innehållsenhet får uppgå till efter uppackning eller avkodning när phpMussel skannar komprimerade filer (GZ, BZ, LZF) samt innehållet i PDF-dokument och OLE-sammansatta filer (såsom äldre Microsoft Office-dokument). Innehåll som skulle överskrida denna storlek kapas vid denna storlek. Standard = 32MB. Ett värde på noll eller lägre återställer standardinställningen (det finns avsiktligt ingen inställning för "ingen gräns", eftersom det skulle göra phpMussel sårbart för dekomprimeringsbomber). Skanning kräver flera gånger så mycket minne som den data som skannas, därför bör detta värde, precis som direktivet scannable_threshold, inte överstiga ungefär en femtedel av det minne som allokerats till PHP (phpMussel sänker själv gränsen om PHP har begränsat med tillgängligt minne). Detta värde bör inte vara större än den totala storleksgränsen."
+ files_max_decompressed_total_size: "Den maximala sammanlagda storlek som allt innehåll, utvunnet ur ett enskilt PDF-dokument eller en OLE-sammansatt fil (såsom ett äldre Microsoft Office-dokument), kan uppgå till efter uppackning eller avkodning när phpMussel skannar innehållet i filen. När denna storlek har uppnåtts extraheras inget ytterligare innehåll. Standard = 128MB. Ett värde på noll eller lägre återställer standardinställningen. Detta direktiv finns till för att förhindra att en liten fil förbrukar en orimlig mängd minne när den avkodas. PDF-dokument begränsas dessutom av det minne som finns tillgängligt för PHP."
  files_max_files_in_archives: "Maximalt antal filer att skanna inifrån arkiv innan avbryta skanningen. Standard = 0 (inget max)."
  files_max_recursion: "Maximal rekursionsdjupgräns för arkiv. Standard = 3."
  files_only_allow_images: "När den är true, alla icke-bildfiler som skannern stöter på kommer att markeras omedelbart utan att skannas. Detta kan hjälpa till att minska den tid som krävs för att slutföra en skanning i vissa fall. Ställ in som false som standard."

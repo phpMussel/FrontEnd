@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Latvian language data (last modified: 2026.11.13).
+# This file: Latvian language data (last modified: 2026.12.03).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -97,6 +97,8 @@ config:
  files_filetype_blacklist: "Melnais saraksts:"
  files_filetype_greylist: "Pelēkais saraksts:"
  files_filetype_whitelist: "Baltais saraksts:"
+ files_max_decompressed_entry_size: "Maksimālais izmērs, kādu var sasniegt atsevišķs satura elements pēc atspiešanas vai atkodēšanas, kad phpMussel skenē saspiestus failus (GZ, BZ, LZF), kā arī PDF dokumentu un OLE salikto failu (piemēram, vecāka formāta Microsoft Office dokumentu) saturu. Saturs, kas pārsniegtu šo izmēru, tiek nogriezts pie šī izmēra. Noklusējuma = 32MB. Vērtība nulle vai mazāka atjauno noklusējuma iestatījumu (apzināti nav paredzēts iestatījums “bez ierobežojuma”, jo tādā gadījumā phpMussel kļūtu neaizsargāts pret dekompresijas bumbām). Skenēšanas process patērē vairākas reizes vairāk atmiņas nekā paši skenējamie dati, tāpēc, līdzīgi kā scannable_threshold direktīvas gadījumā, šī vērtība nedrīkstētu pārsniegt aptuveni vienu piekto daļu no PHP piešķirtās atmiņas (phpMussel automātiski samazina šo ierobežojumu, ja PHP ir pieejams maz atmiņas). Šī vērtība nedrīkst pārsniegt kopējā lieluma ierobežojumu."
+ files_max_decompressed_total_size: "Maksimālais kopējais izmērs, kādu var sasniegt viss saturs, kas tiek izgūts no viena PDF dokumenta vai OLE saliktā faila (piemēram, vecāka formāta Microsoft Office dokumenta), to atspiežot vai atkodējot brīdī, kad phpMussel skenē šī faila saturu. Kad šis izmērs ir sasniegts, turpmāks saturs netiek izgūts. Noklusējuma = 128MB. Vērtība, kas ir nulle vai mazāka, atjauno noklusējuma iestatījumu. Šī direktīva pastāv, lai novērstu situāciju, kurā neliels fails atkodēšanas laikā patērē pārmērīgi daudz atmiņas. PDF dokumentus papildus ierobežo PHP pieejamais atmiņas apjoms."
  files_max_files_in_archives: "Maksimālais skenējamo failu skaits arhīvos pirms skenēšanas pārtraukšanas. Noklusējuma = 0 (nav maksimālā)."
  files_max_recursion: "Maksimālais rekursijas dziļuma ierobežojums arhīviem. Noklusējuma = 3."
  files_only_allow_images: "Ja iestatīts uz true, visus failus, kas nav attēli un ar kuriem skeneris sastapis, tie tiks atzīmēti nekavējoties un bez skenēšanas. Dažos gadījumos tas var palīdzēt samazināt skenēšanai vajadzīgo laiku. Pēc noklusējuma tā ir iestatīta uz false."

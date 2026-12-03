@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Norwegian language data (last modified: 2026.10.02).
+# This file: Norwegian language data (last modified: 2026.12.03).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -97,6 +97,8 @@ config:
  files_filetype_blacklist: "Svarteliste:"
  files_filetype_greylist: "Gråliste:"
  files_filetype_whitelist: "Hviteliste:"
+ files_max_decompressed_entry_size: "Maksimal størrelse som et enkelt innholdselement kan utvides eller dekodes til når phpMussel skanner komprimerte filer (GZ, BZ, LZF), samt innholdet i PDF-dokumenter og OLE-sammensatte filer (som for eksempel eldre Microsoft Office-dokumenter). Innhold som ville overskride denne størrelsen, blir kuttet ved denne størrelsen. Standardverdi = 32MB. En verdi på null eller mindre gjenoppretter standardinnstillingen (det finnes bevisst ingen innstilling for «ingen grense», ettersom dette ville gjøre phpMussel sårbar for dekomprimeringsbomber). Skanning krever flere ganger så mye minne som selve dataene som skannes, derfor bør denne verdien, i likhet med direktivet scannable_threshold, ikke overstige omtrent en femtedel av minnet som er tildelt PHP (phpMussel reduserer grensen automatisk dersom PHP har lite tilgjengelig minne). Denne verdien bør ikke være større enn grensen for total størrelse."
+ files_max_decompressed_total_size: "Maksimal samlet størrelse som alt innhold hentet ut fra et enkelt PDF-dokument eller en OLE-sammensatt fil (som for eksempel et eldre Microsoft Office-dokument) kan utgjøre etter dekomprimering eller dekoding, når phpMussel skanner innholdet i den aktuelle filen. Når denne størrelsen er nådd, blir ikke ytterligere innhold hentet ut. Standardverdi = 128MB. En verdi på null eller mindre gjenoppretter standardinnstillingen. Dette direktivet er til for å hindre at en liten fil bruker opp for mye minne når den dekodes. PDF-dokumenter er i tillegg begrenset av minnet som er tilgjengelig for PHP."
  files_max_files_in_archives: "Maksimalt antall filer som skal skannes fra arkiv før abort. Standardverdi = 0 (ikke maksimalt)."
  files_max_recursion: "Maksimal rekursjonsdybde for arkiver. Standardverdi = 3."
  files_only_allow_images: "Når satt til true, alle filer som skanneren møter og som ikke er bilder, flagges umiddelbart uten å bli skannet. Dette kan bidra til å redusere tiden som trengs for å fullføre en skanning i noen tilfeller. Satt til false som standard."

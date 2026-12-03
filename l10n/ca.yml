@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Catalan language data (last modified: 2026.11.13).
+# This file: Catalan language data (last modified: 2026.12.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -98,6 +98,8 @@ config:
  files_filetype_blacklist: "Llista negra:"
  files_filetype_greylist: "Llista grisa:"
  files_filetype_whitelist: "Llista blanca:"
+ files_max_decompressed_entry_size: "Mida màxima a la qual es pot descomprimir o descodificar qualsevol element de contingut individual quan phpMussel analitza fitxers comprimits (GZ, BZ, LZF), així com el contingut de documents PDF i fitxers compostos OLE (com ara documents antics de Microsoft Office). El contingut que superaria aquesta mida es talla en arribar a aquesta mida. Predeterminat = 32MB. Un valor de zero o inferior restableix el valor predeterminat (deliberadament no hi ha cap opció per a "sense límit", ja que això deixaria phpMussel exposat a "bombes de descompressió"). L'anàlisi requereix diverses vegades més memòria que les dades que s'analitzen, per tant, igual que passa amb la directiva scannable_threshold, aquest valor no hauria de superar, aproximadament, una cinquena part de la memòria assignada a PHP (phpMussel redueix el límit automàticament quan PHP disposa de poca memòria). Aquest valor no hauria de ser superior al límit de mida total."
+ files_max_decompressed_total_size: "Mida combinada màxima que pot assolir tot el contingut extret d'un únic document PDF o fitxer compost OLE (com ara un document antic de Microsoft Office) un cop descomprimit o descodificat quan phpMussel n'analitza el contingut. Un cop s'assoleix aquesta mida, no s'extreu cap contingut addicional. Predeterminat = 128MB. Un valor de zero o inferior restaura el valor predeterminat. Aquesta directiva existeix per evitar que un fitxer petit consumeixi una quantitat excessiva de memòria en ser descodificat. Els documents PDF estan, a més, limitats en funció de la memòria de què disposa PHP."
  files_max_files_in_archives: "Nombre màxim de fitxers per escanejar des dels arxius abans d'avortar l'escaneig. Predeterminat = 0 (cap màxim)."
  files_max_recursion: "Límit màxim de profunditat de recursivitat per als arxius. Predeterminat = 3."
  files_only_allow_images: "Quan s'estableix com a true, qualsevol fitxer que trobi per l'escàner que no sigui imatges es marcarà immediatament, sense escanejar-los. Això pot ajudar a reduir el temps necessari per completar una escaneig en alguns casos. S'estableix com a fals de manera predeterminada."

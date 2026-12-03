@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malay language data (last modified: 2026.11.13).
+# This file: Malay language data (last modified: 2026.12.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -97,6 +97,8 @@ config:
  files_filetype_blacklist: "Senarai hitam:"
  files_filetype_greylist: "Senarai kelabu:"
  files_filetype_whitelist: "Senarai putih:"
+ files_max_decompressed_entry_size: "Saiz maksimum yang boleh dicapai oleh mana-mana satu bahagian kandungan setelah dinyahmampat atau dinyahkod apabila phpMussel mengimbas fail termampat (GZ, BZ, LZF), serta kandungan dokumen PDF dan fail kompaun OLE (seperti dokumen Microsoft Office versi lama). Kandungan yang melebihi saiz ini akan dipotong pada had saiz tersebut. Lalai = 32MB. Nilai sifar atau kurang akan mengembalikan tetapan lalai (sengaja tiada tetapan untuk "tiada had", kerana ini akan mendedahkan phpMussel kepada ancaman "bom penyahmampatan"). Proses pengimbasan memerlukan memori yang jauh lebih besar berbanding saiz data yang diimbas. Oleh itu, seperti arahan scannable_threshold, nilai ini sebaik-baiknya tidak melebihi kira-kira satu perlima daripada jumlah memori yang diperuntukkan kepada PHP (phpMussel akan mengurangkan had ini secara automatik sekiranya memori yang tersedia untuk PHP adalah terhad). Nilai ini tidak seharusnya melebihi had saiz keseluruhan."
+ files_max_decompressed_total_size: "Saiz gabungan maksimum bagi keseluruhan kandungan yang diekstrak daripada satu dokumen PDF atau fail kompaun OLE (seperti dokumen Microsoft Office versi lama) apabila kandungan fail tersebut dinyahmampat atau dinyahkod semasa diimbas oleh phpMussel. Setelah saiz ini dicapai, sebarang kandungan seterusnya tidak akan diekstrak. Lalai = 128MB. Nilai sifar atau kurang akan mengembalikan tetapan lalai. Arahan ini wujud untuk menghalang fail kecil daripada menggunakan memori secara berlebihan apabila dinyahkod. Dokumen PDF juga dihadkan berdasarkan memori yang tersedia untuk PHP."
  files_max_files_in_archives: "Bilangan maksimum fail untuk diimbas dari dalam arkib sebelum membatalkan imbasan. Lalai = 0 (tiada maksimum)."
  files_max_recursion: "Had kedalaman rekursi maksimum untuk arkib. Lalai = 3."
  files_only_allow_images: "Apabila ditetapkan kepada true, sebarang fail yang ditemui oleh pengimbas yang bukan imej akan dibenderakan serta-merta, tanpa diimbas. Ini boleh membantu mengurangkan masa yang diperlukan untuk menyelesaikan imbasan dalam beberapa kes. Ditetapkan kepada false secara lalai."

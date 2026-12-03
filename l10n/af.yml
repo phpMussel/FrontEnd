@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Afrikaans language data (last modified: 2026.11.13).
+# This file: Afrikaans language data (last modified: 2026.12.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -98,6 +98,8 @@ config:
  files_filetype_blacklist: "Swartlys:"
  files_filetype_greylist: "Gryslys:"
  files_filetype_whitelist: "Witlys:"
+ files_max_decompressed_entry_size: "Die maksimum grootte waartoe enige individuele stuk inhoud uitgepak of gedekodeer mag word wanneer phpMussel saamgeperste lêers (GZ, BZ, LZF), asook die inhoud van PDF-dokumente en OLE-saamgestelde lêers (soos ouer Microsoft Office-dokumente), skandeer. Inhoud wat hierdie grootte sou oorskry, word by hierdie grootte afgesny. Verstek = 32MB. 'n Waarde van nul of minder herstel die verstekinstelling (daar is doelbewus geen instelling vir "geen beperking" nie, aangesien dit phpMussel kwesbaar sou maak vir dekompressiebomme). Die skanderingsproses vereis verskeie kere soveel geheue as die data wat geskandeer word, daarom behoort hierdie waarde (net soos die scannable_threshold-richtlijn) nie meer as ongeveer een vyfde van die geheue wat aan PHP toegeken is te wees nie (phpMussel verlaag die limiet self wanneer PHP min geheue beskikbaar het). Hierdie waarde behoort nie groter as die totale groottebeperking te wees nie."
+ files_max_decompressed_total_size: "Die maksimum gesamentlike grootte waartoe al die inhoud wat uit 'n enkele PDF-dokument of OLE-saamgestelde lêer (soos 'n ouer Microsoft Office-dokument) onttrek word, gedekomprimeer of gedekodeer mag word wanneer phpMussel die inhoud van daardie lêer skandeer. Sodra hierdie grootte bereik is, word enige verdere inhoud nie onttrek nie. Verstek = 128MB. 'n Waarde van nul of minder herstel die verstekwaarde. Hierdie richtlijn bestaan ​​om te verhoed dat 'n klein lêer oormatige geheue verbruik wanneer dit gedekodeer word. PDF-dokumente word boonop beperk deur die geheue wat vir PHP beskikbaar is."
  files_max_files_in_archives: "Maksimum aantal lêers om van binne argiewe te skandeer voordat die skandering gestaak word. Verstek = 0 (geen maksimum nie)."
  files_max_recursion: "Maksimum rekursie diepte limiet vir argiewe. Verstek = 3."
  files_only_allow_images: "Wanneer dit op true gestel is, sal enige lêers wat deur die skandeerder teëkom wat nie beelde is nie, onmiddellik gemerk word, sonder om geskandeer te word. Dit kan in sommige gevalle help om die tyd wat nodig is om 'n skandering te voltooi te verminder. Stel by verstek op false."

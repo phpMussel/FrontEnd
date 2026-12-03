@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Japanese language data (last modified: 2026.10.02).
+# This file: Japanese language data (last modified: 2026.12.03).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -84,7 +84,7 @@ config:
  files_chameleon_to_archive: "ヘッダーが正しくないアーカイブを探します（ＢＺ/ＢＺＩＰ２、ＧＺ/ＧＺＩＰ、ＬＺＦ、ＲＡＲ、ＺＩＰをサポートされています）。 False（偽） = オフ。 True（真） = オン。"
  files_chameleon_to_doc: "ヘッダーが正しくないオフィスドキュメントを探します（ＤＯＣ、ＤＯＴ、ＰＰＳ、ＰＰＴ、ＸＬＡ、ＸＬＳ、ＷＩＺをサポートされています）。 False（偽） = オフ。 True（真） = オン。"
  files_chameleon_to_img: "ヘッダーが正しくない画像ファイルを探します（ＢＭＰ、ＤＩＢ、ＰＮＧ、ＧＩＦ、ＪＰＥＧ、ＪＰＧ、ＸＣＦ、ＰＳＤ、ＰＤＤ、ＷＥＢＰをサポートされています）。 False（偽） = オフ。 True（真） = オン。"
- files_chameleon_to_pdf: "ヘッダーが正しくないPDFファイルを探します。 False（偽） = オフ。 True（真） = オン。"
+ files_chameleon_to_pdf: "ヘッダーが正しくないＰＤＦファイルを探します。 False（偽） = オフ。 True（真） = オン。"
  files_check_archives: "アーカイブのコンテンツに対してチェックを試みるか否かについてです。 False（偽） = チェックしない; True（真） = チェックする（Default/デフォルト）。 Ｚｉｐ（ｌｉｂｚｉｐが必要です）、Ｔａｒ、Ｒａｒ（ｒａｒ拡張が必要です）をサポートされています。"
  files_corrupted_exe: "破損ファイルとエラー解析。 False（偽） = 無視する；​True（真） = ブロックする（Default/デフォルト）。 破損の可能性があるPEファイルをブロックし検出するか否か？​についてです。 PEファイルの一部が破損し、正しく分析できないことは珍しくなく、ウィルス感染をみるバロメーターになります。 PEファイル内のウィルスを検出するアンチウィルスプログラムは、PEファイルの解析を行いますが、ウィルスを作る側では、ウィルスが検出されないようそれを避けようとするものだからです。"
  files_decode_threshold: "デコード・コマンドが検出されるべき生データの長さの制限（スキャニング中に顕著な問題がある場合に必要に応じて設定）。 デフォルト＝５１２ＫＢ。 ゼロあるいは値なし（null）はしきい値を無効化します（ファイルサイズによる制限を取り除きます）。"
@@ -97,6 +97,8 @@ config:
  files_filetype_blacklist: "ファイルタイプ・ブラックリスト:"
  files_filetype_greylist: "ファイルタイプ・グレーリスト:"
  files_filetype_whitelist: "ファイルタイプ・ホワイトリスト:"
+ files_max_decompressed_entry_size: "phpMusselが圧縮ファイル（ＧＺ、ＢＺ、ＬＺＦ）や、ＰＤＦドキュメント、ＯＬＥ複合ファイル（旧来のMicrosoft Officeドキュメントなど）をスキャンする際、個々のコンテンツを展開またはデコードしたときに許容される最大サイズ。 このサイズを超えるコンテンツは、このサイズで切り取られます。 Default/デフォルト = 32MB。 「0」以下の値を指定するとデフォルト設定に戻ります（「制限なし」という設定は意図的に設けていません。そのような設定にすると、phpMusselが「展開爆弾」に対して無防備になってしまうためです）。 スキャン処理には、スキャン対象のデータ量の数倍ものメモリが必要となります。そのため、「scannable_threshold」ディレクティブの場合と同様に、この値はＰＨＰに割り当てられたメモリの概ね5分の1を超えないように設定すべきです（ＰＨＰが利用可能なメモリが少ない場合、phpMusselは自動的にこの制限を引き下げます）。 この値は、合計サイズ制限を超えてはなりません。"
+ files_max_decompressed_total_size: "phpMusselが単一のＰＤＦドキュメントやＯＬＥ複合ファイル（旧来のMicrosoft Officeドキュメントなど）の内容をスキャンする際、そのファイルから抽出された全コンテンツを展開またはデコードした結果として許容される、合計サイズの最大値。 このサイズに達すると、それ以降のコンテンツは抽出されません。 Default/デフォルト = 128MB。 「0」以下の値を指定すると、デフォルトに戻ります。 このディレクティブは、小さなファイルであっても、デコード時に過剰なメモリを消費してしまう事態を防ぐためのものです。 ＰＤＦドキュメントは、ＰＨＰが利用可能なメモリ量によっても制限を受けます。"
  files_max_files_in_archives: "スキャンを中止する前にアーカイブ内からスキャンするファイルの最大数。 デフォルト＝０（上限なし）。"
  files_max_recursion: "アーカイブに対する最大再帰深さです。 デフォルト＝３。"
  files_only_allow_images: "Trueに設定した場合、スキャナーで検出された非画像ファイルには、スキャンされずに、直ちにマークされます。 これは、場合によっては、スキャンの完了に必要な時間を短縮するのに役立ちます。 デフォルトではfalseに設定されています。"

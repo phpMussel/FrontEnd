@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Galician language data (last modified: 2026.11.13).
+# This file: Galician language data (last modified: 2026.12.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -97,6 +97,8 @@ config:
  files_filetype_blacklist: "Lista negra:"
  files_filetype_greylist: "Lista gris:"
  files_filetype_whitelist: "Lista branca:"
+ files_max_decompressed_entry_size: "Tamaño máximo que pode acadar un elemento de contido individual unha vez descomprimido ou decodificado cando phpMussel analiza ficheiros comprimidos (GZ, BZ, LZF), así como o contido de documentos PDF e ficheiros compostos OLE (como os documentos de Microsoft Office de versións anteriores). O contido que excedese este tamaño córtase neste tamaño. Predeterminado = 32MB. Un valor de cero ou inferior restaura a configuración predeterminada (deliberadamente non existe ningunha opción para "sen límite", xa que iso deixaría a phpMussel exposto a "bombas de descompresión"). A análise require varias veces máis memoria que a cantidade de datos que se están a analizar, polo tanto, do mesmo xeito que a directiva scannable_threshold, este valor non debería superar, aproximadamente, a quinta parte da memoria asignada a PHP (phpMussel reduce o límite por si mesmo cando PHP dispón de pouca memoria). Este valor non debería ser superior ao límite de tamaño total."
+ files_max_decompressed_total_size: "Tamaño combinado máximo que pode acadar todo o contido extraído dun único documento PDF ou ficheiro composto OLE (como un documento antigo de Microsoft Office) unha vez descomprimido ou decodificado cando phpMussel analiza o contido dese ficheiro. Unha vez acadado este tamaño, non se extrae máis contido. Predeterminado = 128MB. Un valor de cero ou inferior restaura o predeterminado. Esta directiva existe para evitar que un ficheiro pequeno consuma unha cantidade excesiva de memoria ao ser decodificado. Os documentos PDF están, ademais, limitados segundo a memoria que PHP ten dispoñible."
  files_max_files_in_archives: "Número máximo de ficheiros para escanear desde os arquivos antes de abortar a exploración. Predeterminado = 0 (sen máximo)."
  files_max_recursion: "Límite máximo de profundidade de recursión para arquivos. Predeterminado = 3."
  files_only_allow_images: "Cando se define como verdadeiro, os ficheiros que atopados polo escáner que non sexan imaxes marcaranse inmediatamente, sen ser escaneados. Isto pode axudar a reducir o tempo necesario para completar unha exploración nalgúns casos. Establécese como false como predeterminado."

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Romanian language data (last modified: 2026.10.02).
+# This file: Romanian language data (last modified: 2026.12.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -97,6 +97,8 @@ config:
  files_filetype_blacklist: "Lista neagră:"
  files_filetype_greylist: "Lista gri:"
  files_filetype_whitelist: "Lista albă:"
+ files_max_decompressed_entry_size: "Dimensiunea maximă la care poate fi decomprimat sau decodat un element de conținut atunci când phpMussel scanează fișiere comprimate (GZ, BZ, LZF), precum și conținutul documentelor PDF și al fișierelor compuse OLE (cum ar fi documentele Microsoft Office din versiunile mai vechi). Conținutul care ar depăși această dimensiune este trunchiat la această dimensiune. Implicit = 32MB. O valoare de zero sau mai mică restabilește setarea implicită (în mod deliberat nu există o opțiune pentru „fără limită”, deoarece acest lucru ar expune phpMussel la „bombe de decompresie”). Procesul de scanare necesită o cantitate de memorie de câteva ori mai mare decât volumul datelor scanate, prin urmare, la fel ca în cazul directivei scannable_threshold, această valoare nu ar trebui să depășească aproximativ o cincime din memoria alocată pentru PHP (phpMussel reduce automat această limită atunci când PHP are la dispoziție o cantitate redusă de memorie). Această valoare nu ar trebui să depășească limita de dimensiune totală."
+ files_max_decompressed_total_size: "Dimensiunea maximă cumulată pe care o poate atinge conținutul extras dintr-un singur document PDF sau fișier compus OLE (precum un document Microsoft Office mai vechi) în urma decompresiei sau decodificării, atunci când phpMussel scanează conținutul acelui fișier. Odată ce se atinge această dimensiune, conținutul suplimentar nu mai este extras. Implicit = 128MB. O valoare de zero sau mai mică restabilește setarea implicită. Această directivă există pentru a împiedica un fișier de mici dimensiuni să consume o cantitate excesivă de memorie atunci când este decodat. Documentele PDF sunt, în plus, limitate în funcție de memoria pe care PHP o are la dispoziție."
  files_max_files_in_archives: "Numărul maxim de fișiere de scanat din arhive înainte de a anula scanarea. Implicit = 0 (fara maxim)."
  files_max_recursion: "Limita maximă de adâncime a recursiunii pentru arhive. Implicit = 3."
  files_only_allow_images: "Când este setat la true, orice fișiere întâlnite de scaner care nu sunt imagini vor fi semnalate imediat, fără a fi scanate. Acest lucru poate ajuta la reducerea timpului necesar pentru a finaliza o scanare în unele cazuri. Setați implicit la false."

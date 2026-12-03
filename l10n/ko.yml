@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Korean language data (last modified: 2026.11.13).
+# This file: Korean language data (last modified: 2026.12.03).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -98,6 +98,8 @@ config:
  files_filetype_blacklist: "파일 유형 블랙리스트:"
  files_filetype_greylist: "파일 유형 그레이리스트:"
  files_filetype_whitelist: "파일 유형 화이트리스트:"
+ files_max_decompressed_entry_size: "phpMussel이 압축 파일(GZ, BZ, LZF)이나 PDF 문서, 그리고 OLE 복합 파일(구형 Microsoft Office 문서 등)을 검사할 때, 개별 콘텐츠 항목 하나가 압축 해제되거나 디코딩될 수 있는 최대 크기입니다. 이 크기를 초과하는 콘텐츠는 해당 크기에서 잘립니다. Default / 기본 설정 = 32MB. "0" 이하의 값을 설정하면 기본값으로 복원됩니다("제한 없음"을 위한 설정은 의도적으로 마련되어 있지 않은데, 이는 "압축 폭탄" 공격에 phpMussel이 노출될 위험이 있기 때문입니다). 스캔 작업에는 스캔 대상 데이터보다 몇 배 더 많은 메모리가 필요합니다. 따라서 scannable_threshold 지시어와 마찬가지로, 이 설정값은 PHP에 할당된 메모리의 약 5분의 1을 넘지 않아야 합니다(PHP에서 사용 가능한 메모리가 부족할 경우, phpMussel이 스스로 이 제한값을 낮춥니다). 이 값은 전체 크기 제한을 초과해서는 안 됩니다."
+ files_max_decompressed_total_size: "phpMussel이 단일 PDF 문서나 OLE 복합 파일(예: 구형 Microsoft Office 문서)의 내용을 검사할 때, 해당 파일에서 추출된 모든 콘텐츠가 압축 해제되거나 디코딩된 상태에서 가질 수 있는 최대 합산 크기입니다. 이 크기에 도달하면, 그 이후의 콘텐츠는 추출되지 않습니다. Default / 기본 설정 = 128MB. "0" 이하의 값은 기본값으로 되돌립니다. 이 지시어는 작은 파일이 디코딩될 때 과도한 메모리를 점유하는 것을 막기 위해 존재합니다. PDF 문서는 PHP가 사용할 수 있는 메모리 양에 따라서도 제한을 받습니다."
  files_max_files_in_archives: "검사를 중단하기 전에 보관소에서 검사 할 최대 파일 수입니다. 기본 설정 = 0 (최대 값 없음)."
  files_max_recursion: "아카이브에 대한 최대 재귀 깊이입니다. 기본 설정 = 3."
  files_only_allow_images: "True로 설정하면, 스캐너가 발견한 이미지가 아닌 파일은 스캔하지 않고 즉시 신고됩니다. 이는 때에 따라 스캔을 완료하는 데 필요한 시간을 줄이는 데 도움이 될 수 있습니다. 기본 설정에 따라 false로 설정되어 있습니다."

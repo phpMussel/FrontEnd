@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Croatian language data (last modified: 2026.11.13).
+# This file: Croatian language data (last modified: 2026.12.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -97,6 +97,8 @@ config:
  files_filetype_blacklist: "Crna lista:"
  files_filetype_greylist: "Siva lista:"
  files_filetype_whitelist: "Bijela lista:"
+ files_max_decompressed_entry_size: "Maksimalna veličina do koje se pojedinačni sadržaj može raspakirati ili dekodirati kada phpMussel skenira komprimirane datoteke (GZ, BZ, LZF), kao i sadržaj PDF dokumenata i OLE složenih datoteka (poput starijih dokumenata paketa Microsoft Office). Sadržaj koji bi premašio ovu veličinu biva odrezan na toj veličini. Zadano = 32MB. Vrijednost nula ili manja vraća postavku na zadanu vrijednost (namjerno ne postoji postavka za "bez ograničenja", jer bi to izložilo phpMussel opasnosti od "bombi za dekompresiju"). Za skeniranje je potrebno nekoliko puta više memorije nego što je zauzimaju sami podaci koji se skeniraju, stoga, baš kao i u slučaju direktive scannable_threshold, ova vrijednost ne bi trebala prelaziti otprilike jednu petinu memorije dodijeljene PHP-u (phpMussel samostalno smanjuje to ograničenje ako PHP-u preostane malo raspoložive memorije). Ova vrijednost ne bi trebala biti veća od ograničenja ukupne veličine."
+ files_max_decompressed_total_size: "Maksimalna ukupna veličina koju cjelokupni sadržaj izdvojen iz jednog PDF dokumenta ili OLE složene datoteke (poput starijih dokumenata paketa Microsoft Office) može dosegnuti nakon dekompresije ili dekodiranja, u trenutku kada phpMussel skenira sadržaj te datoteke. Kada se dosegne ova veličina, daljnji se sadržaj ne izdvaja. Zadano = 128MB. Vrijednost nula ili manja vraća postavku na zadanu vrijednost. Ova direktiva postoji kako bi spriječila da mala datoteka pri dekodiranju zauzme prekomjernu količinu memorije. PDF dokumenti su dodatno ograničeni prema memoriji koju PHP ima na raspolaganju."
  files_max_files_in_archives: "Maksimalan broj datoteka za skeniranje iz arhiva prije prekida skeniranja. Zadano = 0 (bez maksimuma)."
  files_max_recursion: "Maksimalno ograničenje dubine rekurzije za arhive. Zadano = 3."
  files_only_allow_images: "Kada je postavljeno na "true", sve datoteke koje skener pronađe, a nisu slike, bit će odmah označene, bez skeniranja. To u nekim slučajevima može pomoći smanjiti vrijeme potrebno za dovršetak skeniranja. Prema zadanim postavkama postavljeno na "false"."

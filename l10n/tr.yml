@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Turkish language data (last modified: 2026.11.13).
+# This file: Turkish language data (last modified: 2026.12.03).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -98,6 +98,8 @@ config:
  files_filetype_blacklist: "Kara liste:"
  files_filetype_greylist: "Gri liste:"
  files_filetype_whitelist: "Beyaz liste:"
+ files_max_decompressed_entry_size: "phpMussel'ın sıkıştırılmış dosyaları (GZ, BZ, LZF) ile PDF belgelerinin ve OLE bileşik dosyalarının (eski Microsoft Office belgeleri gibi) içeriklerini tararken, herhangi bir içerik parçasının açılabileceği veya kodunun çözülebileceği maksimum boyut. Bu boyutu aşacak içerik, bu boyutta kesilir. Varsayılan = 32MB. Sıfır veya daha küçük bir değer, varsayılan ayarı geri yükler ("sınır yok" şeklinde bir ayarın kasıtlı olarak bulunmamasının nedeni, bunun phpMussel'i "sıkıştırma bombalarına" karşı savunmasız bırakacak olmasıdır). Tarama işlemi, taranan verinin birkaç katı kadar bellek gerektirir. Bu nedenle, scannable_threshold yönergesinde olduğu gibi, bu değer de PHP'ye ayrılan belleğin kabaca beşte birinden fazla olmamalıdır (PHP'nin kullanılabilir belleği azaldığında, phpMussel bu sınırı kendiliğinden düşürür). Bu değer, toplam boyut sınırından büyük olmamalıdır."
+ files_max_decompressed_total_size: "phpMussel, tek bir PDF belgesinin veya (eski tip Microsoft Office belgeleri gibi) OLE bileşik dosyasının içeriğini taradığında, söz konusu dosyadan çıkarılan tüm içeriğin sıkıştırmasının açılması veya kodunun çözülmesi sonucunda ulaşabileceği maksimum toplam boyut. Bu boyuta ulaşıldığında, başka hiçbir içerik çıkarılmaz. Varsayılan = 128MB. Sıfır veya daha küçük bir değer, varsayılan ayarı geri yükler. Bu yönerge, küçük bir dosyanın kodu çözüldüğünde aşırı miktarda bellek tüketmesini önlemek için mevcuttur. PDF belgeleri, ayrıca PHP'nin kullanımına açık olan bellek miktarına göre de sınırlandırılır."
  files_max_files_in_archives: "Taramayı iptal etmeden önce arşiv içinden taranacak maksimum dosya sayısı. Varsayılan = 0 (maksimum değil)."
  files_max_recursion: "Arşivler için maksimum özyineleme derinliği sınırı. Varsayılan = 3."
  files_only_allow_images: "True olarak ayarlandığında, tarayıcı tarafından karşılaşılan görüntü olmayan dosyalar hemen işaretlenir, taranmadan. Bu, bazı durumlarda taramayı tamamlamak için gereken süreyi azaltmaya yardımcı olabilir. Varsayılan olarak false değerine ayarlıdır."

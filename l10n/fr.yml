@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: French language data (last modified: 2026.10.02).
+# This file: French language data (last modified: 2026.12.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -103,7 +103,7 @@ config:
  files_check_archives: "Essayer vérifier les contenus des archives\_? False = Non (ne pas vérifier)\_; True = Oui (vérifier) [Défaut]. Supporté\_: Zip (nécessite libzip), Tar, Rar (nécessite l'extension rar)."
  files_corrupted_exe: "Fichiers corrompus et erreurs d'analyse. False = Ignorer\_; True = Bloquer [Défaut]. Détecter et bloquer les fichiers PE (Portable Executable) potentiellement corrompus\_? Souvent (mais pas toujours), lorsque certains aspects d'un fichier PE sont corrompus ou ne peut pas être analysée correctement, il peut être le signe d'une infection virale. Les processus utilisés par la plupart des programmes anti-virus pour détecter les virus dans fichiers PE requérir l'analyse de ces fichiers par méthodes certaines, de ce que, si le programmeur d'un virus est conscient de, seront spécifiquement tenter d'empêcher, en vue de permettre leur virus n'être pas détectée."
  files_decode_threshold: "Seuil à la longueur de brutes données dans laquelle commandes des décodages doivent être détectés (dans le cas où il ya remarquable performance problèmes au cours de l'analyse). Défaut = 512Ko. Zéro ou nulle valeur désactive le seuil (supprimant toute restriction basé sur la taille du fichier)."
- files_entropy_filesize_limit: "La limite de taille du fichier d'entropie pour les signatures qui utilisent des données normalisées (la valeur par défaut est 256KB). Lorsque la limite d'entropie et la limite de taille du fichier d'entropie sont dépassées, afin de réduire le risque de faux positifs, certaines signatures qui utilisent des données normalisées seront ignorées."
+ files_entropy_filesize_limit: "La limite de taille du fichier d'entropie pour les signatures qui utilisent des données normalisées (la valeur par défaut est 256Ko). Lorsque la limite d'entropie et la limite de taille du fichier d'entropie sont dépassées, afin de réduire le risque de faux positifs, certaines signatures qui utilisent des données normalisées seront ignorées."
  files_entropy_limit: "La limite d'entropie pour les signatures qui utilisent des données normalisées (la valeur par défaut est 7.7). Dans ce contexte, l'entropie est définie comme l'entropie de Shannon du contenu du fichier en cours d'analyse. Lorsque la limite d'entropie et la limite de taille du fichier d'entropie sont dépassées, afin de réduire le risque de faux positifs, certaines signatures qui utilisent des données normalisées seront ignorées."
  files_filesize_archives: "Étendre taille du fichier liste noire/blanche paramètres à le contenu des archives\_? False = Non (énumérer grise tout)\_; True = Oui [Défaut]."
  files_filesize_limit:
@@ -114,6 +114,8 @@ config:
  files_filetype_blacklist: "Liste Noire\_:"
  files_filetype_greylist: "Liste Gris\_:"
  files_filetype_whitelist: "Liste Blanche\_:"
+ files_max_decompressed_entry_size: "Taille maximale qu'un élément de contenu peut atteindre après décompression ou décodage lorsque phpMussel analyse des fichiers compressés (GZ, BZ, LZF), ainsi que le contenu de documents PDF et de fichiers composés OLE (tels que les anciens documents Microsoft Office). Le contenu qui dépasserait cette taille est tronqué à cette limite. Défaut = 32Mo. Une valeur égale ou inférieure à zéro rétablit le paramètre par défaut (il n'existe volontairement aucune option «\_sans limite\_», car cela exposerait phpMussel à des «\_bombes de décompression\_»). L'analyse nécessite une quantité de mémoire nettement supérieure à celle des données analysées\_; par conséquent, tout comme pour la directive scannable_threshold, cette valeur ne devrait pas dépasser environ un cinquième de la mémoire allouée à PHP (phpMussel réduit automatiquement cette limite lorsque la mémoire disponible pour PHP est restreinte). Cette valeur ne doit pas dépasser la limite de taille totale."
+ files_max_decompressed_total_size: "Taille combinée maximale à laquelle tout le contenu extrait d'un seul document PDF ou d'un fichier composé OLE (tel qu'un ancien document Microsoft Office) peut être décompressé ou décodé lorsque phpMussel analyse le contenu de ce fichier. Une fois cette taille atteinte, aucun contenu supplémentaire n'est extrait. Défaut = 128Mo. Une valeur égale ou inférieure à zéro rétablit la valeur par défaut. Cette directive a pour but d'empêcher un petit fichier de consommer une quantité excessive de mémoire lors de son décodage. Les documents PDF sont, par ailleurs, limités en fonction de la mémoire dont dispose PHP."
  files_max_files_in_archives: "Nombre maximal de fichiers à analyser à partir d'archives avant l'abandon de l'analyse. Défaut = 0 (n'est pas un maximum)."
  files_max_recursion: "Maximum récursivité profondeur limite pour archives. Défaut = 3."
  files_only_allow_images: "Lorsqu'il est défini sur true, tous les fichiers rencontrés par le scanner qui ne sont pas des images seront immédiatement marqués, sans être analysés. Cela peut aider à réduire le temps nécessaire pour terminer une analyse dans certains cas. Défini sur false par défaut."

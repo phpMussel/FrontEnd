@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Hebrew language data (last modified: 2026.11.13).
+# This file: Hebrew language data (last modified: 2026.12.03).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -98,6 +98,8 @@ config:
  files_filetype_blacklist: "Blacklist:"
  files_filetype_greylist: "Greylist:"
  files_filetype_whitelist: "Whitelist:"
+ files_max_decompressed_entry_size: "הגודל המרבי שאליו ניתן לפרוס או לפענח פריט תוכן יחיד בעת ש-phpMussel סורק קבצים דחוסים (GZ, BZ, LZF), וכן את תוכנם של מסמכי PDF וקבצי OLE מורכבים (כגון מסמכי Microsoft Office מגרסאות ישנות). תוכן שיחרוג מגודל זה נקטע בגודל זה. סטנדרטי = 32MB. ערך של אפס או פחות מחזיר את ההגדרה לברירת המחדל (בכוונה לא קיימת הגדרה של "ללא הגבלה", שכן הדבר היה מותיר את phpMussel חשוף ל"פצצות דחיסה"). תהליך הסריקה דורש זיכרון רב פי כמה מנפח הנתונים הנסרקים, אי לכך, בדומה להנחיה scannable_threshold, ערך זה לא אמור לעלות על כחמישית מהזיכרון שהוקצה ל-PHP (‏phpMussel מפחית את המגבלה באופן אוטומטי כאשר הזיכרון הזמין ל-PHP מצומצם). ערך זה לא צריך להיות גדול ממגבלת הגודל הכוללת."
+ files_max_decompressed_total_size: "הגודל המרבי הכולל שאליו ניתן לפרוס או לפענח את כל התוכן המופק ממסמך PDF יחיד או מקובץ מורכב מסוג OLE (כגון מסמך Microsoft Office ישן), בעת ש-phpMussel סורק את תוכנו של אותו קובץ. ברגע שמגיעים לגודל זה, תוכן נוסף אינו מחולץ. סטנדרטי = 128MB. ערך של אפס או פחות משחזר את ברירת המחדל. הנחיה זו נועדה למנוע מקובץ קטן לצרוך זיכרון רב מדי בעת פענוחו. מסמכי PDF מוגבלים בנוסף בהתאם לזיכרון העומד לרשות PHP."
  files_max_files_in_archives: "מספר מקסימלי של קבצים לסריקה מתוך ארכיונים לפני ביטול הסריקה. סטנדרטי = 0 (אין מקסימום)."
  files_max_recursion: "מגבלת עומק רקורסיה מקסימלית עבור ארכיונים. סטנדרטי = 3."
  files_only_allow_images: "כאשר מוגדר כ-true, כל קבצים שנתקל בסורק שאינם תמונות יסומנו באופן מיידי, מבלי להיסרק. זה עשוי לעזור להפחית את הזמן הדרוש להשלמת סריקה במקרים מסוימים. מוגדר ל-false כסטנדרט."
