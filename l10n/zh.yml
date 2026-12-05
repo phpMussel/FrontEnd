@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data (last modified: 2026.11.30).
+# This file: Chinese language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -179,7 +179,7 @@ config:
  files_scannable_threshold:
   zh-Hans: "phpMussel 被允许读取和扫描的原始数据长度阈值（以防扫描时出现任何明显的性能问题）。 默认 = 32MB。 值为零或空将禁用该阈值。 通常，此值不应小于您希望并预期服务器或网站接收的上传文件的平均大小，不应大于 <code>filesize_limit</code> 指令，也不应大于通过“php.ini”配置文件授予 PHP 的总可用内存分配的大约五分之一。 此指令旨在防止 phpMussel 占用过多内存（否则会导致其无法成功扫描超过某一大小的文件）。"
   zh-Hant: "phpMussel 被允許讀取和掃描的原始資料長度閾值（以防掃描時出現任何明顯的效能問題）。 預設 = 32MB。 值為零或空將停用該閾值。 通常，此值不應小於您希望並預期伺服器或網站接收的上傳檔案的平均大小，不應大於 <code>filesize_limit</code> 指令，也不應大於透過「php.ini」設定檔授予 PHP 的總可用記憶體分配的大約五分之一。 此指令旨在防止 phpMussel 佔用過多記憶體（否則會導致其無法成功掃描超過某一大小的檔案）。"
-frontend: "前端配置。"
+ frontend: "前端配置。"
  frontend_custom_footer: {"zh-Hans": "在所有前端页面的最底部以 HTML 形式插入。如果您想在所有此类页面中包含法律声明、联系链接、业务信息或类似内容，这会很有用。", "zh-Hant": "在所有前端頁面的最底部以 HTML 形式插入。如果您想在所有此類頁面中包含法律聲明、聯絡連結、業務資訊或類似內容，這會很有用。"}
  frontend_custom_header: {"zh-Hans": "在所有前端页面的最开头以 HTML 形式插入。如果您想在所有此类页面中包含网站徽标、个性化页头、脚本或类似内容，这会很有用。", "zh-Hant": "在所有前端頁面的最開頭以 HTML 形式插入。如果您想在所有此類頁面中包含網站標誌、個人化頁首、指令碼或類似內容，這會很有用。"}
  frontend_default_algo: {"zh-Hans": "定义今后所有密码和会话要使用的算法。", "zh-Hant": "定義今後所有密碼和會話要使用的演算法。"}
