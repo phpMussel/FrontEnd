@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Latvian language data (last modified: 2026.12.03).
+# This file: Latvian language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "Failu paplašinājumu saraksts, kuriem atļauts saturēt PHP kodu, atdalīts ar komatiem. Ja ir iespējota PHP hameleona uzbrukuma noteikšana, faili, kas satur PHP kodu un kuru paplašinājumi nav šajā sarakstā, tiks atklāti kā PHP hameleonu uzbrukumi."
  files_chameleon_from_exe: "Meklējiet izpildāmās galvenes failos, kas nav izpildāmi un nav atzīti arhīvi, un meklējiet izpildāmās failos, kuru galvenes nav pareizas. False (Nepatiess) = Atspējots; True (Patiess) = Iespējots."
  files_chameleon_from_php: "Meklējiet PHP galvenes failos, kas nav PHP faili un nav atzīti arhīvi. False (Nepatiess) = Atspējots; True (Patiess) = Iespējots."
- files_chameleon_to_archive: "Atklājiet nepareizas galvenes arhīvos un saspiestos failos. Atbalstītās: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False (Nepatiess) = Atspējots; True (Patiess) = Iespējots."
- files_chameleon_to_doc: "Meklējiet biroja dokumentus, kuru galvenes nav pareizas (Atbalstītās: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False (Nepatiess) = Atspējots; True (Patiess) = Iespējots."
+ files_chameleon_to_archive: "Atklājiet nepareizas galvenes arhīvos un saspiestos failos. Atbalstītās: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False (Nepatiess) = Atspējots; True (Patiess) = Iespējots."
+ files_chameleon_to_doc: "Meklējiet biroja dokumentus, kuru galvenes nav pareizas (Atbalstītās: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False (Nepatiess) = Atspējots; True (Patiess) = Iespējots."
  files_chameleon_to_img: "Meklējiet attēlus, kuru galvenes nav pareizas (Atbalstītās: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False (Nepatiess) = Atspējots; True (Patiess) = Iespējots."
  files_chameleon_to_pdf: "Meklējiet PDF failus, kuru galvenes nav pareizas. False (Nepatiess) = Atspējots; True (Patiess) = Iespējots."
  files_check_archives: "Mēģinājums pārbaudīt arhīvu saturu? False (Nepatiess) = Nepārbaudiet; True (Patiess) = Pārbaudiet [Noklusējuma]. Atbalstītās: Zip (prasa libzip), Tar, Rar (prasa rar pagarinājumu)."

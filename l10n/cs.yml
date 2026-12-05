@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Czech language data (last modified: 2026.12.01).
+# This file: Czech language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "Seznam přípon souborů, které mohou obsahovat kód PHP, oddělené čárkami. Pokud je aktivováno detekce útoku chameleonů PHP, soubory obsahující kód PHP, které mají přípony, které nejsou na tomto seznamu, budou detekovány jako útoky chameleonů PHP."
  files_chameleon_from_exe: "Hledejte záhlaví spustitelných souborů v souborech, které nejsou ani spustitelné, ani uznávané archivy, a spustitelné soubory, jejichž záhlaví jsou nesprávná. False (Nepravdivé) = Vypnout; True (Pravdivé) = Zapnout."
  files_chameleon_from_php: "Hledejte záhlaví PHP v souborech, které nejsou soubory PHP ani uznávané archivy. False (Nepravdivé) = Vypnout; True (Pravdivé) = Zapnout."
- files_chameleon_to_archive: "Zjistěte nesprávná záhlaví v archivech a komprimovaných souborech. Podporovány: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False (Nepravdivé) = Vypnout; True (Pravdivé) = Zapnout."
- files_chameleon_to_doc: "Hledejte office dokumenty, jejichž záhlaví jsou nesprávná (Podporovány: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False (Nepravdivé) = Vypnout; True (Pravdivé) = Zapnout."
+ files_chameleon_to_archive: "Zjistěte nesprávná záhlaví v archivech a komprimovaných souborech. Podporovány: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False (Nepravdivé) = Vypnout; True (Pravdivé) = Zapnout."
+ files_chameleon_to_doc: "Hledejte office dokumenty, jejichž záhlaví jsou nesprávná (Podporovány: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False (Nepravdivé) = Vypnout; True (Pravdivé) = Zapnout."
  files_chameleon_to_img: "Hledejte obrázky, jejichž záhlaví není správné (Podporovány: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False (Nepravdivé) = Vypnout; True (Pravdivé) = Zapnout."
  files_chameleon_to_pdf: "Hledejte soubory PDF, jejichž záhlaví jsou nesprávná. False (Nepravdivé) = Vypnout; True (Pravdivé) = Zapnout."
  files_check_archives: "Pokus o kontrolu obsahu archivů? False (Nepravdivé) = Nekontrolovat; True (Pravdivé) = Kontrolovat [Standardní]. Podporovány: Zip (vyžaduje libzip), Tar, Rar (vyžaduje rozšíření rar)."

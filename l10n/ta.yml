@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Tamil language data (last modified: 2026.12.03).
+# This file: Tamil language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "காற்புள்ளிகளால் பிரிக்கப்பட்ட PHP குறியீட்டைக் கொண்டிருக்க அனுமதிக்கப்பட்ட கோப்பு நீட்டிப்புகளின் பட்டியல். PHP பச்சோந்தி தாக்குதல் கண்டறிதல் இயக்கப்பட்டால், இந்த பட்டியலில் இல்லாத நீட்டிப்புகளைக் கொண்ட PHP குறியீட்டைக் கொண்ட கோப்புகள் PHP பச்சோந்தி தாக்குதல்களாக கண்டறியப்படும்."
  files_chameleon_from_exe: "இயங்கக்கூடியவர்களுக்கு பச்சோந்தி தாக்குதல் கண்டறிதல். False (தவறான) = செயலிழக்கப்பட்ட; True (உண்மை) = செயற்படுத்தப்பட்ட."
  files_chameleon_from_php: "PHP கோப்புகளுக்கான பச்சோந்தி தாக்குதல் கண்டறிதல். False (தவறான) = செயலிழக்கப்பட்ட; True (உண்மை) = செயற்படுத்தப்பட்ட."
- files_chameleon_to_archive: "காப்பகங்களுக்கான பச்சோந்தி தாக்குதல் கண்டறிதல். ஆதரிக்கப்படுகிறது: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False (தவறான) = செயலிழக்கப்பட்ட; True (உண்மை) = செயற்படுத்தப்பட்ட."
- files_chameleon_to_doc: "அலுவலக ஆவணங்களுக்கான பச்சோந்தி தாக்குதல் கண்டறிதல் (ஆதரிக்கப்படுகிறது: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False (தவறான) = செயலிழக்கப்பட்ட; True (உண்மை) = செயற்படுத்தப்பட்ட."
+ files_chameleon_to_archive: "காப்பகங்களுக்கான பச்சோந்தி தாக்குதல் கண்டறிதல். ஆதரிக்கப்படுகிறது: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False (தவறான) = செயலிழக்கப்பட்ட; True (உண்மை) = செயற்படுத்தப்பட்ட."
+ files_chameleon_to_doc: "அலுவலக ஆவணங்களுக்கான பச்சோந்தி தாக்குதல் கண்டறிதல் (ஆதரிக்கப்படுகிறது: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False (தவறான) = செயலிழக்கப்பட்ட; True (உண்மை) = செயற்படுத்தப்பட்ட."
  files_chameleon_to_img: "படங்களுக்கான பச்சோந்தி தாக்குதல் கண்டறிதல் (ஆதரிக்கப்படுகிறது: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False (தவறான) = செயலிழக்கப்பட்ட; True (உண்மை) = செயற்படுத்தப்பட்ட."
  files_chameleon_to_pdf: "PDF கோப்புகளுக்கான பச்சோந்தி தாக்குதல் கண்டறிதல். False (தவறான) = செயலிழக்கப்பட்ட; True (உண்மை) = செயற்படுத்தப்பட்ட."
  files_check_archives: "காப்பகங்களின் உள்ளடக்கங்களை சரிபார்க்க முயற்சிக்கிறீர்களா? False (தவறான) = சரிபார்க்க வேண்டாம்; True (உண்மை) = சரிபார்க்க [இயல்புநிலை]. ஆதரிக்கப்படுகிறது: Zip (libzip தேவை), Tar, Rar (rar நீட்டிப்பு தேவை)."

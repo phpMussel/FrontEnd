@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Serbian language data (last modified: 2026.12.01).
+# This file: Serbian language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "Листа екстензија датотека којима је дозвољено да садрже ПХП код, одвојених зарезима. Ако је детекција ПХП камелеонског напада омогућена, датотеке које садрже ПХП код, које имају екстензије које нису на овој листи, биће откривене као ПХП камелеон напади."
  files_chameleon_from_exe: "Потражите заглавља извршних датотека у датотекама које нису ни извршне ни признате архиве и извршне датотеке чија су заглавља нетачна. Лажно = Онемогућено; Истинито = Омогућено."
  files_chameleon_from_php: "Потражите ПХП заглавља у датотекама које нису ни ПХП датотеке ни признате архиве. Лажно = Онемогућено; Истинито = Омогућено."
- files_chameleon_to_archive: "Откријте нетачна заглавља у архивама и компримованим датотекама. Подржано: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. Лажно = Онемогућено; Истинито = Омогућено."
- files_chameleon_to_doc: "Потражите оффице документе чија су заглавља нетачна (Подржано: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). Лажно = Онемогућено; Истинито = Омогућено."
+ files_chameleon_to_archive: "Откријте нетачна заглавља у архивама и компримованим датотекама. Подржано: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. Лажно = Онемогућено; Истинито = Омогућено."
+ files_chameleon_to_doc: "Потражите оффице документе чија су заглавља нетачна (Подржано: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). Лажно = Онемогућено; Истинито = Омогућено."
  files_chameleon_to_img: "Потражите слике чија су заглавља нетачна (Подржано: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). Лажно = Онемогућено; Истинито = Омогућено."
  files_chameleon_to_pdf: "Потражите ПДФ датотеке чија су заглавља нетачна. Лажно = Онемогућено; Истинито = Омогућено."
  files_check_archives: "Покушати проверите садржај архиве? Лажно = Не проверавајте; Истинито = Проверите [Подразумевано]. Подржано: Zip/Зип (захтева либзип), Tar/Тар, Rar/Рар (захтева rar/рар екстензија)."

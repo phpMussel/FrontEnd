@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Marathi language data (last modified: 2026.12.03).
+# This file: Marathi language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "स्वल्पविरामाने विभक्त केलेल्या PHP कोड असण्याची परवानगी असलेल्या फाइल विस्तारांची यादी. जर PHP गिरगिट हल्ला शोध सक्षम असेल तर, ज्या फायलींमध्ये PHP कोड आहे, ज्यांचे विस्तार या यादीत नाहीत, त्या PHP गिरगिट हल्ला म्हणून आढळतील."
  files_chameleon_from_exe: "एक्झिक्युटेबल नसलेल्या आणि मान्यताप्राप्त संग्रह नसलेल्या फायलींमध्ये एक्झिक्युटेबल शीर्षलेख शोधा, आणि ज्यांचे शीर्षलेख चुकीचे आहेत असे एक्झिक्युटेबल शोधा. False = अक्षम करा; True = सक्षम करा."
  files_chameleon_from_php: "PHP फायली नसलेल्या आणि मान्यताप्राप्त संग्रह नसलेल्या फायलींमध्ये PHP शीर्षलेख शोधा. False = अक्षम करा; True = सक्षम करा."
- files_chameleon_to_archive: "संग्रह आणि संकुचित फायलींमध्ये चुकीचे शीर्षलेख शोधा. समर्थित: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False = अक्षम करा; True = सक्षम करा."
- files_chameleon_to_doc: "ज्या ऑफिस कागदपत्रांचे शीर्षलेख चुकीचे आहेत ते शोधा (समर्थित: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False = अक्षम करा; True = सक्षम करा."
+ files_chameleon_to_archive: "संग्रह आणि संकुचित फायलींमध्ये चुकीचे शीर्षलेख शोधा. समर्थित: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = अक्षम करा; True = सक्षम करा."
+ files_chameleon_to_doc: "ज्या ऑफिस कागदपत्रांचे शीर्षलेख चुकीचे आहेत ते शोधा (समर्थित: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False = अक्षम करा; True = सक्षम करा."
  files_chameleon_to_img: "ज्या प्रतिमांचे शीर्षलेख चुकीचे आहेत ते शोधा (समर्थित: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False = अक्षम करा; True = सक्षम करा."
  files_chameleon_to_pdf: "ज्या PDF फायलींचे शीर्षलेख चुकीचे आहेत ते शोधा. False = अक्षम करा; True = सक्षम करा."
  files_check_archives: "संग्रहातील मजकूर तपासण्याचा प्रयत्न करायचा? False = तपासू नका; True = तपासा [डीफॉल्ट]. समर्थित: Zip (libzip आवश्यक आहे), Tar, Rar (rar विस्तार आवश्यक आहे)."

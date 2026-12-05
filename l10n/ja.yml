@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Japanese language data (last modified: 2026.12.03).
+# This file: Japanese language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "カンマで区切られたＰＨＰコードを含むことができるファイル拡張子のリスト。 ＰＨＰカメレオン攻撃検出が有効になっている場合、このリストにない拡張子を持つＰＨＰコードを含むファイルは、ＰＨＰカメレオン攻撃として検出されます。"
  files_chameleon_from_exe: "実行ファイルでもなく実行ファイルのアーカイブとも認識できないファイル中の実行ヘッダーや不正なヘッダーの実行ファイルを探します。 False（偽） = オフ。 True（真） = オン。"
  files_chameleon_from_php: "ファイルでもなくＰＨＰアーカイブとも認識できないファイル中のＰＨＰヘッダーを探します。 False（偽） = オフ。 True（真） = オン。"
- files_chameleon_to_archive: "ヘッダーが正しくないアーカイブを探します（ＢＺ/ＢＺＩＰ２、ＧＺ/ＧＺＩＰ、ＬＺＦ、ＲＡＲ、ＺＩＰをサポートされています）。 False（偽） = オフ。 True（真） = オン。"
- files_chameleon_to_doc: "ヘッダーが正しくないオフィスドキュメントを探します（ＤＯＣ、ＤＯＴ、ＰＰＳ、ＰＰＴ、ＸＬＡ、ＸＬＳ、ＷＩＺをサポートされています）。 False（偽） = オフ。 True（真） = オン。"
+ files_chameleon_to_archive: "ヘッダーが正しくないアーカイブを探します（７Ｚ／７ＺＩＰ、ＡＡＲ、ＡＰＫ、ＡＲ／ＤＥＢ、ＢＺ／ＢＺＩＰ２、ＣＡＢ、ＥＡＲ、ＧＺ／ＧＺＩＰ、ＪＡＲ、ＬＨＡ／ＬＺＨ、ＬＺ４、ＬＺＦ、ＬＺＩＰ、ＲＡＲ、ＴＢＺ、ＴＧＺ、ＴＸＺ、ＴＺＳＴ、ＷＡＲ、ＸＺ、ＺＩＰ、ＺＳＴＤをサポートされています）。 False（偽） = オフ。 True（真） = オン。"
+ files_chameleon_to_doc: "ヘッダーが正しくないオフィスドキュメントを探します（ＤＯＣ、ＤＯＣＸ、ＤＯＴ、ＤＯＴＸ、ＯＤＰ、ＯＤＴ、ＯＤＳ、ＰＰＳ、ＰＰＴ、ＰＰＴＸ、ＸＬＡ、ＸＬＳ、ＸＬＳＸ、ＷＩＺをサポートされています）。 False（偽） = オフ。 True（真） = オン。"
  files_chameleon_to_img: "ヘッダーが正しくない画像ファイルを探します（ＢＭＰ、ＤＩＢ、ＰＮＧ、ＧＩＦ、ＪＰＥＧ、ＪＰＧ、ＸＣＦ、ＰＳＤ、ＰＤＤ、ＷＥＢＰをサポートされています）。 False（偽） = オフ。 True（真） = オン。"
  files_chameleon_to_pdf: "ヘッダーが正しくないＰＤＦファイルを探します。 False（偽） = オフ。 True（真） = オン。"
  files_check_archives: "アーカイブのコンテンツに対してチェックを試みるか否かについてです。 False（偽） = チェックしない; True（真） = チェックする（Default/デフォルト）。 Ｚｉｐ（ｌｉｂｚｉｐが必要です）、Ｔａｒ、Ｒａｒ（ｒａｒ拡張が必要です）をサポートされています。"

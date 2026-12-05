@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Croatian language data (last modified: 2026.12.01).
+# This file: Croatian language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "Popis ekstenzija datoteka kojima je dopušteno sadržavati PHP kôd, odvojenih zarezima. Ako je omogućeno otkrivanje PHP kameleonskog napada, datoteke koje sadrže PHP kod, a imaju ekstenzije koje nisu na ovom popisu, bit će otkrivene kao PHP kameleonski napadi."
  files_chameleon_from_exe: "Potražite izvršna zaglavlja u datotekama koje nisu ni izvršne ni prepoznate arhive te izvršne čija su zaglavlja netočna. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
  files_chameleon_from_php: "Potražite PHP zaglavlja u datotekama koje nisu ni PHP datoteke ni prepoznate arhive. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
- files_chameleon_to_archive: "Otkrijte netočna zaglavlja u arhivama i komprimiranim datotekama. Podržano: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
- files_chameleon_to_doc: "Potražite office dokumente čija su zaglavlja netočna (Podržano: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
+ files_chameleon_to_archive: "Otkrijte netočna zaglavlja u arhivama i komprimiranim datotekama. Podržano: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
+ files_chameleon_to_doc: "Potražite office dokumente čija su zaglavlja netočna (Podržano: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
  files_chameleon_to_img: "Potražite slike čija su zaglavlja netočna (Podržano: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
  files_chameleon_to_pdf: "Potražite PDF datoteke čija su zaglavlja netočna. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
  files_check_archives: "Pokušati provjeriti sadržaj arhive? False/Lažno = Ne provjeravajte; True/Istinito = Provjerite [Zadano]. Podržano: Zip (zahtijeva libzip), Tar, Rar (zahtijeva rar ekstenziju)."

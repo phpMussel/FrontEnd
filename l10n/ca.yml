@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Catalan language data (last modified: 2026.12.01).
+# This file: Catalan language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -82,8 +82,8 @@ config:
  files_can_contain_php_file_extensions: "Una llista d'extensions de fitxer que poden contenir codi PHP, separades per comes. Si la detecció d'atacs camaleònics PHP està activada, els fitxers que continguin codi PHP, que tinguin extensions que no figuren en aquesta llista, es detectaran com a atacs camaleònics PHP."
  files_chameleon_from_exe: "Cerqueu capçaleres executables en fitxers que no siguin executables ni arxius reconeguts i executables les capçaleres dels quals siguin incorrectes. False/Fals = Desactivat; True/Cert = Activat."
  files_chameleon_from_php: "Cerqueu capçaleres PHP en fitxers que no són ni fitxers PHP ni arxius reconeguts. False/Fals = Desactivat; True/Cert = Activat."
- files_chameleon_to_archive: "Detecteu capçaleres incorrectes en arxius i fitxers comprimits. Suport: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False/Fals = Desactivat; True/Cert = Activat."
- files_chameleon_to_doc: "Cerqueu documents d'oficina les capçaleres dels quals siguin incorrectes (Suport: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False/Fals = Desactivat; True/Cert = Activat."
+ files_chameleon_to_archive: "Detecteu capçaleres incorrectes en arxius i fitxers comprimits. Suport: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False/Fals = Desactivat; True/Cert = Activat."
+ files_chameleon_to_doc: "Cerqueu documents d'oficina les capçaleres dels quals siguin incorrectes (Suport: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False/Fals = Desactivat; True/Cert = Activat."
  files_chameleon_to_img: "Cerqueu imatges les capçaleres de les quals siguin incorrectes (Suport: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False/Fals = Desactivat; True/Cert = Activat."
  files_chameleon_to_pdf: "Cerqueu fitxers PDF les capçaleres dels quals siguin incorrectes. False/Fals = Desactivat; True/Cert = Activat."
  files_check_archives: "Comproveu el contingut dels arxius? False/Fals = No comproveu; True/Cert = Comproveu [Predeterminat]. Suport: Zip (requereix libzip), Tar, Rar (requereix l'extensió rar)."

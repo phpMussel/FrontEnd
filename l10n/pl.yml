@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Polish language data (last modified: 2026.12.03).
+# This file: Polish language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "Lista rozszerzeń plików, które mogą zawierać kod PHP, oddzielone przecinkami. Jeśli włączone jest wykrywanie ataku kameleona PHP, pliki zawierające kod PHP, które mają rozszerzenia, których nie ma na tej liście, będą wykrywane jako ataki kameleona PHP."
  files_chameleon_from_exe: "Wyszukaj wykonywalne nagłówki w plikach, które nie są ani plikami wykonywalnymi, ani rozpoznanymi archiwami, i plików wykonywalnych, których nagłówki są niepoprawne. False (Fałszywy) = Wyłączony; True (Prawdziwe) = Włączony."
  files_chameleon_from_php: "Search for PHP headers in files that are neither PHP files nor recognised archives. False (Fałszywy) = Wyłączony; True (Prawdziwe) = Włączony."
- files_chameleon_to_archive: "Wykryj nieprawidłowe nagłówki w archiwach i skompresowanych plikach. Obsługiwane: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False (Fałszywy) = Wyłączony; True (Prawdziwe) = Włączony."
- files_chameleon_to_doc: "Wyszukaj dokumenty biurowe, których nagłówki są niepoprawne (Obsługiwane: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False (Fałszywy) = Wyłączony; True (Prawdziwe) = Włączony."
+ files_chameleon_to_archive: "Wykryj nieprawidłowe nagłówki w archiwach i skompresowanych plikach. Obsługiwane: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False (Fałszywy) = Wyłączony; True (Prawdziwe) = Włączony."
+ files_chameleon_to_doc: "Wyszukaj dokumenty biurowe, których nagłówki są niepoprawne (Obsługiwane: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False (Fałszywy) = Wyłączony; True (Prawdziwe) = Włączony."
  files_chameleon_to_img: "Wyszukaj obrazy, których nagłówki są nieprawidłowe (Obsługiwane: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False (Fałszywy) = Wyłączony; True (Prawdziwe) = Włączony."
  files_chameleon_to_pdf: "Wyszukaj pliki PDF, których nagłówki są niepoprawne. False (Fałszywy) = Wyłączony; True (Prawdziwe) = Włączony."
  files_check_archives: "Czy należy sprawdzić zawartość archiwów? False (Fałszywy) = Nie sprawdzaj; True (Prawdziwe) = Sprawdzaj [Domyślna]. Obsługiwane: Zip (wymaga libzip), Tar, Rar (wymaga rozszerzenia rar)."

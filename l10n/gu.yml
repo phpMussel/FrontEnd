@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Gujarati language data (last modified: 2026.12.03).
+# This file: Gujarati language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "અલ્પવિરામ દ્વારા વિભાજિત, PHP કોડ સમાવવાની મંજૂરી ફાઇલ એક્સ્ટેંશનની સૂચિ. જો PHP કાચંડો હુમલો શોધ સક્ષમ કરેલ હોય, તો PHP કોડ ધરાવતી ફાઇલો, જેમાં એક્સ્ટેંશન છે જે આ સૂચિમાં નથી, તે PHP કાચંડો હુમલા તરીકે શોધવામાં આવશે."
  files_chameleon_from_exe: "ફાઇલોમાં એક્ઝેક્યુટેબલ હેડરો માટે શોધો કે જે ન તો એક્ઝિક્યુટેબલ છે કે ન તો માન્ય આર્કાઈવ્સ અને એક્ઝિક્યુટેબલ માટે જેના હેડરો ખોટા છે. False/ખોટા = બંધ; True/સાચું = પર."
  files_chameleon_from_php: "ફાઇલોમાં PHP હેડર્સ માટે શોધો કે જે ન તો PHP ફાઇલો છે કે ન તો ઓળખાયેલ આર્કાઇવ્સ. False/ખોટા = બંધ; True/સાચું = પર."
- files_chameleon_to_archive: "આર્કાઇવ્સ અને સંકુચિત ફાઇલોમાં ખોટા હેડરો શોધો. આધારભૂત: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False/ખોટા = બંધ; True/સાચું = પર."
- files_chameleon_to_doc: "ઓફિસ દસ્તાવેજો માટે શોધો જેના હેડર ખોટા છે (આધારભૂત: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False/ખોટા = બંધ; True/સાચું = પર."
+ files_chameleon_to_archive: "આર્કાઇવ્સ અને સંકુચિત ફાઇલોમાં ખોટા હેડરો શોધો. આધારભૂત: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False/ખોટા = બંધ; True/સાચું = પર."
+ files_chameleon_to_doc: "ઓફિસ દસ્તાવેજો માટે શોધો જેના હેડર ખોટા છે (આધારભૂત: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False/ખોટા = બંધ; True/સાચું = પર."
  files_chameleon_to_img: "છબીઓ માટે શોધો જેના હેડર ખોટા છે (આધારભૂત: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False/ખોટા = બંધ; True/સાચું = પર."
  files_chameleon_to_pdf: "પીડીએફ ફાઇલો માટે શોધો જેના હેડર ખોટા છે. False/ખોટા = બંધ; True/સાચું = પર."
  files_check_archives: "આર્કાઇવ્સની સામગ્રી તપાસવાનો પ્રયાસ કરો છો? False/ખોટા = તપાસશો નહીં; True/સાચું = તપાસો [ડિફૉલ્ટ]. આધારભૂત: Zip (libzip જરૂર છે), Tar, Rar (rar એક્સ્ટેંશનની જરૂર છે)."

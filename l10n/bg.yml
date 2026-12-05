@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bulgarian language data (last modified: 2026.12.01).
+# This file: Bulgarian language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "Списък с файлови разширения, които могат да съдържат PHP код, разделени със запетаи. Ако откриването на PHP хамелеон атака е активирано, файловете, които съдържат PHP код, които имат разширения, които не са в този списък, ще бъдат открити като PHP хамелеон атаки."
  files_chameleon_from_exe: "Търсете изпълними заглавки във файлове, които не са нито изпълними, нито разпознати архиви, и за изпълними файлове, чиито заглавки са неправилни. False (Невярно) = Изключен; True (Вярно) = Включен."
  files_chameleon_from_php: "Търсете PHP заглавки във файлове, които не са нито PHP файлове, нито разпознати архиви. False (Невярно) = Изключен; True (Вярно) = Включен."
- files_chameleon_to_archive: "Откриване на неправилни заглавки в архиви и компресирани файлове. Поддържа се: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False (Невярно) = Изключен; True (Вярно) = Включен."
- files_chameleon_to_doc: "Търсете документи на Office, чиито заглавки са неправилни (Поддържа се: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False (Невярно) = Изключен; True (Вярно) = Включен."
+ files_chameleon_to_archive: "Откриване на неправилни заглавки в архиви и компресирани файлове. Поддържа се: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False (Невярно) = Изключен; True (Вярно) = Включен."
+ files_chameleon_to_doc: "Търсете документи на Office, чиито заглавки са неправилни (Поддържа се: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False (Невярно) = Изключен; True (Вярно) = Включен."
  files_chameleon_to_img: "Търсете изображения, чиито заглавки са неправилни (Поддържа се: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False (Невярно) = Изключен; True (Вярно) = Включен."
  files_chameleon_to_pdf: "Търсете PDF файлове, чиито заглавки са неправилни. False (Невярно) = Изключен; True (Вярно) = Включен."
  files_check_archives: "Опит за проверка на съдържанието на архивите? False (Невярно) = Не проверявайте; True (Вярно) = Проверете [Стандарт]. Поддържа се: Zip (изисква libzip), Tar, Rar (изисква разширението rar)."

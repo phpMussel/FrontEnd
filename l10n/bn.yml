@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bangla language data (last modified: 2026.12.03).
+# This file: Bangla language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -82,8 +82,8 @@ config:
  files_can_contain_php_file_extensions: "PHP কোড ধারণ করার জন্য ফাইল এক্সটেনশনগুলোর তালিকা, কমা দ্বারা পৃথক করা। যদি PHP chameleon হামলার সনাক্তকরণ সক্রিয় থাকে, PHP কোড ধারণকারী ফাইলগুলি, এই তালিকায় না এমন এক্সটেনশানগুলিকে PHP chameleon আক্রমণ হিসাবে সনাক্ত করা হবে।"
  files_chameleon_from_exe: "এক্সিকিউটেবল করা হয় না বা আর্কাইভ হিসাবে স্বীকৃত নয় যে এক্সিকিউটেবল হেডারগুলিকে অনুসন্ধান করুন, এবং এক্সিকিউটেবলের জন্য অনুসন্ধান করুন যার শিরোনামগুলি ভুল। False = না; True = হাঁ।"
  files_chameleon_from_php: "PHP হেডার মধ্যে আছে ফাইল যে PHP ফাইল নয় বা স্বীকৃত আর্কাইভ নয় অনুসন্ধান করুন। False = না; True = হাঁ।"
- files_chameleon_to_archive: "আর্কাইভ এবং সংকুচিত ফাইল ভুল হেডার সনাক্ত করুন। সমর্থিত: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP। False = না; True = হাঁ।"
- files_chameleon_to_doc: "অফিসের দস্তাবেজগুলির অনুসন্ধান করুন যার শিরোনামগুলি ভুল (সমর্থিত: DOC, DOT, PPS, PPT, XLA, XLS, WIZ)। False = না; True = হাঁ।"
+ files_chameleon_to_archive: "আর্কাইভ এবং সংকুচিত ফাইল ভুল হেডার সনাক্ত করুন। সমর্থিত: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD। False = না; True = হাঁ।"
+ files_chameleon_to_doc: "অফিসের দস্তাবেজগুলির অনুসন্ধান করুন যার শিরোনামগুলি ভুল (সমর্থিত: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ)। False = না; True = হাঁ।"
  files_chameleon_to_img: "চিত্রগুলির জন্য অনুসন্ধান করুন যার শিরোনামগুলি ভুল (সমর্থিত: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP)। False = না; True = হাঁ।"
  files_chameleon_to_pdf: "PDF ফাইলগুলি অনুসন্ধান করুন যার শিরোনামগুলি ভুল। False = না; True = হাঁ।"
  files_check_archives: "আর্কাইভের বিষয়বস্তু পরীক্ষা করার চেষ্টা? False = চেক করবেন না; True = চেক করুন [ডিফল্ট]। সমর্থিত: Zip (libzip প্রয়োজন), Tar, Rar (rar এক্সটেনশন প্রয়োজন)।"

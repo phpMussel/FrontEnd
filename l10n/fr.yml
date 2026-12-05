@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: French language data (last modified: 2026.12.01).
+# This file: French language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -96,8 +96,8 @@ config:
  files_can_contain_php_file_extensions: "Une liste d'extensions de fichiers autorisés à contenir du code PHP, séparés par des virgules. Si la détection des attaques de caméléon PHP est activée, les fichiers qui contiennent du code PHP, qui ont des extensions qui ne sont pas sur cette liste, seront détectés comme des attaques de caméléon PHP."
  files_chameleon_from_exe: "Vérifier pour les en-têtes d'exécutables dans les fichiers qui ne sont pas fichiers exécutable ni reconnue comme archives et pour exécutables dont les en-têtes sont incorrects. False = Désactivé\_; True = Activé."
  files_chameleon_from_php: "Vérifier pour les en-têtes PHP dans les fichiers qui ne sont pas de PHP ni reconnue comme archives. False = Désactivé\_; True = Activé."
- files_chameleon_to_archive: "Détecter les en-têtes incorrects dans les archives et les fichiers compressés. Supporté\_: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False = Désactivé\_; True = Activé."
- files_chameleon_to_doc: "Vérifier pour les documents office dont les en-têtes sont incorrects (Supporté\_: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False = Désactivé\_; True = Activé."
+ files_chameleon_to_archive: "Détecter les en-têtes incorrects dans les archives et les fichiers compressés. Supporté\_: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Désactivé\_; True = Activé."
+ files_chameleon_to_doc: "Vérifier pour les documents office dont les en-têtes sont incorrects (Supporté\_: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False = Désactivé\_; True = Activé."
  files_chameleon_to_img: "Vérifier pour les images dont les en-têtes sont incorrects (Supporté\_: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False = Désactivé\_; True = Activé."
  files_chameleon_to_pdf: "Vérifier pour les fichiers PDF dont les en-têtes sont incorrects. False = Désactivé\_; True = Activé."
  files_check_archives: "Essayer vérifier les contenus des archives\_? False = Non (ne pas vérifier)\_; True = Oui (vérifier) [Défaut]. Supporté\_: Zip (nécessite libzip), Tar, Rar (nécessite l'extension rar)."

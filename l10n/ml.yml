@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malayalam language data (last modified: 2026.12.03).
+# This file: Malayalam language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "കോമകളാൽ വേർതിരിച്ച്, PHP കോഡ് ഉൾക്കൊള്ളാൻ അനുവദനീയമായ ഫയൽ എക്സ്റ്റെൻഷനുകളുടെ ഒരു പട്ടിക. PHP chameleon ആക്രമണ കണ്ടെത്തൽ പ്രാപ്തമാക്കിയിട്ടുണ്ടെങ്കിൽ, ഈ ലിസ്റ്റിൽ ഇല്ലാത്ത എക്സ്റ്റൻഷനുകളുള്ള PHP കോഡ് അടങ്ങിയ ഫയലുകൾ PHP chameleon ആക്രമണങ്ങളായി കണ്ടെത്തപ്പെടും."
  files_chameleon_from_exe: "എക്സിക്യൂട്ടബിൾ അല്ലാത്തതോ തിരിച്ചറിഞ്ഞിട്ടില്ല ആർക്കൈവുകളോ അല്ലാത്ത ഫയലുകളിൽ എക്സിക്യൂട്ടബിൾ ഹെഡറുകൾക്കായും തെറ്റായ ഹെഡറുകൾ ഉള്ള എക്സിക്യൂട്ടബിൾ ഹെഡറുകൾക്കായും തിരയുക. False = ഓഫാകും; True = ഓണാകും."
  files_chameleon_from_php: "PHP ഫയലുകളോ തിരിച്ചറിഞ്ഞിട്ടില്ല ആർക്കൈവുകളോ അല്ലാത്ത ഫയലുകളിൽ PHP ഹെഡറുകൾക്കായി തിരയുക. False = ഓഫാകും; True = ഓണാകും."
- files_chameleon_to_archive: "ആർക്കൈവുകളിലും കംപ്രസ് ചെയ്ത ഫയലുകളിലും തെറ്റായ ഹെഡറുകൾ കണ്ടെത്തുക. പിന്തുണയ്ക്കുന്ന ഫോർമാറ്റുകൾ: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False = ഓഫാകും; True = ഓണാകും."
- files_chameleon_to_doc: "ഹെഡറുകൾ തെറ്റുള്ള ഓഫീസ് പ്രമാണങ്ങൾക്കായി തിരയുക (പിന്തുണയ്ക്കുന്ന ഫോർമാറ്റുകൾ: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False = ഓഫാകും; True = ഓണാകും."
+ files_chameleon_to_archive: "ആർക്കൈവുകളിലും കംപ്രസ് ചെയ്ത ഫയലുകളിലും തെറ്റായ ഹെഡറുകൾ കണ്ടെത്തുക. പിന്തുണയ്ക്കുന്ന ഫോർമാറ്റുകൾ: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = ഓഫാകും; True = ഓണാകും."
+ files_chameleon_to_doc: "ഹെഡറുകൾ തെറ്റുള്ള ഓഫീസ് പ്രമാണങ്ങൾക്കായി തിരയുക (പിന്തുണയ്ക്കുന്ന ഫോർമാറ്റുകൾ: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False = ഓഫാകും; True = ഓണാകും."
  files_chameleon_to_img: "ഹെഡറുകൾ തെറ്റുള്ള ചിത്രങ്ങൾക്കായി തിരയുക (പിന്തുണയ്ക്കുന്ന ഫോർമാറ്റുകൾ: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False = ഓഫാകും; True = ഓണാകും."
  files_chameleon_to_pdf: "ഹെഡറുകൾ തെറ്റുള്ള PDF ഫയലുകൾക്കായി തിരയുക. False = ഓഫാകും; True = ഓണാകും."
  files_check_archives: "ആർക്കൈവുകളിലെ ഉള്ളടക്കങ്ങൾ പരിശോധിക്കാൻ ശ്രമിക്കണോ? False = പരിശോധിക്കരുത്; True = പരിശോധിക്കുക [സ്ഥിരസ്ഥിതി]. പിന്തുണയ്ക്കുന്ന: Zip (libzip ആവശ്യമാണ്), Tar, Rar (rar എക്സ്റ്റൻഷൻ ആവശ്യമാണ്)."

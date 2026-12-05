@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: English language data (last modified: 2026.11.27).
+# This file: English language data (last modified: 2026.12.05).
 ##/
 
 Glossary: !lazy
@@ -78,8 +78,8 @@ config:
  files_chameleon_from_php:
   en-AU: "Search for PHP headers in files that are neither PHP files nor recognised archives. False = Off; True = On."
   [en-CA, en-US]: "Search for PHP headers in files that are neither PHP files nor recognized archives. False = Off; True = On."
- files_chameleon_to_archive: "Detect incorrect headers in archives and compressed files. Supported: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False = Off; True = On."
- files_chameleon_to_doc: "Search for office documents whose headers are incorrect (Supported: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False = Off; True = On."
+ files_chameleon_to_archive: "Detect incorrect headers in archives and compressed files. Supported: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Off; True = On."
+ files_chameleon_to_doc: "Search for office documents whose headers are incorrect (Supported: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False = Off; True = On."
  files_chameleon_to_img: "Search for images whose headers are incorrect (Supported: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False = Off; True = On."
  files_chameleon_to_pdf: "Search for PDF files whose headers are incorrect. False = Off; True = On."
  files_check_archives: "Attempt to check the contents of archives? False = Don't check; True = Check [Default]. Supported: Zip (requires libzip), Tar, Rar (requires the rar extension)."

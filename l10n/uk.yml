@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Ukrainian language data (last modified: 2026.12.01).
+# This file: Ukrainian language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -82,8 +82,8 @@ config:
  files_can_contain_php_file_extensions: "Список розширень файлів, які можуть містити код PHP, розділений комами. Якщо виявлення атак PHP-хамелеон увімкнено, файли, які містять PHP-код і мають розширення, яких немає в цьому списку, будуть виявлені як атаки PHP-хамелеон."
  files_chameleon_from_exe: "Шукайте заголовки виконуваних файлів у файлах, які не є ні виконуваними файлами, ні розпізнаними архівами, а також виконувані файли, заголовки яких є неправильними. False = Вимкнено; True = Увімкнено."
  files_chameleon_from_php: "Шукайте заголовки PHP у файлах, які не є ані файлами PHP, ані розпізнаними архівами. False = Вимкнено; True = Увімкнено."
- files_chameleon_to_archive: "Виявляти неправильні заголовки в архівах і стиснутих файлах. Підтримки: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False = Вимкнено; True = Увімкнено."
- files_chameleon_to_doc: "Пошук офісних документів із неправильними заголовками (Підтримки: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False = Вимкнено; True = Увімкнено."
+ files_chameleon_to_archive: "Виявляти неправильні заголовки в архівах і стиснутих файлах. Підтримки: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Вимкнено; True = Увімкнено."
+ files_chameleon_to_doc: "Пошук офісних документів із неправильними заголовками (Підтримки: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False = Вимкнено; True = Увімкнено."
  files_chameleon_to_img: "Пошук зображень із неправильними заголовками (Підтримки: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False = Вимкнено; True = Увімкнено."
  files_chameleon_to_pdf: "Пошук PDF-файлів із неправильними заголовками. False = Вимкнено; True = Увімкнено."
  files_check_archives: "Спроба перевірити вміст архівів? False = Не перевіряйте; True = Перевір [Стандарт]. Підтримки: Zip (вимагає libzip), Tar, Rar (вимагає розширення rar)."

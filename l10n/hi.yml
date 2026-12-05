@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Hindi language data (last modified: 2026.12.03).
+# This file: Hindi language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -82,8 +82,8 @@ config:
  files_can_contain_php_file_extensions: "फाइल एक्सटेंशन की एक सूची PHP कोड रखने की अनुमति है, कॉमा द्वारा अलग। यदि PHP गिरगिट हमले का पता लगाने सक्षम है, जिन फाइलों में PHP कोड है, जिनमें एक्सटेंशन हैं जो इस सूची में नहीं हैं, को PHP गिरगिट के हमलों के रूप में पहचाना जाएगा।"
  files_chameleon_from_exe: "फाइलों में एक्जिक्यूटिव हेडर की खोज करें, जो न तो निष्पादन योग्य हैं और न ही अभिलेखीय अभिलेखागार हैं और जिनके हेडर गलत हैं। False (असत्य) = अक्षम; True (सत्य) = सक्षम।"
  files_chameleon_from_php: "फाइलों में PHP हेडर के लिए खोजें, जो न तो PHP फाइलें अभिलेखीय मान्यता प्राप्त नहीं हैं। False (असत्य) = अक्षम; True (सत्य) = सक्षम।"
- files_chameleon_to_archive: "अभिलेखागार और संपीड़ित फाइलों में गलत शीर्षलेख खोजें। समर्थित: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP। False (असत्य) = अक्षम; True (सत्य) = सक्षम।"
- files_chameleon_to_doc: "कार्यालय दस्तावेज़ों के लिए खोजें जिनके हेडर गलत हैं (समर्थित: DOC, DOT, PPS, PPT, XLA, XLS, WIZ)। False (असत्य) = अक्षम; True (सत्य) = सक्षम।"
+ files_chameleon_to_archive: "अभिलेखागार और संपीड़ित फाइलों में गलत शीर्षलेख खोजें। समर्थित: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD। False (असत्य) = अक्षम; True (सत्य) = सक्षम।"
+ files_chameleon_to_doc: "कार्यालय दस्तावेज़ों के लिए खोजें जिनके हेडर गलत हैं (समर्थित: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ)। False (असत्य) = अक्षम; True (सत्य) = सक्षम।"
  files_chameleon_to_img: "उन छवियों के लिए खोजें जिनके शीर्षलेख गलत हैं (समर्थित: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP)। False (असत्य) = अक्षम; True (सत्य) = सक्षम।"
  files_chameleon_to_pdf: "PDF फाइलों के लिए खोजें जिनके हेडर गलत हैं। False (असत्य) = अक्षम; True (सत्य) = सक्षम।"
  files_check_archives: "अभिलेखागार की सामग्री की जांच करने का प्रयास? False (असत्य) = उन्हें जांच न करें; True (सत्य) = उन्हें जांच [डिफ़ॉल्ट]। समर्थित: Zip (libzip की आवश्यकता है), Tar, Rar (rar विस्तार की आवश्यकता है)।"

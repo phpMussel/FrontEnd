@@ -128,11 +128,11 @@ config:
   zh-Hans: "在既不是 PHP 文件也不是可识别压缩包的文件中搜索 PHP 头。 False（假） = 关闭； True（真） = 开启。"
   zh-Hant: "在既不是 PHP 檔案也不是可識別壓縮檔的檔案中搜尋 PHP 標頭。 False（假） = 關閉； True（真） = 開啟。"
  files_chameleon_to_archive:
-  zh-Hans: "检测压缩包和压缩文件中不正确的文件头。 支持：BZ/BZIP2、GZ/GZIP、LZF、RAR、ZIP。 False（假） = 关闭； True（真） = 开启。"
-  zh-Hant: "偵測壓縮檔和壓縮檔案中不正確的標頭。 支援：BZ/BZIP2、GZ/GZIP、LZF、RAR、ZIP。 False（假） = 關閉； True（真） = 開啟。"
+  zh-Hans: "检测压缩包和压缩文件中不正确的文件头。 支持：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、JAR、LHA/LZH、LZ4、LZF、LZIP、RAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、ZIP、ZSTD。 False（假） = 关闭； True（真） = 开启。"
+  zh-Hant: "偵測壓縮檔和壓縮檔案中不正確的標頭。 支援：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、JAR、LHA/LZH、LZ4、LZF、LZIP、RAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、ZIP、ZSTD。 False（假） = 關閉； True（真） = 開啟。"
  files_chameleon_to_doc:
-  zh-Hans: "搜索文件头不正确的办公文档（支持：DOC、DOT、PPS、PPT、XLA、XLS、WIZ）。 False（假） = 关闭； True（真） = 开启。"
-  zh-Hant: "搜尋標頭不正確的辦公文檔（支援：DOC、DOT、PPS、PPT、XLA、XLS、WIZ）。 False（假） = 關閉； True（真） = 開啟。"
+  zh-Hans: "搜索文件头不正确的办公文档（支持：DOC、DOCX、DOT、DOTX、ODP、ODT、ODS、PPS、PPT、PPTX、XLA、XLS、XLSX、WIZ）。 False（假） = 关闭； True（真） = 开启。"
+  zh-Hant: "搜尋標頭不正確的辦公文檔（支援：DOC、DOCX、DOT、DOTX、ODP、ODT、ODS、PPS、PPT、PPTX、XLA、XLS、XLSX、WIZ）。 False（假） = 關閉； True（真） = 開啟。"
  files_chameleon_to_img:
   zh-Hans: "搜索文件头不正确的图像（支持：BMP、DIB、PNG、GIF、JPEG、JPG、XCF、PSD、PDD、WEBP）。 False（假） = 关闭； True（真） = 开启。"
   zh-Hant: "搜尋標頭不正確的圖片（支援：BMP、DIB、PNG、GIF、JPEG、JPG、XCF、PSD、PDD、WEBP）。 False（假） = 關閉； True（真） = 開啟。"

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Urdu language data (last modified: 2026.12.01).
+# This file: Urdu language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "فائل کی توسیع کی ایک فہرست PHP کوڈ پر مشتمل ہونے کی اجازت دیتا ہے، جو کمم کے ذریعہ الگ ہوتی ہے. اگر PHP کی چیلنج حملے کا پتہ چلتا ہے تو، PHP کوڈ پر مشتمل فائلوں، جو اس فہرست پر مشتمل نہیں ہیں، اس PHP کی چیلنج حملوں کے طور پر پتہ چلا جائے گا."
  files_chameleon_from_exe: "نہ تو چلنے نہ ہی تسلیم کیا آرکائیوز ہیں کہ فائلوں میں اور چلنے جن ہیڈرز غلط ہیں کے لیے کارکردگی قابل ہیڈرز کے لیے تلاش کریں. False (جھوٹی) = بند; True (سچے) = پر."
  files_chameleon_from_php: "نہ تو PHP فائلوں کو نہ پہچان لیا آرکائیوز ہیں کہ فائلوں میں PHP ہیڈر لیے تلاش. False (جھوٹی) = بند; True (سچے) = پر."
- files_chameleon_to_archive: "آرکائیو اور کمپریسڈ فائلوں میں غلط ہیڈر کا پتہ لگائیں. تائید: BZ/BZIP2، GZ/GZIP، LZF، RAR، ZIP False (جھوٹی) = بند; True (سچے) = پر."
- files_chameleon_to_doc: "جن ہیڈرز غلط ہیں دفتر کی دستاویزات کے لیے تلاش کریں (تائید: DOC، ڈاٹ، پی پی ایس، PPT، XLA، XLS، جانکار). False (جھوٹی) = بند; True (سچے) = پر."
+ files_chameleon_to_archive: "آرکائیو اور کمپریسڈ فائلوں میں غلط ہیڈر کا پتہ لگائیں. تائید: 7Z/7ZIP، AAR، APK، AR/DEB، BZ/BZIP2، CAB، EAR، GZ/GZIP، JAR، LHA/LZH، LZ4، LZF، LZIP، RAR، TBZ، TGZ، TXZ، TZST، WAR، XZ، ZIP، ZSTD. False (جھوٹی) = بند; True (سچے) = پر."
+ files_chameleon_to_doc: "جن ہیڈرز غلط ہیں دفتر کی دستاویزات کے لیے تلاش کریں (تائید: DOC، DOCX، DOT، DOTX، ODP، ODT، ODS، PPS، PPT، PPTX، XLA، XLS، XLSX، WIZ). False (جھوٹی) = بند; True (سچے) = پر."
  files_chameleon_to_img: "جن ہیڈرز ہیں تصاویر کے لیے تلاش غلط (تائید: BMP، DIB، PNG، GIF، JPEG، JPG، XCF، PSD، PDD، WEBP). False (جھوٹی) = بند; True (سچے) = پر."
  files_chameleon_to_pdf: "PDF فائلوں جن ہیڈرز غلط ہیں کے لیے تلاش کریں. False (جھوٹی) = بند; True (سچے) = پر."
  files_check_archives: "ابلیھاگاروں کے مندرجات کو چیک کرنے کی کوشش؟ False (جھوٹی) = چیک نہ کریں؛ True (سچے) = چیک کریں [پہلے سے طے شدہ]. تائید: Zip (libzip کی ضرورت ہے)، Tar، Rar (rar توسیع کی ضرورت ہے)."

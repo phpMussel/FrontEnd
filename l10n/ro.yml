@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Romanian language data (last modified: 2026.12.01).
+# This file: Romanian language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "O listă de extensii de fișiere autorizate să conțină cod PHP, separate prin virgule. Dacă detectarea atacurilor PHP cameleon este activată, fișierele care conțin cod PHP, care au extensii care nu sunt în această listă, vor fi detectate ca atacuri PHP cameleon."
  files_chameleon_from_exe: "Căutați antete executabile în fișiere care nu sunt nici executabile, nici arhive recunoscute și executabile ale căror anteturi sunt incorecte. False = Dezactivat; True = Activat."
  files_chameleon_from_php: "Căutați antete PHP în fișiere care nu sunt nici fișiere PHP, nici arhive recunoscute. False = Dezactivat; True = Activat."
- files_chameleon_to_archive: "Detectați antete incorecte în arhive și fișiere comprimate. Recunoscut: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False = Dezactivat; True = Activat."
- files_chameleon_to_doc: "Căutați documente de office ale căror anteturi sunt incorecte (Recunoscut: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False = Dezactivat; True = Activat."
+ files_chameleon_to_archive: "Detectați antete incorecte în arhive și fișiere comprimate. Recunoscut: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Dezactivat; True = Activat."
+ files_chameleon_to_doc: "Căutați documente de office ale căror anteturi sunt incorecte (Recunoscut: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False = Dezactivat; True = Activat."
  files_chameleon_to_img: "Căutați imagini ale căror anteturi sunt incorecte (Recunoscut: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False = Dezactivat; True = Activat."
  files_chameleon_to_pdf: "Căutați fișiere PDF ale căror anteturi sunt incorecte. False = Dezactivat; True = Activat."
  files_check_archives: "Încercați să verificați conținutul arhivelor? False = Nu verifica; True = Verifica [Implicit]. Recunoscut: Zip (necesită libzip), Tar, Rar (necesită extensia rar)."

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Hebrew language data (last modified: 2026.12.03).
+# This file: Hebrew language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -82,8 +82,8 @@ config:
  files_can_contain_php_file_extensions: "רשימה של סיומות קבצים המורשות להכיל קוד PHP, מופרדים בפסיקים. אם זיהוי התקפת זיקית PHP מופעל, קבצים המכילים קוד PHP, שיש להם הרחבות שאינן ברשימה זו, יתגלו כהתקפות זיקית PHP."
  files_chameleon_from_exe: "חפש כותרות הפעלה בקבצים שאינם קובצי הפעלה או ארכיונים מוכרים וכן קובצי הפעלה שהכותרות שלהם שגויות. False = כבוי; True = דלוק."
  files_chameleon_from_php: "חפש כותרות PHP בקבצים שאינם קבצי PHP או ארכיונים מוכרים. False = כבוי; True = דלוק."
- files_chameleon_to_archive: "זיהוי כותרות שגויות בארכיונים ובקבצים דחוסים. (נתמך: BZ/BZIP2 ,GZ/GZIP ,LZF ,RAR ,ZIP). False = כבוי; True = דלוק."
- files_chameleon_to_doc: "חפש מסמכי office שהכותרות שלהם שגויות (נתמך: DOC ,DOT ,PPS ,PPT ,XLA ,XLS ,WIZ). False = כבוי; True = דלוק."
+ files_chameleon_to_archive: "זיהוי כותרות שגויות בארכיונים ובקבצים דחוסים. (נתמך: 7Z/7ZIP ,AAR ,APK ,AR/DEB ,BZ/BZIP2 ,CAB ,EAR ,GZ/GZIP ,JAR ,LHA/LZH ,LZ4 ,LZF ,LZIP ,RAR ,TBZ ,TGZ ,TXZ ,TZST ,WAR ,XZ ,ZIP ,ZSTD). False = כבוי; True = דלוק."
+ files_chameleon_to_doc: "חפש מסמכי office שהכותרות שלהם שגויות (נתמך: DOC ,DOCX ,DOT ,DOTX ,ODP ,ODT ,ODS ,PPS ,PPT ,PPTX ,XLA ,XLS ,XLSX ,WIZ). False = כבוי; True = דלוק."
  files_chameleon_to_img: "חפש תמונות שהכותרות שלהן שגויות (נתמך: BMP ,DIB ,PNG ,GIF ,JPEG ,JPG ,XCF ,PSD ,PDD ,WEBP). False = כבוי; True = דלוק."
  files_chameleon_to_pdf: "חפש קבצי PDF שהכותרות שלהם שגויות. False = כבוי; True = דלוק."
  files_check_archives: "ניסיון לבדוק את תוכן הארכיון? False = אל תבדוק את זה; True = תבדוק את זה [סטנדרטי]. נתמך: Zip (דורש libzip), Tar ,Rar (דורש סיומת rar)."

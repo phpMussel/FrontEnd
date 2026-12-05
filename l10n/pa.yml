@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Punjabi language data (last modified: 2026.12.03).
+# This file: Punjabi language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "PHP ਕੋਡ ਰੱਖਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿੱਤੀ ਗਈ ਫਾਈਲ ਐਕਸਟੈਂਸ਼ਨਾਂ ਦੀ ਇੱਕ ਸੂਚੀ, ਕਾਮਿਆਂ ਦੁਆਰਾ ਵੱਖ ਕੀਤੀ ਗਈ। ਜੇਕਰ PHP ਗਿਰਗਿਟ ਹਮਲੇ ਦੀ ਖੋਜ ਨੂੰ ਕਿਰਿਆਸ਼ੀਲ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਫਾਈਲਾਂ ਜਿਹਨਾਂ ਵਿੱਚ PHP ਕੋਡ ਹੁੰਦਾ ਹੈ, ਜਿਹਨਾਂ ਵਿੱਚ ਐਕਸਟੈਂਸ਼ਨਾਂ ਹਨ ਜੋ ਇਸ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ ਹਨ, ਨੂੰ PHP ਗਿਰਗਿਟ ਹਮਲੇ ਵਜੋਂ ਖੋਜਿਆ ਜਾਵੇਗਾ।"
  files_chameleon_from_exe: "ਉਹਨਾਂ ਫਾਈਲਾਂ ਵਿੱਚ ਐਗਜ਼ੀਕਿਊਟੇਬਲ ਸਿਰਲੇਖਾਂ ਦੀ ਖੋਜ ਕਰੋ ਜੋ ਨਾ ਤਾਂ ਐਗਜ਼ੀਕਿਊਟੇਬਲ ਹਨ ਅਤੇ ਨਾ ਹੀ ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਪੁਰਾਲੇਖ ਹਨ ਅਤੇ ਉਹਨਾਂ ਐਗਜ਼ੀਕਿਊਟੇਬਲਾਂ ਲਈ ਜਿਨ੍ਹਾਂ ਦੇ ਸਿਰਲੇਖ ਗਲਤ ਹਨ। False = ਬੰਦ; True = ਚਾਲੂ।"
  files_chameleon_from_php: "ਉਹਨਾਂ ਫਾਈਲਾਂ ਵਿੱਚ PHP ਸਿਰਲੇਖਾਂ ਦੀ ਖੋਜ ਕਰੋ ਜੋ ਨਾ ਤਾਂ PHP ਫਾਈਲਾਂ ਹਨ ਅਤੇ ਨਾ ਹੀ ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਆਰਕਾਈਵ ਹਨ। False = ਬੰਦ; True = ਚਾਲੂ।"
- files_chameleon_to_archive: "ਪੁਰਾਲੇਖਾਂ ਅਤੇ ਸੰਕੁਚਿਤ ਫਾਈਲਾਂ ਵਿੱਚ ਗਲਤ ਸਿਰਲੇਖਾਂ ਦਾ ਪਤਾ ਲਗਾਓ। ਸਮਰਥਿਤ: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False = ਬੰਦ; True = ਚਾਲੂ।"
- files_chameleon_to_doc: "ਦਫਤਰੀ ਦਸਤਾਵੇਜ਼ਾਂ ਦੀ ਖੋਜ ਕਰੋ ਜਿਨ੍ਹਾਂ ਦੇ ਸਿਰਲੇਖ ਗਲਤ ਹਨ। ਸਮਰਥਿਤ: DOC, DOT, PPS, PPT, XLA, XLS, WIZ. False = ਬੰਦ; True = ਚਾਲੂ।"
+ files_chameleon_to_archive: "ਪੁਰਾਲੇਖਾਂ ਅਤੇ ਸੰਕੁਚਿਤ ਫਾਈਲਾਂ ਵਿੱਚ ਗਲਤ ਸਿਰਲੇਖਾਂ ਦਾ ਪਤਾ ਲਗਾਓ। ਸਮਰਥਿਤ: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = ਬੰਦ; True = ਚਾਲੂ।"
+ files_chameleon_to_doc: "ਦਫਤਰੀ ਦਸਤਾਵੇਜ਼ਾਂ ਦੀ ਖੋਜ ਕਰੋ ਜਿਨ੍ਹਾਂ ਦੇ ਸਿਰਲੇਖ ਗਲਤ ਹਨ। ਸਮਰਥਿਤ: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ. False = ਬੰਦ; True = ਚਾਲੂ।"
  files_chameleon_to_img: "ਉਹਨਾਂ ਚਿੱਤਰਾਂ ਦੀ ਖੋਜ ਕਰੋ ਜਿਹਨਾਂ ਦੇ ਸਿਰਲੇਖ ਗਲਤ ਹਨ। ਸਮਰਥਿਤ: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP. False = ਬੰਦ; True = ਚਾਲੂ।"
  files_chameleon_to_pdf: "ਉਹਨਾਂ PDF ਫਾਈਲਾਂ ਦੀ ਖੋਜ ਕਰੋ ਜਿਹਨਾਂ ਦੇ ਸਿਰਲੇਖ ਗਲਤ ਹਨ। False = ਬੰਦ; True = ਚਾਲੂ।"
  files_check_archives: "ਆਰਕਾਈਵ ਦੀ ਸਮੱਗਰੀ ਦੀ ਜਾਂਚ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼? False = ਜਾਂਚ ਨਾ ਕਰੋ; True = ਜਾਂਚ ਕਰੋ [ਡਿਫਾਲਟ]। ਸਮਰਥਿਤ: Zip (libzip ਦੀ ਲੋੜ ਹੈ), Tar, Rar (rar ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਲੋੜ ਹੈ)।"

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malay language data (last modified: 2026.12.01).
+# This file: Malay language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "Senarai sambungan fail yang dibenarkan mengandungi kod PHP, dipisahkan dengan koma. Jika pengesanan serangan chameleon PHP didayakan, fail yang mengandungi kod PHP, yang mempunyai sambungan yang tiada dalam senarai ini, akan dikesan sebagai serangan chameleon PHP."
  files_chameleon_from_exe: "Cari pengepala yang boleh dilaksanakan dalam fail, yang bukan arkib yang boleh dilaksanakan mahupun arkib yang diiktiraf, dan untuk fail yang boleh dilaksanakan yang pengepalanya tidak betul. False = Dimatikan; True = Dihidupkan."
  files_chameleon_from_php: "Cari pengepala PHP dalam fail yang bukan fail PHP mahupun arkib yang diiktiraf. False = Dimatikan; True = Dihidupkan."
- files_chameleon_to_archive: "Kesan pengepala yang salah dalam arkib dan fail termampat. Disokong: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False = Dimatikan; True = Dihidupkan."
- files_chameleon_to_doc: "Cari dokumen pejabat yang pengepalanya tidak betul (Disokong: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False = Dimatikan; True = Dihidupkan."
+ files_chameleon_to_archive: "Kesan pengepala yang salah dalam arkib dan fail termampat. Disokong: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Dimatikan; True = Dihidupkan."
+ files_chameleon_to_doc: "Cari dokumen pejabat yang pengepalanya tidak betul (Disokong: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False = Dimatikan; True = Dihidupkan."
  files_chameleon_to_img: "Cari imej yang pengepalanya tidak betul (Disokong: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False = Dimatikan; True = Dihidupkan."
  files_chameleon_to_pdf: "Cari fail PDF yang pengepalanya tidak betul. False = Dimatikan; True = Dihidupkan."
  files_check_archives: "Cuba menyemak kandungan arkib? False = Jangan semak; True = Semak [Lalai]. Disokong: Zip (memerlukan libzip), Tar, Rar (memerlukan sambungan rar)."

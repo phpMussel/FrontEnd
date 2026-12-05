@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Swedish language data (last modified: 2026.12.03).
+# This file: Swedish language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "En lista över filändelser som kan innehålla PHP-kod, åtskilda av komma. Om detektion av PHP-kameleonattacker är aktiverad, kommer filer som innehåller PHP-kod, som har tillägg som inte finns på den här listan, kommer att upptäckas som PHP-kameleonattacker."
  files_chameleon_from_exe: "Sök efter körbara rubriker i filer som varken är körbara eller erkända arkiv och för körbara filer vars rubriker är felaktiga. False = Av; True = På."
  files_chameleon_from_php: "Sök efter PHP-rubrik i filer som varken är PHP-filer eller erkända arkiv. False = Av; True = På."
- files_chameleon_to_archive: "Upptäck felaktiga rubriker i arkiv och komprimerade filer. Stöds: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False = Av; True = På."
- files_chameleon_to_doc: "Sök efter kontorsdokument vars rubriker är felaktiga (Stöds: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False = Av; True = På."
+ files_chameleon_to_archive: "Upptäck felaktiga rubriker i arkiv och komprimerade filer. Stöds: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Av; True = På."
+ files_chameleon_to_doc: "Sök efter kontorsdokument vars rubriker är felaktiga (Stöds: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False = Av; True = På."
  files_chameleon_to_img: "Sök efter bilder vars rubriker är felaktiga (Stöds: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False = Av; True = På."
  files_chameleon_to_pdf: "Sök efter PDF-filer vars rubriker är felaktiga. False = Av; True = På."
  files_check_archives: "Kontrollera innehållet i arkiven? False = Kontrollera inte; True = Kontrollera [Standard]. Stöds: Zip (kräver libzip), Tar, Rar (kräver rar förlängningen)."

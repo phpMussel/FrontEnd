@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Afrikaans language data (last modified: 2026.12.01).
+# This file: Afrikaans language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -82,8 +82,8 @@ config:
  files_can_contain_php_file_extensions: "Lys van lêeruitbreidings wat toegelaat word om PHP-kode te bevat, geskei deur kommas. Wanneer dit geaktiveer is, sal lêers wat PHP-kode bevat, waarvan die uitbreidings nie op hierdie lys is nie, bespeur word as PHP-verkleurmannetjiesaanvalle."
  files_chameleon_from_exe: "Soek vir uitvoerbare opskrifte in lêers wat nóg uitvoerbare nóg erkende argiewe is en vir uitvoerbare items waarvan die opskrifte verkeerd is. False = Af; True = Aan."
  files_chameleon_from_php: "Soek vir PHP-opskrifte in lêers wat nie PHP-lêers of erkende argiewe is nie. False = Af; True = Aan."
- files_chameleon_to_archive: "Bespeur verkeerde opskrifte in argiewe en saamgeperste lêers. Ondersteunde: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False = Af; True = Aan."
- files_chameleon_to_doc: "Soek vir kantoordokumente waarvan die opskrifte verkeerd is (Ondersteunde: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False = Af; True = Aan."
+ files_chameleon_to_archive: "Bespeur verkeerde opskrifte in argiewe en saamgeperste lêers. Ondersteunde: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Af; True = Aan."
+ files_chameleon_to_doc: "Soek vir kantoordokumente waarvan die opskrifte verkeerd is (Ondersteunde: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False = Af; True = Aan."
  files_chameleon_to_img: "Soek vir beeldlêers waarvan die opskrifte verkeerd is (Ondersteunde: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False = Af; True = Aan."
  files_chameleon_to_pdf: "Soek vir PDF-lêers waarvan die opskrifte verkeerd is. False = Af; True = Aan."
  files_check_archives: "Poging om die inhoud van argiewe na te gaan? False = Moenie nagaan nie; True = Gaan dit na [Verstek]. Ondersteunde: Zip (vereis libzip), Tar, Rar (vereis die rar-uitbreiding)."

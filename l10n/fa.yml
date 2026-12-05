@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Farsi language data (last modified: 2026.12.03).
+# This file: Farsi language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -82,8 +82,8 @@ config:
  files_can_contain_php_file_extensions: "لیستی از پسوندهای فایل مجاز به کد PHP که با کاما از هم جدا شده اند. اگر تشخیص حمله آفتاب پرست PHP فعال باشد، فایل هایی که حاوی کد PHP هستند و دارای پسوندهایی هستند که در این لیست نیستند، به عنوان حملات آفتاب پرست PHP شناسایی می شوند."
  files_chameleon_from_exe: "سرصفحه های اجرایی را در فایل هایی که نه اجرایی هستند و نه بایگانی های شناخته شده را جستجو کنید و فایل های اجرایی که هدر آنها نادرست است را جستجو کنید. False = معلول؛ True = فعال."
  files_chameleon_from_php: "سرصفحه های PHP را در فایل هایی جستجو کنید که نه فایل های PHP هستند و نه بایگانی های شناخته شده هستند. False = معلول؛ True = فعال."
- files_chameleon_to_archive: "هدرهای نادرست را در آرشیوها و فایل های فشرده شناسایی کنید. پشتیبانی: BZ/BZIP2 ،GZ/GZIP ،LZF ،RAR ،ZIP. False = معلول؛ True = فعال."
- files_chameleon_to_doc: "اسناد office که سرصفحه آنها نادرست است را جستجو کنید (پشتیبانی: DOC ،DOT ،PPS ،PPT ،XLA ،XLS ،WIZ). False = معلول؛ True = فعال."
+ files_chameleon_to_archive: "هدرهای نادرست را در آرشیوها و فایل های فشرده شناسایی کنید. پشتیبانی: 7Z/7ZIP، AAR، APK، AR/DEB، BZ/BZIP2، CAB، EAR، GZ/GZIP، JAR، LHA/LZH، LZ4، LZF، LZIP، RAR، TBZ، TGZ، TXZ، TZST، WAR، XZ، ZIP، ZSTD. False = معلول؛ True = فعال."
+ files_chameleon_to_doc: "اسناد office که سرصفحه آنها نادرست است را جستجو کنید (پشتیبانی: DOC، DOCX، DOT، DOTX، ODP، ODT، ODS، PPS، PPT، PPTX، XLA، XLS، XLSX، WIZ). False = معلول؛ True = فعال."
  files_chameleon_to_img: "جستجوی تصاویری که هدر آنها نادرست است (پشتیبانی: BMP ،DIB ،PNG ،GIF ،JPEG ،JPG ،XCF ،PSD ،PDD ،WEBP). False = معلول؛ True = فعال."
  files_chameleon_to_pdf: "فایل های PDF را که هدر آنها نادرست است جستجو کنید. False = معلول؛ True = فعال."
  files_check_archives: "تلاش برای بررسی محتویات آرشیو؟ False = بررسی نکنید؛ True = بررسی کنید [پیش فرض]. پشتیبانی: Zip (نیاز به libzip دارد)، Tar ،Rar (به پسوند rar نیاز دارد)."

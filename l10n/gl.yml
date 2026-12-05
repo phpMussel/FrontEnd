@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Galician language data (last modified: 2026.12.01).
+# This file: Galician language data (last modified: 2026.12.05).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,8 +81,8 @@ config:
  files_can_contain_php_file_extensions: "Unha lista de extensións de ficheiro que permiten conter código PHP, separadas por comas. Se a detección de ataques camaleóns PHP está activada, os ficheiros que conteñan código PHP, que teñen extensións que non están nesta lista, detectaranse como ataques camaleóns PHP."
  files_chameleon_from_exe: "Busca cabeceiras executables en ficheiros que non son nin executables nin arquivos recoñecidos e executables cuxas cabeceiras son incorrectas. False/Falso = Desactivado; True/Verdadeiro = Activado."
  files_chameleon_from_php: "Busca cabeceiras PHP en ficheiros que non son nin ficheiros PHP nin arquivos recoñecidos. False/Falso = Desactivado; True/Verdadeiro = Activado."
- files_chameleon_to_archive: "Detecta cabeceiras incorrectas en arquivos e ficheiros comprimidos. Soportado: BZ/BZIP2, GZ/GZIP, LZF, RAR, ZIP. False/Falso = Desactivado; True/Verdadeiro = Activado."
- files_chameleon_to_doc: "Busca documentos ofimáticos cuxas cabeceiras son incorrectas (Soportado: DOC, DOT, PPS, PPT, XLA, XLS, WIZ). False/Falso = Desactivado; True/Verdadeiro = Activado."
+ files_chameleon_to_archive: "Detecta cabeceiras incorrectas en arquivos e ficheiros comprimidos. Soportado: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False/Falso = Desactivado; True/Verdadeiro = Activado."
+ files_chameleon_to_doc: "Busca documentos ofimáticos cuxas cabeceiras son incorrectas (Soportado: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False/Falso = Desactivado; True/Verdadeiro = Activado."
  files_chameleon_to_img: "Busca imaxes cuxas cabeceiras son incorrectas (Soportado: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False/Falso = Desactivado; True/Verdadeiro = Activado."
  files_chameleon_to_pdf: "Busca ficheiros PDF cuxas cabeceiras son incorrectas. False/Falso = Desactivado; True/Verdadeiro = Activado."
  files_check_archives: "Comprobar o contido dos arquivos? False/Falso = Non comprobe; True/Verdadeiro = Comprobe [Predeterminado]. Soportado: Zip (require libzip), Tar, Rar (require a extensión rar)."
