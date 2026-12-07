@@ -271,6 +271,6 @@ __*Why "v3.0.0" instead of "v1.0.0?"*__ Prior to phpMussel v3, the "phpMussel Co
 - [2026.11.27]: GZ, BZ and LZF decompression is now limited in size (using `max_decompressed_entry_size`), to guard against decompression bombs.
 - [2026.11.27]: The limits used by the PDF, OLE and compression handlers are now reduced automatically when PHP has little memory available.
 
-### In development (will likely be v3.9.1)
+### v3.9.1
 
 - [2026.12.04]: Archive chameleon attack detection now also covers 7z, xz, zstd, lz4, lzip, cab, ar/deb, lha/lzh, tgz, tbz, txz, tzst, jar, war, ear, apk and aar, and office document chameleon attack detection now also covers OOXML (docx, xlsx, pptx and variants) and OpenDocument (odt, ods, odp and variants) files.
