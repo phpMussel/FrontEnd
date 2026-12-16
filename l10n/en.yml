@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: English language data (last modified: 2026.12.05).
+# This file: English language data (last modified: 2026.12.14).
 ##/
 
 Glossary: !lazy
@@ -41,7 +41,7 @@ config:
  core_disabled_channels: "This can be used to prevent phpMussel from using particular channels when sending requests."
  core_error_log: "A file for logging any non-fatal errors detected. Specify a filename, or leave blank to disable."
  core_hide_version: "Hide version information from logs and page output? True = Yes; False = No [Default]."
- core_ipaddr: "Where to find the IP address of connecting requests? (Useful for services such as Cloudflare). Default = REMOTE_ADDR. WARNING: Don't change this unless you know what you're doing!"
+ core_ipaddr: "Where to find the IP address of connecting requests? (Useful for services such as Cloudflare.) Default = REMOTE_ADDR. WARNING: Don't change this unless you understand the consequences."
  core_lang: "Specify the default language for phpMussel."
  core_lang_override:
   en-AU: "Localise according to HTTP_ACCEPT_LANGUAGE whenever possible? True = Yes [Default]; False = No."

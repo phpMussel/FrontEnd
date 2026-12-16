@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: German language data (last modified: 2026.12.14).
+# This file: German language data (last modified: 2026.12.15).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -30,7 +30,7 @@ Glossary: !lazy
    Wenn ein Test durchgeführt wird, wenn das Testergebnis „positiv“ ist, obwohl „negativ“ erwartet wurde (oder hätte sein sollen), spricht man von einem „Falsch-Positiv“. <em>Englisch: „false positive“. Or alternatively: „false positive error“; „false alarm“.</em>
    Verwandte Begriffe sind „Richtig-Positiv“, „Richtig-Negativ“, und „Falsch-Negativ“. <em>Englisch: „true positive“, „true negative“, „false negative“.</em> Wenn sowohl das tatsächliche als auch das erwartete Testergebnis „positiv“ sind, spricht man von einem „Richtig-Positiv“. Wenn sowohl das tatsächliche als auch das erwartete Testergebnis „negativ“ sind, spricht man von einem „Richtig-Negativ“. Ein „Richtig-Positiv“ oder ein „Richtig-Negativ“ wird als „korrekte Schlussfolgerung“ betrachtet.
    Das Gegenteil eines „Falsch-Positiv“ ist ein „Falsch-Negativ“. Wenn das Testergebnis „negativ“ ist, obwohl „positiv“ erwartet wurde (oder hätte sein sollen), spricht man von einem „Falsch-Negativ“.
-   Im Kontext von phpMussel beziehen sich diese Begriffe typischerweise darauf, ob phpMussel eine Datei korrekt als sicher oder schädlich einstuft. Eine völlig harmlose Datei, die fälschlicherweise als Bedrohung identifiziert wird, ist ein „Falsch-Positiv“. Umgekehrt wird eine gefährliche Datei (z.B., aufgrund von Malware, Ransomware, Virusinfektion, u.s.w.), die fälschlicherweise als sicher eingestuft wird, ist ein „Falsch-Negativ“. Beim Scannen einer Datei trifft phpMussel eine Entscheidung auf Grundlage seiner Konfiguration und der verfügbaren Signaturdateien. Die Folgen eines „positiven“ Ergebnisses für den Upload-Handler ist typischerweise dass der Upload blockiert wird.
+   Im Kontext von phpMussel beziehen sich diese Begriffe typischerweise darauf, ob phpMussel eine Datei korrekt als sicher oder schädlich einstuft. Eine völlig harmlose Datei, die fälschlicherweise als Bedrohung identifiziert wird, ist ein „Falsch-Positiv“. Umgekehrt wird eine gefährliche Datei (z.B., aufgrund von Malware, Ransomware, Virusinfektion, usw.), die fälschlicherweise als sicher eingestuft wird, ist ein „Falsch-Negativ“. Beim Scannen einer Datei trifft phpMussel eine Entscheidung auf Grundlage seiner Konfiguration und der verfügbaren Signaturdateien. Die Folgen eines „positiven“ Ergebnisses für den Upload-Handler ist typischerweise dass der Upload blockiert wird.
    | | Die Datei ist sicher (der Upload sollte NICHT blockiert werden) | Die Datei ist gefährlich (der Upload SOLLTE blockiert werden) |
    | Die Datei wurde als sicher eingestuft (der Upload wird NICHT blockiert) | Richtig-Negativ (korrekte Schlussfolgerung) | Verpasste Erkennung (oder Falsch-Negativ) |
    | Die Datei wurde als gefährlich eingestuft (der Upload WIRD blockiert) | Falsch-Positiv | Richtig-Positiv (korrekte Schlussfolgerung) |
@@ -50,27 +50,27 @@ checkbox:
  Delete orphaned values: "Löschen verwaiste Werte."
 config:
  core: "Allgemeine Konfiguration (jede Kernkonfiguration, die nicht zu anderen Kategorien gehört)."
- core_default_timeout: "Standardzeitlimit für externe Anforderungen? Standardeinstellung = 12 Sekunden."
+ core_default_timeout: "Standardzeitlimit für externe Anfragen? Standardeinstellung = 12 Sekunden."
  core_delete_on_sight: "Diese Option weist das Script an, Dateien während eines Scans sofort zu löschen, wenn ein Erkennungsmerkmal, ob durch Signaturen oder andere Methoden, zutrifft. Dateien, die als nicht infiziert eingestuft werden, werden nicht berührt. Im Falle von Archiven wird das gesamte Archiv gelöscht, auch wenn nur eine einzige Datei im Archiv infiziert sein sollte. Normalerweise ist es bei einem Dateiupload nicht notwendig, diese Option zu aktivieren, da PHP nach der Ausführung von Scripten den Inhalt vom Cache löscht, d.h. PHP löscht jede Datei, die über den Server hochgeladen wird, sofern Sie nicht verschoben, kopiert oder bereits gelöscht wurde. Diese Option wurde als zusätzliches Maß an Sicherheit hinzugefügt, außerdem für Systeme, deren PHP-Installation nicht dem üblichen Verhalten entspricht. False = Nach der Überprüfung wird die Datei so belassen [Standardeinstellung]; True = Nach der Überprüfung wird die Datei sofort gelöscht, sofern Sie infiziert ist."
  core_disabled_channels: "Dies kann verwendet werden, um zu verhindern, dass phpMussel beim Senden von Anforderungen bestimmte Kanäle verwendet."
- core_error_log: "Einer Datei zum Protokollieren aller erkannten Fehler, die nicht schwerwiegend sind. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
+ core_error_log: "Eine Datei zum Protokollieren aller erkannten Fehler, die nicht schwerwiegend sind. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
  core_hide_version: "Versionsinformationen aus Protokollen und Seitenausgabe ausblenden? True = Ja; False = Nein [Standardeinstellung]."
- core_ipaddr: "Ort der IP-Adresse der aktuellen Verbindung im gesamten Datenstrom (nützlich für Dienste wie Cloudflare). Standardeinstellung = REMOTE_ADDR. ACHTUNG: Ändern Sie diesen Wert nur, wenn Sie wissen, was Sie tun!"
+ core_ipaddr: "Ort der IP-Adresse der verbindenden Anfragen (nützlich für Dienste wie Cloudflare). Standardeinstellung = REMOTE_ADDR. ACHTUNG: Ändern Sie diesen Wert nur, wenn Sie wissen, was Sie tun!"
  core_lang: "Gibt die Standardsprache für phpMussel an."
- core_lang_override: "Nach HTTP_ACCEPT_LANGUAGE lokalisieren wann möglich? True = Ja [Standardeinstellung]; False = Nein."
- core_log_rotation_action: "Die Protokollrotation begrenzt die Anzahl der Protokolldateien, die gleichzeitig vorhanden sein sollten. Wenn neue Protokolldateien erstellt werden, und wenn die Gesamtzahl der Protokolldateien den angegebenen Limit überschreitet, wird die angegebene Aktion ausgeführt. Sie können hier die gewünschte Aktion angeben."
- core_log_rotation_limit: "Die Protokollrotation begrenzt die Anzahl der Protokolldateien, die gleichzeitig vorhanden sein dürfen. Wenn neue Protokolldateien erstellt werden, und wenn die Gesamtzahl der Protokolldateien den angegebenen Limit überschreitet, wird die angegebene Aktion ausgeführt. Sie können hier das gewünschte Limit angeben. Ein Wert von 0 deaktiviert die Protokollrotation."
- core_maintenance_mode: "Deaktiviert alles andere als das Frontend. Manchmal nützlich für die Aktualisierung Ihrer CMS, Frameworks, u.s.w. Wartungsmodus aktivieren? True = Ja; False = Nein [Standardeinstellung]."
- core_outbound_request_log: "Eine Datei zum Protokollieren der Ergebnisse aller ausgehenden Anforderungen. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
- core_request_proxy: "Wenn Sie möchten dass ausgehende Anfragen über einen Proxy gesendet werden, geben Sie diesen Proxy hier an. Wenn nicht, lassen Sie dieses Feld leer."
- core_request_proxyauth: "Wenn Sie ausgehende Anfragen über einen Proxy senden und dieser Proxy einen Benutzernamen und ein Passwort erfordert, geben Sie diesen Benutzernamen und dieses Passwort hier an (z.B., <code>user:pass</code>). Wenn nicht, lassen Sie dieses Feld leer."
+ core_lang_override: "Wenn möglich, nach HTTP_ACCEPT_LANGUAGE lokalisieren? True = Ja [Standardeinstellung]; False = Nein."
+ core_log_rotation_action: "Die Protokollrotation begrenzt die Anzahl der Protokolldateien, die gleichzeitig vorhanden sein sollten. Wenn neue Protokolldateien erstellt werden, und wenn die Gesamtzahl der Protokolldateien das angegebene Limit überschreitet, wird die angegebene Aktion ausgeführt. Sie können hier die gewünschte Aktion angeben."
+ core_log_rotation_limit: "Die Protokollrotation begrenzt die Anzahl der Protokolldateien, die gleichzeitig vorhanden sein dürfen. Wenn neue Protokolldateien erstellt werden, und wenn die Gesamtzahl der Protokolldateien das angegebene Limit überschreitet, wird die angegebene Aktion ausgeführt. Sie können hier das gewünschte Limit angeben. Ein Wert von 0 deaktiviert die Protokollrotation."
+ core_maintenance_mode: "Deaktiviert alles andere als das Frontend. Manchmal nützlich für die Aktualisierung Ihrer CMS, Frameworks, usw. Wartungsmodus aktivieren? True = Ja; False = Nein [Standardeinstellung]."
+ core_outbound_request_log: "Eine Datei zum Protokollieren der Ergebnisse aller ausgehenden Anfragen. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
+ core_request_proxy: "Wenn Sie möchten, dass ausgehende Anfragen über einen Proxy gesendet werden, geben Sie diesen Proxy hier an. Wenn nicht, lassen Sie dieses Feld leer."
+ core_request_proxyauth: "Wenn Sie ausgehende Anfragen über einen Proxy senden und dieser Proxy einen Benutzernamen und ein Passwort erfordert, geben Sie diesen Benutzernamen und dieses Passwort hier an (z. B. <code>user:pass</code>). Wenn nicht, lassen Sie dieses Feld leer."
  core_scan_cache_expiry: "Für wie lange soll phpMussel die Scan-Ergebnisse zwischenspeichern? Wert entspricht der Anzahl Sekunden, wie lange die Scan-Ergebnisse zwischengespeichert werden. Standard ist 21600 Sekunden (6 Stunden); Ein Wert von 0 wird das Zwischenspeichern von Scan-Ergebnissen deaktivieren."
  core_scan_log: "Name einer Datei zum Aufzeichnen aller Resultate von Überprüfungen. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
  core_scan_log_serialized: "Name einer Datei zum Aufzeichnen aller Resultate von Überprüfungen (Format ist serialisiert). Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
  core_statistics: "phpMussel-Nutzungsstatistiken verfolgen? True = Ja; False = Nein [Standardeinstellung]."
- core_time_format: "Das Datumsformat verwendet von phpMussel. Zusätzliche Optionen können auf Anfrage hinzugefügt werden."
+ core_time_format: "Das von phpMussel verwendete Datumsformat. Zusätzliche Optionen können auf Anfrage hinzugefügt werden."
  core_time_offset: "Zeitzonenversatz in Minuten."
- core_timezone: "Gibt welche Zeitzone verwendet werden soll an (z.B., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, u.s.w.). Damit PHP dies automatisch für Sie erledigt, geben Sie „SYSTEM“ an."
+ core_timezone: "Gibt an, welche Zeitzone verwendet werden soll (z. B. Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam usw.). Damit PHP dies automatisch für Sie erledigt, geben Sie „SYSTEM“ an."
  core_truncate: "Trunkate Protokolldateien, wenn sie eine bestimmte Größe erreichen? Wert ist die maximale Größe in B/KB/MB/GB/TB, die eine Protokolldatei wachsen kann, bevor sie trunkiert wird. Der Standardwert von 0KB deaktiviert die Trunkierung (Protokolldateien können unbegrenzt wachsen). Hinweis: Gilt für einzelne Protokolldateien! Die Größe der Protokolldateien gilt nicht als kollektiv."
  experimental: "Instabil/Experimentell!"
  files: "Einzelheiten zum Umgang mit Dateien beim Scannen."
@@ -105,24 +105,24 @@ config:
  files_only_allow_images: "Wenn auf true gesetzt, alle vom Scanner gefundenen Dateien die keine Bilder sind, werden sofort markiert, ohne gescannt zu werden. Dies kann in einigen Fällen hilfreich sein für die Durchführung eines Scans erforderliche Zeit zu verkürzen. Standardmäßig auf false gesetzt."
  files_scannable_threshold: "Schwelle der Menge der Rohdaten, die phpMussel lesen und scannen darf (sofern während des Scanvorgangs spürbare Performance-Probleme auftreten). Standardeinstellung ist 32MB. Null oder ein Null-Wert deaktiviert die Beschränkung. Generell sollte dieser Wert nicht kleiner sein als die durchschnittliche Dateigröße von Datei-Uploads, die Sie auf Ihrem Server oder Ihrer Website erwarten, sollte nicht größer sein als die Richtlinie filesize_limit und sollte nicht mehr als ein Fünftel der Gesamtspeicherzuweisung für PHP in der Konfigurationsdatei „php.ini“ sein. Diese Richtlinie verhindert, dass phpMussel zu viel Speicher benutzt (was phpMussel daran hindern würde, einen Scan ab einer bestimmten Dateigröße erfolgreich durchzuführen)."
  frontend: "Konfiguration für das Frontend."
- frontend_custom_footer: "Als HTML ganz am Unten aller Frontend-Seiten eingefügt. Dies kann nützlich sein, wenn Sie auf allen solchen Seiten einen rechtlichen Hinweis, einen Kontaktlink, Geschäftsinformationen, oder ähnliches einfügen möchten."
- frontend_custom_header: "Als HTML ganz am Anfang aller Frontend-Seiten eingefügt. Dies kann nützlich sein, wenn Sie auf allen solchen Seiten ein Website-Logo, einen personalisierten Header, Skripte, oder ähnliches einfügen möchten."
+ frontend_custom_footer: "Wird als HTML ganz unten in alle Frontend-Seiten eingefügt. Dies kann nützlich sein, wenn Sie auf allen solchen Seiten einen rechtlichen Hinweis, einen Kontaktlink, Geschäftsinformationen oder Ähnliches einfügen möchten."
+ frontend_custom_header: "Wird als HTML ganz am Anfang aller Frontend-Seiten eingefügt. Dies kann nützlich sein, wenn Sie auf allen solchen Seiten ein Website-Logo, einen personalisierten Header, Skripte oder Ähnliches einfügen möchten."
  frontend_default_algo: "Definiert den Algorithmus für alle zukünftigen Passwörter und Sitzungen."
- frontend_frontend_log: "Datei für die Protokollierung von Frontend Anmelde-Versuchen. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
+ frontend_frontend_log: "Datei für die Protokollierung von Frontend-Anmeldeversuchen. Geben Sie einen Dateinamen an oder lassen Sie die Option zum Deaktivieren leer."
  frontend_magnification: "Schriftvergrößerung. Standardeinstellung = 1."
- frontend_max_login_attempts: "Maximale Anzahl der Versucht zum Anmelden (Frontend). Standardeinstellung = 5."
- frontend_numbers: "Wie willst du Nummern anzeigen? Wählen Sie das Beispiel aus, das Ihnen am besten entspricht."
- frontend_theme: "Thema für das Front-End zu verwenden."
- frontend_theme_mode: "Der Modus für das Thema für das Front-End zu verwenden."
+ frontend_max_login_attempts: "Maximale Anzahl von Anmeldeversuchen (Frontend). Standardeinstellung = 5."
+ frontend_numbers: "Wie sollen Zahlen angezeigt werden? Wählen Sie das Beispiel aus, das Ihnen am besten entspricht."
+ frontend_theme: "Für das Frontend zu verwendendes Thema."
+ frontend_theme_mode: "Für das Thema des Frontends zu verwendender Modus."
  legal: "Konfiguration für gesetzliche Anforderungen."
- legal_privacy_policy: "Die Adresse einer relevanten Datenschutz-Bestimmungen, die in der Fußzeile aller generierten Seiten angezeigt werden soll. Geben Sie eine URL ein, oder lassen Sie sie leer, um sie zu deaktivieren."
- legal_pseudonymise_ip_addresses: "Pseudonymisieren IP-Adressen beim Schreiben der Protokolldateien? True = Ja [Standardeinstellung]; False = Nein."
+ legal_privacy_policy: "Die Adresse der relevanten Datenschutzbestimmungen, die in der Fußzeile aller generierten Seiten angezeigt werden soll. Geben Sie eine URL ein, oder lassen Sie sie leer, um sie zu deaktivieren."
+ legal_pseudonymise_ip_addresses: "IP-Adressen beim Schreiben der Protokolldateien pseudonymisieren? True = Ja [Standardeinstellung]; False = Nein."
  quarantine: "Konfiguration für die Quarantäne."
  quarantine_quarantine_key: "phpMussel kann blockierte Datei-Uploads unter Quarantäne isolieren, sofern Sie dies tun wollen. Nutzer, die nur daran interessiert sind, ihre Webauftritte oder ihre Hosting-Umgebung zu schützen ohne das Interesse, die markierten Dateien weitergehend zu untersuchen, sollten diese Funktionalität deaktivieren, Nutzer, die diese Dateien zur Ananlyse auf Malware o.ä. benötigen, sollten diese Funktion aktivieren. Die Isolation von markierten Dateien kann manchmal auch bei der Fehlersuche von Fehlalarmen helfen, wenn dies häufiger bei Ihnen auftritt. Um die Quarantänefunktion zu deaktivieren, lassen Sie die Richtlinie <code>quarantine_key</code> leer oder löschen Sie den Inhalt dieser Richtlinie, wenn sie nicht bereits leer ist. Um die Quarantänefunktion zu aktivieren, geben Sie einen Wert ein. Der <code>quarantine_key</code> ist ein wichtiges Sicherheitsmerkmal der Quarantänfunktionen, um zu verhindern, dass die Quarantänefunktionen einem Exploit ausgesetzt wird und gespeicherte Daten in der Quarantäneumgebung ausgeführt werden können. Der Wert des <code>quarantine_key</code> sollte so behandelt werden, wie Ihre Passwörter: Je länger, desto besser, und halten Sie sie geheim. Optimal in Verbindung mit <code>delete_on_sight</code>."
  quarantine_quarantine_max_files: "Die maximale Anzahl von Dateien, die in der Quarantäne vorhanden sein können. Wenn neue Dateien zur Quarantäne hinzugefügt werden, werden alte Dateien gelöscht, wenn diese Anzahl überschritten wird, bis der Rest diese Nummer nicht mehr überschreitet. Standardwert = 100."
  quarantine_quarantine_max_filesize: "Die maximal zulässige Dateigröße von Dateien, die in der Quarantäne isoliert werden sollen. Dateien, die größer sind als der angegebene Wert, werden NICHT im Quarantäneverzeichnis gespeichert. Diese Richtlinie ist wichtig, um es einem potentiellen Angreifer zu erschweren, die Quarantäne -und somit Ihren zugesicherten Speicher auf Ihrem Hostservice- mit unerwünschten Daten zu überfluten. Standardeinstellung = 2MB."
  quarantine_quarantine_max_usage: "Die maximal zulässige Speichernutzung der Quarantäne. Erreicht die Geamtgröße der Dateien in der Quarantäne diesen Wert, werden die ältesten Dateien in der Quarantäne gelöscht, bis der Wert unterschritten wird. Diese Richtlinie ist wichtig, um es einem potentiellen Angreifer zu erschweren, die Quarantäne -und somit Ihren zugesicherten Speicher auf Ihrem Hostservice- mit unerwünschten Daten zu überfluten. Standardwert = 64MB."
- signatures: "Konfiguration für Signaturen, Signaturdateien, u.s.w."
+ signatures: "Konfiguration für Signaturen, Signaturdateien, usw."
  signatures_active: "Eine Liste der aktiven Signaturdateien, die durch Kommas getrennt sind. Hinweis: Signaturdateien müssen zuerst installiert werden, bevor Sie sie aktivieren können. Damit die Testdateien erkannt werden, müssen die phpMussel-Signaturdateien installiert sein."
  signatures_detect_adware: "Soll phpMussel Signaturen für die Erkennung von Adware parsen? False = Nein; True = Ja [Standardeinstellung]."
  signatures_detect_deface: "Soll phpMussel Signaturen für die Erkennung von Defacements und Defacer parsen? False = Nein; True = Ja [Standardeinstellung]."
@@ -134,21 +134,21 @@ config:
  signatures_fail_extensions_silently: "Soll phpMussel melden, wenn Dateierweiterungen fehlen? Wenn <code>fail_extensions_silently</code> deaktiviert ist, werden fehlende Dateierweiterungen beim Scannen gemeldet und wenn <code>fail_extensions_silently</code> aktiviert ist, werden fehlende Dateierweiterungen ignoriert und beim Scan gemeldet, dass es mit diesen Dateien keine Probleme gibt. Das Deaktivieren dieser Anweisung kann möglicherweise deine Sicherheit erhöhen, kann aber auch zu mehr Falschmeldungen führen. False = Deaktiviert; True = Aktiviert [Standardeinstellung]."
  signatures_fail_silently: "Reaktion von phpMussel auf fehlende oder defekte Signaturen. Ist <code>fail_silently</code> deaktiviert, werden fehlende oder defekte Signaturen während des Scanvorgangs gemeldet, ist <code>fail_silently</code> aktiviert, werden fehlende oder defekte Signaturen ignoriert, ohne dass entsprechende Probleme gemeldet werden. Diese Option sollte so belassen werden, es sei denn, Sie erwarten Abstürze oder ähnliches. False = Deaktiviert; True = Aktiviert [Standardeinstellung]."
  signatures_heuristic_threshold: "Es gibt bestimmte Signaturen in phpMussel, die dazu dienen, verdächtige und potenziell bösartige Eigenschaften von hochgeladenen Dateien zu identifizieren, ohne diese Dateien an sich zu überprüfen und als bösartig zu identifizieren. Diese Direktive teilt phpMussel mit, welche Gewichtung von verdächtigen und potenziell bösartigen Eigenschaften zulässig ist, bevor diese Dateien als bösartig gekennzeichnet werden. Die Definition des Gewichts ist in diesem Zusammenhang die Gesamtzahl der verdächtigen und potenziell bösartigen Eigenschaften. Standardwert ist 3. Ein niedriger Wert in der Regel führt zu einem vermehrten Auftreten von Fehlalarmen und eine größere Anzahl von schädlichen Dateien werden erkannt, während ein höherer Wert weniger Fehlalarme auslöst und eine geringere Anzahl von schädlichen Dateien markiert werden. Dieser Wert sollte so belassen werden, es sei denn, Sie erkennen Probleme, die durch diese Einstellung hervorgerufen werden."
- supplementary_cache_options: "Zusätzliche Cache-Optionen. Hinweis: Das Ändern dieser Werte kann Sie möglicherweise ausloggen."
+ supplementary_cache_options: "Zusätzliche Cache-Optionen. Hinweis: Das Ändern dieser Werte kann dazu führen, dass Sie ausgeloggt werden."
  supplementary_cache_options_enable_apcu: "Dies gibt an, ob APCu für das Caching verwendet werden soll. Standardeinstellung = True."
  supplementary_cache_options_enable_memcached: "Dies gibt an, ob Memcached für das Caching verwendet werden soll. Standardeinstellung = False."
  supplementary_cache_options_enable_pdo: "Dies gibt an, ob PDO für das Caching verwendet werden soll. Standardeinstellung = False."
  supplementary_cache_options_enable_redis: "Dies gibt an, ob Redis für das Caching verwendet werden soll. Standardeinstellung = False."
- supplementary_cache_options_memcached_host: "Memcached Hostwert. Standardeinstellung = localhost."
- supplementary_cache_options_memcached_port: "Memcached Portwert. Standardeinstellung = „11211“."
- supplementary_cache_options_pdo_dsn: "PDO DSN-Wert. Standardeinstellung = „mysql:dbname=phpmussel;host=localhost;port=3306“."
- supplementary_cache_options_pdo_password: "PDO Passwort."
- supplementary_cache_options_pdo_username: "PDO Nutzername."
+ supplementary_cache_options_memcached_host: "Memcached-Hostwert. Standardeinstellung = localhost."
+ supplementary_cache_options_memcached_port: "Memcached-Portwert. Standardeinstellung = „11211“."
+ supplementary_cache_options_pdo_dsn: "PDO-DSN-Wert. Standardeinstellung = „mysql:dbname=phpmussel;host=localhost;port=3306“."
+ supplementary_cache_options_pdo_password: "PDO-Passwort."
+ supplementary_cache_options_pdo_username: "PDO-Benutzername."
  supplementary_cache_options_prefix: "Dieser Wert hier wird zu allen Cache-Eintragsschlüsseln vorangestellt. Standardeinstellung = „phpMussel_“. Wenn mehrere Installationen auf demselben Server vorhanden sind, kann dies nützlich sein, um ihre Caches getrennt zu halten."
- supplementary_cache_options_redis_database_number: "Redis Datenbanknummer. Standardeinstellung = 0. Hinweis: Mit Redis Cluster können keine anderen Werte als 0 verwendet werden."
- supplementary_cache_options_redis_host: "Redis Hostwert. Standardeinstellung = localhost."
- supplementary_cache_options_redis_port: "Redis Portwert. Standardeinstellung = „6379“."
- supplementary_cache_options_redis_timeout: "Redis Timeout-Wert. Standardeinstellung = „2.5“."
+ supplementary_cache_options_redis_database_number: "Redis-Datenbanknummer. Standardeinstellung = 0. Hinweis: Mit Redis Cluster können keine anderen Werte als 0 verwendet werden."
+ supplementary_cache_options_redis_host: "Redis-Hostwert. Standardeinstellung = localhost."
+ supplementary_cache_options_redis_port: "Redis-Portwert. Standardeinstellung = „6379“."
+ supplementary_cache_options_redis_timeout: "Redis-Timeout-Wert. Standardeinstellung = „2.5“."
  urlscanner: "Konfiguration für den URL-Scanner."
  urlscanner_cache_time: "Wie lange (in Sekunden) sollen die Ergebnisse von API-Abfragen zwischengespeichert werden? Standardeinstellung ist 3600 Sekunden (1 Stunde)."
  urlscanner_google_api_key: "Aktiviert API-Abfragen zur Google Safe Browsing API wenn der benötigte API-Schlüssel festgelegt ist."
@@ -187,49 +187,49 @@ field:
  True (True): "True (Wahr)"
  Update signature files: "Signaturdateien aktualisieren"
  Update: "Aktualisieren"
- Use system default timezone: "System Standard-Zeitzone verwenden."
+ Use system default timezone: "Standardzeitzone des Systems verwenden."
  Username: "Benutzername"
  Your version: "Ihre Version"
- log_rotation_archive: "Zuerst archivieren, und dann löschen Sie die ältesten Protokolldateien, bis das Limit nicht mehr überschritten wird."
- log_rotation_delete: "Löschen Sie die ältesten Protokolldateien, bis das Limit nicht mehr überschritten wird."
+ log_rotation_archive: "Zuerst archivieren und dann die ältesten Protokolldateien löschen, bis das Limit nicht mehr überschritten wird."
+ log_rotation_delete: "Die ältesten Protokolldateien löschen, bis das Limit nicht mehr überschritten wird."
  vt_suspicion_level_all: "Scannen alle Dateien."
- vt_suspicion_level_executable: "Scannen Dateien mit heuristischem Gewicht, ausführbare Dateien, und Dateien die möglicherweise ausführbare Daten enthalten.\nBeispiele für ausführbare Dateien, und Dateien die möglicherweise ausführbare Daten enthalten, umfassen Windows PE-Dateien, Linux ELF-Dateien, Mach-O-Dateien, DOCX-Dateien, ZIP-Dateien, u.s.w."
+ vt_suspicion_level_executable: "Scannen Dateien mit heuristischem Gewicht, ausführbare Dateien, und Dateien die möglicherweise ausführbare Daten enthalten.\nBeispiele für ausführbare Dateien, und Dateien die möglicherweise ausführbare Daten enthalten, umfassen Windows PE-Dateien, Linux ELF-Dateien, Mach-O-Dateien, DOCX-Dateien, ZIP-Dateien, usw."
  vt_suspicion_level_heuristic_only: "Scannen nur Dateien mit heuristischem Gewicht.\nDateien werden nur gescannt wenn sie ein heuristisches Gewicht haben. Heuristisches Gewicht kann aus Signaturen entstehen die gemeinsame Fingerabdrücke erfassen, die eine Infektion nahelegen aber keine Infektion garantieren. Für Ergebnissen die einen Verdacht rechtfertigen aber keine Gewissheit geben, kann die Lookup dazu dienen eine zweite Meinung dienen."
 hints_logging_datetime: "Nützlicher Tipp: Sie können den Namen der Protokolldateien Datums-/Uhrzeitinformationen hinzufügen, indem Sie Platzhalter für das Zeitformat verwenden. Verfügbare Platzhalter für Zeitformate werden bei {{Links.ConfigRef.time_format}} angezeigt."
 hints_pdo_dsn:
  FAQ.: "<em><a href="{{Links.phpMussel.Docs Base Path}}readme.de.md\#user-content-HOW_TO_USE_PDO" hreflang="de-DE">Was ist ein „PDO DSN“? Wie kann ich PDO mit phpMussel verwenden?</a></em>"
 hints_time_format: |
- <strong><em>Platzhalter – Erläuterung – Beispiel basierend auf 2024-04-30T18:27:49+08:00.</em></strong><br />
- <code class="s">{yyyy}</code> – Das Jahr – Z.B., 2024.<br />
- <code class="s">{yy}</code> – Das abgekürzte Jahr – Z.B., 24.<br />
- <code class="s">{Mon}</code> – Der abgekürzte Name des Monats (auf Englisch) – Z.B., Apr.<br />
- <code class="s">{mm}</code> – Der Monat mit führenden Nullen – Z.B., 04.<br />
- <code class="s">{m}</code> – Der Monat – Z.B., 4.<br />
- <code class="s">{Day}</code> – Der abgekürzte Name des Tages (auf Englisch) – Z.B., Tue.<br />
- <code class="s">{dd}</code> – Der Tag mit führenden Nullen – Z.B., 30.<br />
- <code class="s">{d}</code> – Der Tag – Z.B., 30.<br />
- <code class="s">{hh}</code> – Die Stunde mit führenden Nullen (verwendet 24-Stunden-Zeit) – Z.B., 18.<br />
- <code class="s">{h}</code> – Die Stunde (verwendet 24-Stunden-Zeit) – Z.B., 18.<br />
- <code class="s">{ii}</code> – Die Minute mit führenden Nullen – Z.B., 27.<br />
- <code class="s">{i}</code> – Die Minute – Z.B., 27.<br />
- <code class="s">{ss}</code> – Die Sekunde mit führenden Nullen – Z.B., 49.<br />
- <code class="s">{s}</code> – Die Sekunde – Z.B., 49.<br />
- <code class="s">{tz}</code> – Die Zeitzone (ohne Doppelpunkt) – Z.B., +0800.<br />
- <code class="s">{t:z}</code> – Die Zeitzone (mit Doppelpunkt) – Z.B., +08:00.
+ <strong><em>Platzhalter – Erläuterung – Beispiel auf Grundlage von 2024-04-30T18:27:49+08:00.</em></strong><br />
+ <code class="s">{yyyy}</code> – Das Jahr – Z. B. 2024.<br />
+ <code class="s">{yy}</code> – Das abgekürzte Jahr – Z. B. 24.<br />
+ <code class="s">{Mon}</code> – Der abgekürzte Name des Monats (auf Englisch) – Z. B. Apr.<br />
+ <code class="s">{mm}</code> – Der Monat mit führenden Nullen – Z. B. 04.<br />
+ <code class="s">{m}</code> – Der Monat – Z. B. 4.<br />
+ <code class="s">{Day}</code> – Der abgekürzte Name des Tages (auf Englisch) – Z. B. Tue.<br />
+ <code class="s">{dd}</code> – Der Tag mit führenden Nullen – Z. B. 30.<br />
+ <code class="s">{d}</code> – Der Tag – Z. B. 30.<br />
+ <code class="s">{hh}</code> – Die Stunde mit führenden Nullen (im 24-Stunden-Format) – Z. B. 18.<br />
+ <code class="s">{h}</code> – Die Stunde (im 24-Stunden-Format) – Z. B. 18.<br />
+ <code class="s">{ii}</code> – Die Minute mit führenden Nullen – Z. B. 27.<br />
+ <code class="s">{i}</code> – Die Minute – Z. B. 27.<br />
+ <code class="s">{ss}</code> – Die Sekunde mit führenden Nullen – Z. B. 49.<br />
+ <code class="s">{s}</code> – Die Sekunde – Z. B. 49.<br />
+ <code class="s">{tz}</code> – Die Zeitzone (ohne Doppelpunkt) – Z. B. +0800.<br />
+ <code class="s">{t:z}</code> – Die Zeitzone (mit Doppelpunkt) – Z. B. +08:00.
 hints_xlists:
  Wie das funktioniert.: "Sofern Ihr System spezielle Dateitypen im Upload erlaubt oder komplett verweigert, so unterteilen Sie diese Dateitypen in Whitelists, Blacklists oder Greylists, um den Scanvorgang zu beschleunigen, indem diese Dateitypen übersprungen werden. Format ist CSV (Komma-getrennte Werte)."
  Logische Reihenfolge der Verarbeitung.: "Wenn der Dateityp in der Whitelist ist, scanne und blockieren nicht die Datei, und überprüfe nicht wenn die Datei in der Whitelist oder in der Greylist ist. Wenn der Dateityp in der Blacklist ist, scanne nicht die Datei aber blockieren sie trotzdem, und überprüfe nicht wenn die Datei in der Greylist ist. Wenn die Greylist leer ist oder wenn die Greylist nicht leer ist und der Dateityp in der Greylist ist, scanne die Datei wie standardmäßig eingestellt ist und stelle fest, ob diese blockiert werden soll, basierend auf dem Scan, aber wenn die Greylist nicht leer ist und der Dateityp nicht in der Greylist ist, behandel die Datei als ob sie in der Blacklist ist, scanne sie nicht aber blockiere sie trotzdem."
 Some useful links: |+
  Einige nützliche Links:<br />
      <ul class="pieul">
-       <li><span class="comCat" role="region" aria-controls="menuTRP" aria-expanded="false">Werkzeuge, Ressourcen, u.s.w. für phpMussel.</span>
+       <li><span class="comCat" role="region" aria-controls="menuTRP" aria-expanded="false">Werkzeuge, Ressourcen, usw. für phpMussel.</span>
          <ul class="comSub" id="menuTRP">
-           <li>{{Links.phpMussel.Issues}} – Problemseite für phpMussel (Unterstützung, u.s.w.).</li>
+           <li>{{Links.phpMussel.Issues}} – Problemseite für phpMussel (Unterstützung, usw.).</li>
            <li>{{Links.phpMussel.SigTool}} – Erstellt phpMussel-Signaturdateien mit der ClamAV-Signaturdatenbank.</li>
            <li>{{Links.phpMussel.Extras}} – Sonstiges Extras.</li>
          </ul>
        </li>
-       <li><span class="comCat" role="region" aria-controls="menuTRClamAV" aria-expanded="false">Werkzeuge, Ressourcen, u.s.w. für ClamAV.</span>
+       <li><span class="comCat" role="region" aria-controls="menuTRClamAV" aria-expanded="false">Werkzeuge, Ressourcen, usw. für ClamAV.</span>
          <ul class="comSub" id="menuTRClamAV">
            <li>{{Links.ClamavNet}} – ClamAV Startseite (ClamAV® ClamAV ist ein Open-Source-Antivirus-Modul für die Erkennung von Trojanern, Viren, Malware und anderen bösartigen Bedrohungen).</li>
            <li>{{Links.SecuriteInfo}} – Computer Security Unternehmen, das ergänzende Signaturen für ClamAV bietet.</li>
@@ -237,13 +237,13 @@ Some useful links: |+
            <li>{{Links.Malware Expert}} – Bietet zusätzliche Signaturen für ClamAV und zusätzliche Regeln für ModSecurity.</li>
          </ul>
        </li>
-       <li><span class="comCat" role="region" aria-controls="menuGFC" aria-expanded="false">Gruppen, Foren, Gemeinschaften, u.s.w.</span>
+       <li><span class="comCat" role="region" aria-controls="menuGFC" aria-expanded="false">Gruppen, Foren, Gemeinschaften, usw.</span>
          <ul class="comSub" id="menuGFC">
            <li>{{Links.PHP.Earth.Facebook}} – PHP Lernressourcen und Diskussion.</li>
            <li>{{Links.MalwareTips}} – Nützliche Malware konzentrierte Diskussionsforen.</li>
          </ul>
        </li>
-       <li><span class="comCat" role="region" aria-controls="menuOUTRS" aria-expanded="false">Andere nützliche Werkzeuge, Ressourcen, Dienste, u.s.w.</span>
+       <li><span class="comCat" role="region" aria-controls="menuOUTRS" aria-expanded="false">Andere nützliche Werkzeuge, Ressourcen, Dienste, usw.</span>
          <ul class="comSub" id="menuOUTRS">
            <li>{{Links.PhishTank}} – Phishing-Datenbank, die vom phpMussel-URL-Scanner verwendet wird.</li>
            <li>{{Links.VirusTotal}} – VirusTotal ist ein kostenloser Dienst zur Analyse verdächtiger Dateien und URLs.</li>
@@ -255,8 +255,8 @@ Some useful links: |+
          <ul class="comSub" id="menuILR">
            <li>{{Links.PHP.Earth.Website}} – PHP Lernressourcen und Diskussion.</li>
            <li>{{Links.MDN.Homepage}} – Ressourcen für Entwickler, von Entwicklern. Eine fantastische Ressource zum Erlernen von HTML, CSS, JavaScript, Barrierefreiheit, und mehr.</li>
-           <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Sicherheitskarten</a> – Listet sichere/unsichere Versionen verschiedener Pakete auf (HHVM, PHP, phpMyAdmin, Python, u.s.w.).</li>
-           <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Kompatibilitätskarten</a> – Listet Kompatibilitätsinformationen für verschiedene Pakete auf (CIDRAM, phpMussel, u.s.w.).</li>
+           <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Sicherheitskarten</a> – Listet sichere/unsichere Versionen verschiedener Pakete auf (HHVM, PHP, phpMyAdmin, Python, usw.).</li>
+           <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Kompatibilitätskarten</a> – Listet Kompatibilitätsinformationen für verschiedene Pakete auf (CIDRAM, phpMussel, usw.).</li>
          </ul>
        </li>
      </ul>
@@ -369,7 +369,7 @@ response:
  Maximum number of login attempts exceeded: "Maximale Anzahl der Versucht zu einloggen überschritten; Zugriff verweigert."
  Password field empty: "Passwort-Feld leer!"
  Password successfully updated: "Passwort erfolgreich aktualisiert!"
- Permissions not adequate to perform asynchronous requests: "Berechtigungen sind nicht ausreichend, um asynchrone Anforderungen auszuführen. Versuchen Sie sich erneut anzumelden."
+ Permissions not adequate to perform asynchronous requests: "Berechtigungen sind nicht ausreichend, um asynchrone Anfragen auszuführen. Versuchen Sie sich erneut anzumelden."
  Please enter a valid quarantine key: "Bitte geben Sie einen gültigen Quarantäneschlüssel ein."
  Statistics cleared: "Statistiken gelöscht."
  Successfully authenticated: "Erfolgreich authentifiziert."
@@ -383,7 +383,7 @@ Signature information: !lazy
  key_CVE: "Signaturen, die sich mit CVEs (Häufige Schwachstellen und Gefährdungen) befassen."
  key_Chameleon: "Signaturen, die sich mit „Chamäleon-Attacken“ befassen."
  key_FN: "Signaturen, die mit Dateinamen arbeiten (im Gegensatz zu Dateiinhalten)."
- key_Fake: "Erkennungen sind gefälschte, bösartige Varianten von ansonsten gutartigen Entitäten (Software, Skripte, u.s.w.)."
+ key_Fake: "Erkennungen sind gefälschte, bösartige Varianten von ansonsten gutartigen Entitäten (Software, Skripte, usw.)."
  key_HEUR: "Von heuristischen Daten abgeleitete Signaturen."
  key_META: "Signaturen, die mit Dateimetadaten arbeiten (im Gegensatz zu Dateidaten)."
  key_Other: "Nicht identifiziert oder anders."
@@ -422,7 +422,7 @@ tip:
 warning: !lazy
  Cookies: "Hinweis: phpMussel verwendet einen Cookie zum Authentifizieren von Logins. Mit der Einloggen, Sie sich damit einverstanden, dass ein Cookie von Ihrem Browser erstellt und gespeichert wird."
  Extremely common passwords should be avoided: "Warnung: Extrem häufige Passwörter sollten vermieden werden."
- JavaScript required: "Warnung: Einige Front-End-Funktionalität erfordern JavaScript. Um sicherzustellen dass sich das gesamte Front-End wie erwartet verhält, wird die Aktivierung von JavaScript empfohlen."
+ JavaScript required: "Warnung: Einige Frontend-Funktionalität erfordern JavaScript. Um sicherzustellen dass sich das gesamte Frontend wie erwartet verhält, wird die Aktivierung von JavaScript empfohlen."
  Maintenance mode is enabled: "Warnung: Wartungsmodus ist aktiviert!"
  No signature files are active: "Warnung: Keine Signaturdateien sind aktiv!"
  Proceeding will log out all users: "Warnung: Wenn Sie fortfahren, werden alle Benutzer ausgeloggt."
