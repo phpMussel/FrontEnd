@@ -7,21 +7,21 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data (last modified: 2026.12.14).
+# This file: Portuguese language data (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Glossary: !lazy
@@ -343,17 +343,25 @@ field:
  Restore: "Restaurar"
  Set new password: "Definir nova senha"
  True (True): "True (Verdadeiro)"
- Update signature files: "Atualizar arquivos de assinaturas"
+ Update signature files: {"pt-BR": "Atualizar arquivos de assinaturas", "pt-PT": "Atualizar ficheiros de assinaturas"}
  Update: "Atualizar"
  Use system default timezone: "Usar o fuso horário padrão do sistema."
  Username:
   pt-BR: "Nome de usuário"
   pt-PT: "Nome de utilizador"
  Your version: {"pt-BR": "Sua versão", "pt-PT": "A sua versão"}
- log_rotation_archive: "Primeiramente arquivar, e então deletar os arquivos de log mais antigos, até o limite não seja mais excedido."
- log_rotation_delete: "Deletar os arquivos de log mais antigos, até o limite não seja mais excedido."
- vt_suspicion_level_all: "Analisar todos os arquivos."
- vt_suspicion_level_executable: "Analisar arquivos com peso heurístico, arquivos executáveis, e arquivos potencialmente contendo dados executáveis.\nExemplos de arquivos executáveis, e arquivos potencialmente contendo dados executáveis, incluem arquivos Windows PE, arquivos Linux ELF, arquivos Mach-O, arquivos DOCX, arquivos ZIP, etc."
+ log_rotation_archive:
+  pt-BR: "Primeiramente arquivar, e então deletar os arquivos de log mais antigos, até o limite não seja mais excedido."
+  pt-PT: "Primeiramente arquivar, e depois deletar os ficheiros de log mais antigos, até o limite já não ser excedido."
+ log_rotation_delete:
+  pt-BR: "Deletar os arquivos de log mais antigos, até o limite não seja mais excedido."
+  pt-PT: "Deletar os ficheiros de log mais antigos, até o limite já não ser excedido."
+ vt_suspicion_level_all:
+  pt-BR: "Analisar todos os arquivos."
+  pt-PT: "Analisar todos os ficheiros."
+ vt_suspicion_level_executable:
+  pt-BR: "Analisar arquivos com peso heurístico, arquivos executáveis, e arquivos potencialmente contendo dados executáveis.\nExemplos de arquivos executáveis, e arquivos potencialmente contendo dados executáveis, incluem arquivos Windows PE, arquivos Linux ELF, arquivos Mach-O, arquivos DOCX, arquivos ZIP, etc."
+  pt-PT: "Analisar ficheiros com peso heurístico, ficheiros executáveis, e ficheiros potencialmente contendo dados executáveis.\nExemplos de ficheiros executáveis, e ficheiros potencialmente contendo dados executáveis, incluem ficheiros Windows PE, ficheiros Linux ELF, ficheiros Mach-O, ficheiros DOCX, ficheiros ZIP, etc."
  vt_suspicion_level_heuristic_only:
   pt-BR: "Analisar apenas arquivos com peso heurístico.\nArquivos serão analisados apenas se incorrerem em algum peso heurístico. O peso heurístico pode ser incorrido por meio de assinaturas destinadas a capturar impressões digitais comuns associadas a possíveis infecções que não garantem necessariamente a infecção. A pesquisa, nesses casos, pode servir para fornecer uma segunda opinião para resultados que justificam a suspeita, mas não fornecem nenhuma certeza."
   pt-PT: "Analisar apenas ficheiros com peso heurístico.\nFicheiros serão analisados apenas se incorrerem em algum peso heurístico. O peso heurístico pode ser incorrido por meio de assinaturas destinadas a capturar impressões digitais comuns associadas a possíveis infeções que não garantem necessariamente a infeção. A pesquisa, nesses casos, pode servir para fornecer uma segunda opinião para resultados que justificam a suspeita, mas não fornecem nenhuma certeza."
@@ -653,7 +661,9 @@ tip:
  Home: "Esta é a página principal do phpMussel front-end. Selecione um link no menu de navegação à esquerda para continuar."
  Logs: "Selecionar um arquivo de log da lista abaixo para visualizar o conteúdo desse arquivo de log."
  Quarantine is currently disabled: "Nota: A quarentena está atualmente desativada, mas pode ser ativada através da página de configuração."
- Quarantine: "Esta página lista todos os arquivos atualmente em quarentena e facilita o gerenciamento desses arquivos."
+ Quarantine:
+  pt-BR: "Esta página lista todos os arquivos atualmente em quarentena e facilita o gerenciamento desses arquivos."
+  pt-PT: "Esta página lista todos os ficheiros atualmente em quarentena e facilita a gestão destes ficheiros."
  See the documentation:
   pt-BR: "Consulte a <a href="{{Links.phpMussel.Docs Base Path}}readme.pt.md\#user-content-SECTION5" hreflang="pt" rel="noopener external"><span class="navicon documentation"></span>documentação</a> para obter informações sobre as várias diretivas de configuração e seus objetivos."
   pt-PT: "Consulte a <a href="{{Links.phpMussel.Docs Base Path}}readme.pt.md\#user-content-SECTION5" hreflang="pt" rel="noopener external"><span class="navicon documentation"></span>documentação</a> para obter informações sobre as várias directivas de configuração e os seus objetivos."

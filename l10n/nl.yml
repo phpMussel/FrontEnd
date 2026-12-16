@@ -7,30 +7,30 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Dutch language data (last modified: 2026.12.15).
+# This file: Dutch language data (last modified: 2026.12.16).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
 # content is likely to change as the features and functionality supported by
-# the project change, it doesn't make sense for me to spend money for
+# the project change, it doesn't make sense for me to spend money on
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a polyglot, any translations I produce are very likely to
-# contain errors. Sorry, but realistically, that won't ever change. If you find
-# any such errors/typos/mistakes/etc., your assistance to correct them would be
-# very much appreciated. Pull requests are invited and encouraged. Otherwise,
-# if you find these errors too much to handle, just stick with the original
-# English source. If a translation is irredeemably incomprehensible, let me
-# know which, and I can delete it. If you're not sure how to perform pull
-# requests, ask. I can help.
+# contain errors. Unfortunately, that isn't likely to change. If you find any
+# such errors, your help in correcting them would be very much appreciated.
+# Pull requests are invited and encouraged. Otherwise, if you find these errors
+# too difficult to work with, please refer to the original English source. If a
+# translation is incomprehensible beyond repair, let me know which, and I can
+# delete it. If you're not sure how to create a pull request, please ask; I can
+# help.
 ##/
 
 Glossary: !lazy
  Entries:
   Valspositief: |
-   Over het algemeen, wanneer de uitslag van een test "positief" is (d.w.z., de testcondities blijken waar te zijn), terwijl het "negatief" had moeten zijn (d.w.z., de testuitslag is onjuist), spreekt men van een "valspositief". <em>Engels: "false positive". Of anders gezegd: "foutpositief"; "vals-positieve fout"; "vals alarm".</em>
+   Over het algemeen, wanneer de uitslag van een test "positief" is (d.w.z. de testcondities blijken waar te zijn), terwijl het "negatief" had moeten zijn (d.w.z. de testuitslag is onjuist), spreekt men van een "valspositief". <em>Engels: "false positive". Of anders gezegd: "foutpositief"; "vals-positieve fout"; "vals alarm".</em>
    Enkele verwante termen zijn "echt positief", "echt negatief", en "valsnegatief" (of "foutnegatief"). <em>Engels: "true positive", "true negative", "false negative".</em> Een "echt positief" betekent dat zowel de testuitslag als de werkelijke toestand van de voorwaarde waar (of "positief") zijn, terwijl een "echt negatief" betekent dat zowel de testuitslag als de werkelijke toestand van de voorwaarde onwaar (of "negatief") zijn. Een "echt positief" of een "echt negatief" wordt beschouwd als een "correcte conclusie".
    Het tegenovergestelde van een "valspositief" (of "foutpositief") is een "valsnegatief" (of "foutnegatief"). Wanneer de uitslag van de test "negatief" is, terwijl het "positief" had moeten zijn, spreekt men van een "valsnegatief".
-   In de context van phpMussel verwijzen deze termen doorgaans naar de vraag of phpMussel een bestand correct identificeert als veilig of schadelijk. B.v., een volledig onschadelijk bestand dat als een bedreiging wordt aangemerkt is een "valspositief", en omgekeerd, een gevaarlijk bestand (gevaarlijk vanwege malware, ransomware, een virusinfectie, enz) dat als veilig wordt aangemerkt is een "valsnegatief". Bij het scannen van een bestand baseert phpMussel zijn oordeel op de configuratie en de beschikbare signatuurbestanden. Een "positief" resultaat voor de uploadhandler betekent doorgaans dat de upload wordt geblokkeerd.
+   In de context van phpMussel verwijzen deze termen doorgaans naar de vraag of phpMussel een bestand correct identificeert als veilig of schadelijk. B.v., een volledig onschadelijk bestand dat als een bedreiging wordt aangemerkt is een "valspositief", en omgekeerd, een gevaarlijk bestand (gevaarlijk vanwege malware, ransomware, een virusinfectie, enz.) dat als veilig wordt aangemerkt is een "valsnegatief". Bij het scannen van een bestand baseert phpMussel zijn oordeel op de configuratie en de beschikbare signatuurbestanden. Een "positief" resultaat voor de uploadhandler betekent doorgaans dat de upload wordt geblokkeerd.
    | | Het bestand is in feite veilig (de upload zou NIET geblokkeerd moeten worden) | Het bestand is in feite gevaarlijk (de upload ZOU geblokkeerd moeten worden) |
    | Het bestand wordt als veilig aangemerkt (de upload wordt NIET geblokkeerd) | Echt negatief (correcte conclusie) | Gemiste detectie (of valsnegatief) |
    | Het bestand wordt als gevaarlijk aangemerkt (de upload WORDT geblokkeerd) | Valspositief | Echt positief (correcte conclusie) |
@@ -55,7 +55,7 @@ config:
  core_disabled_channels: "Dit kan worden gebruikt om te voorkomen dat phpMussel bepaalde kanalen gebruikt bij het verzenden van verzoeken."
  core_error_log: "Een bestand voor het vastleggen van gedetecteerde niet-fatale fouten. Geef een bestandsnaam op, of laat leeg om uit te schakelen."
  core_hide_version: "Versleutelingsinformatie uit logs en pagina-uitvoer verbergen? True = Ja; False = Nee [Standaard]."
- core_ipaddr: "Waar is het IP-adres van inkomende verzoeken te vinden? (Handig voor diensten zoals Cloudflare en dergelijke). Standaard = REMOTE_ADDR. WAARSCHUWING: Verander dit niet tenzij u weet wat u doet!"
+ core_ipaddr: "Waar is het IP-adres van inkomende verzoeken te vinden? (Handig voor diensten zoals Cloudflare.) Standaard = REMOTE_ADDR. WAARSCHUWING: Verander dit niet, tenzij u de gevolgen begrijpt."
  core_lang: "Geef de standaardtaal voor phpMussel op."
  core_lang_override: "Waar mogelijk lokaliseren volgens HTTP_ACCEPT_LANGUAGE? True = Ja [Standaard]; False = Nee."
  core_log_rotation_action: "Logrotatie beperkt het aantal logbestanden dat op elk moment zou moeten bestaan. Wanneer nieuwe logbestanden worden gemaakt en het totale aantal logbestanden de opgegeven limiet overschrijdt, wordt de opgegeven actie uitgevoerd. U kunt hier de gewenste actie opgeven."
@@ -63,14 +63,14 @@ config:
  core_maintenance_mode: "Inschakelen de onderhoudsmodus? True = Ja; False = Nee [Standaard]. Schakelt alles anders dan het frontend uit. Soms nuttig bij het bijwerken van uw CMS, frameworks, enz."
  core_outbound_request_log: "Een bestand voor het loggen van de resultaten van eventuele uitgaande verzoeken. Geef een bestandsnaam op, of laat leeg om uit te schakelen."
  core_request_proxy: "Als u wilt dat uitgaande verzoeken via een proxy worden verzonden, geeft u hier die proxy op. Indien dit niet het geval is, laat u dit veld leeg."
- core_request_proxyauth: "Als u uitgaande verzoeken via een proxy verzendt en als die proxy een gebruikersnaam en wachtwoord vereist, geeft u die gebruikersnaam en dat wachtwoord hier op (b.v., <code>user:pass</code>). Indien dit niet het geval is, laat u dit veld leeg."
+ core_request_proxyauth: "Als u uitgaande verzoeken via een proxy verzendt en als die proxy een gebruikersnaam en wachtwoord vereist, geeft u die gebruikersnaam en dat wachtwoord hier op (bijv. <code>user:pass</code>). Indien dit niet het geval is, laat u dit veld leeg."
  core_scan_cache_expiry: "Hoe lang moeten phpMussel cache de resultaten van de scan? Waarde is het aantal seconden dat de resultaten van het scannen moet wordt gecached voor. Standaard is 21600 seconden (6 uur); Een waarde van 0 zal uitschakelen caching de resultaten van de scan."
  core_scan_log: "Bestandsnaam van het bestand te opnemen alle scanresultaten. Geef een bestandsnaam of laat leeg om te uitschakelen."
  core_scan_log_serialized: "Bestandsnaam van het bestand te opnemen alle scanresultaten (formaat is geserialiseerd). Geef een bestandsnaam of laat leeg om te uitschakelen."
  core_statistics: "Track phpMussel gebruiksstatistieken? True = Ja; False = Nee [Standaard]."
  core_time_format: "De datum notatie gebruikt door phpMussel. Extra opties kunnen worden toegevoegd op aanvraag."
  core_time_offset: "Tijdzone-offset in minuten."
- core_timezone: "Dit wordt gebruikt om de te gebruiken tijdzone op te geven (b.v., Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, enz). Geef "SYSTEM" op om PHP dit automatisch voor u te laten afhandelen."
+ core_timezone: "Dit wordt gebruikt om de te gebruiken tijdzone op te geven (bijv. Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, enz.). Geef "SYSTEM" op om PHP dit automatisch voor u te laten afhandelen."
  core_truncate: "Logbestanden afkappen wanneer ze een bepaalde grootte bereiken? Waarde is de maximale grootte in B/KB/MB/GB/TB waartoe een logbestand kan groeien voordat het wordt afgekapt. De standaardwaarde van 0KB schakelt het afkappen uit (logbestanden kunnen onbeperkt groeien). Notitie: Van toepassing op individuele logbestanden! De groottes van logbestanden worden niet bij elkaar opgeteld."
  experimental: "Instabiel/Experimenteel!"
  files: "De details over het omgaan met bestanden tijdens het scannen."
@@ -224,7 +224,7 @@ Some useful links: |+
      <ul class="pieul">
        <li><span class="comCat" role="region" aria-controls="menuTRP" aria-expanded="false">Tools, bronnen, enz. voor phpMussel.</span>
          <ul class="comSub" id="menuTRP">
-           <li>{{Links.phpMussel.Issues}} – Kwesties pagina voor phpMussel (steun, hulp, enz).</li>
+           <li>{{Links.phpMussel.Issues}} – Kwesties pagina voor phpMussel (steun, hulp, enz.).</li>
            <li>{{Links.phpMussel.SigTool}} – Maakt phpMussel-signatuurbestanden aan met behulp van de ClamAV-signatuurdatabase.</li>
            <li>{{Links.phpMussel.Extras}} – Diverse extra's.</li>
          </ul>
@@ -255,8 +255,8 @@ Some useful links: |+
          <ul class="comSub" id="menuILR">
            <li>{{Links.PHP.Earth.Website}} – PHP leermiddelen en discussie.</li>
            <li>{{Links.MDN.Homepage}} – Bronnen voor ontwikkelaars, door ontwikkelaars. Een fantastische bron voor meer informatie over HTML, CSS, JavaScript, toegankelijkheid, en meer.</li>
-           <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Kwetsbaarheidstabellen</a> – Hiermee worden veilige/onveilige versies van verschillende pakketten weergegeven (HHVM, PHP, phpMyAdmin, Python, enz).</li>
-           <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Compatibiliteitstabellen</a> – Hiermee worden informatie over compatibiliteit voor verschillende pakketten weergegeven (CIDRAM, phpMussel, enz).</li>
+           <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Kwetsbaarheidstabellen</a> – Hiermee worden veilige/onveilige versies van verschillende pakketten weergegeven (HHVM, PHP, phpMyAdmin, Python, enz.).</li>
+           <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Compatibiliteitstabellen</a> – Hiermee worden informatie over compatibiliteit voor verschillende pakketten weergegeven (CIDRAM, phpMussel, enz.).</li>
          </ul>
        </li>
      </ul>
@@ -383,13 +383,13 @@ Signature information: !lazy
  key_CVE: "Signatures die te maken hebben met CVE's (Algemene Kwetsbaarheden en Blootstellingen)."
  key_Chameleon: "Signatures die te maken hebben met "kameleonaanvallen"."
  key_FN: "Signatures die werken met bestandsnamen (in tegenstelling tot bestandsinhoud)."
- key_Fake: "Detecties zijn namaak, kwaadwillende varianten van anderszins goedaardige entiteiten (software, scripts, enz)."
+ key_Fake: "Detecties zijn namaak, kwaadwillende varianten van anderszins goedaardige entiteiten (software, scripts, enz.)."
  key_HEUR: "Signatures afgeleid van heuristische gegevens."
  key_META: "Signatures die werken met bestandsmetadata (in tegenstelling tot bestandsgegevens)."
  key_Other: "Niet geïdentificeerd of anders."
  key_Other_Metadata: "Geen metadata beschikbaar."
  key_Suspect: "Detecties worden vermoed, maar niet bevestigd (kunnen combinaties van verschillende identificaties betrekken)."
- key_Testfile: "Signatures voor testbestanden (d.w.z., geen kwaadwillende detecties)."
+ key_Testfile: "Signatures voor testbestanden (d.w.z. geen kwaadwillende detecties)."
  key_Total: "Totaal actieve signatures."
  key_VT: "Signatures inclusief of gebaseerd op gegevens van Virus Total."
  key_Werewolf: "Signatures die te maken hebben met "weerwolfaanvallen"."
