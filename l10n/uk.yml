@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Ukrainian language data (last modified: 2026.12.16).
+# This file: Ukrainian language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -83,10 +83,10 @@ config:
  files_chameleon_from_exe: "Шукайте заголовки виконуваних файлів у файлах, які не є ні виконуваними файлами, ні розпізнаними архівами, а також виконувані файли, заголовки яких є неправильними. False = Вимкнено; True = Увімкнено."
  files_chameleon_from_php: "Шукайте заголовки PHP у файлах, які не є ані файлами PHP, ані розпізнаними архівами. False = Вимкнено; True = Увімкнено."
  files_chameleon_to_archive: "Виявляти неправильні заголовки в архівах і стиснутих файлах. Підтримки: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Вимкнено; True = Увімкнено."
- files_chameleon_to_doc: "Пошук офісних документів із неправильними заголовками (Підтримки: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False = Вимкнено; True = Увімкнено."
- files_chameleon_to_img: "Пошук зображень із неправильними заголовками (Підтримки: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False = Вимкнено; True = Увімкнено."
+ files_chameleon_to_doc: "Пошук офісних документів із неправильними заголовками. Підтримки: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ. False = Вимкнено; True = Увімкнено."
+ files_chameleon_to_img: "Пошук зображень із неправильними заголовками. Підтримки: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP. False = Вимкнено; True = Увімкнено."
  files_chameleon_to_pdf: "Пошук PDF-файлів із неправильними заголовками. False = Вимкнено; True = Увімкнено."
- files_check_archives: "Спроба перевірити вміст архівів? False = Не перевіряйте; True = Перевір [Стандарт]. Підтримки: Zip (вимагає libzip), Tar, Rar (вимагає розширення rar)."
+ files_check_archives: "Спроба перевірити вміст архівів? False = Не перевіряйте; True = Перевір [Стандарт]. Підтримки: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD."
  files_corrupted_exe: "Пошкоджені файли та помилки аналізу. False = Ігноруйте; True = Блокуйте [Стандарт]. Виявляти та блокувати потенційно пошкоджені файли PE (Portable Executable)? Часто (але не завжди), коли певні аспекти PE-файлу пошкоджені або їх неможливо правильно проаналізувати, це може свідчити про вірусну інфекцію. Процеси, які використовуються більшістю антивірусних програм для виявлення вірусів у PE-файлах, вимагають аналізу цих файлів певними способами, які, якщо програміст вірусу знає про це, спеціально намагатиметься запобігти, щоб їхній вірус залишився непоміченим."
  files_decode_threshold: "Порогове значення для довжини необроблених даних, у межах якого мають бути виявлені команди декодування (якщо під час сканування виникнуть помітні проблеми з продуктивністю). Стандарт = 512КБ. Нуль або null вимикає порогове (усуваючи будь-які такі обмеження на основі розміру файлу)."
  files_entropy_filesize_limit: "Обмеження розміру файлу ентропії для сигнатурів, які використовують нормалізовані дані (стандартний 256КБ). Коли обидва перевищено обмеження ентропії та обмеження розміру файлу ентропії, щоб зменшити ризик помилкових спрацьовувань, деякі сигнатури, які використовують нормалізовані дані, ігноруватимуться."

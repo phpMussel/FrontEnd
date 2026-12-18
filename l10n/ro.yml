@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Romanian language data (last modified: 2026.12.16).
+# This file: Romanian language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -82,10 +82,10 @@ config:
  files_chameleon_from_exe: "Căutați antete executabile în fișiere care nu sunt nici executabile, nici arhive recunoscute și executabile ale căror anteturi sunt incorecte. False = Dezactivat; True = Activat."
  files_chameleon_from_php: "Căutați antete PHP în fișiere care nu sunt nici fișiere PHP, nici arhive recunoscute. False = Dezactivat; True = Activat."
  files_chameleon_to_archive: "Detectați antete incorecte în arhive și fișiere comprimate. Recunoscut: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Dezactivat; True = Activat."
- files_chameleon_to_doc: "Căutați documente de office ale căror anteturi sunt incorecte (Recunoscut: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ). False = Dezactivat; True = Activat."
- files_chameleon_to_img: "Căutați imagini ale căror anteturi sunt incorecte (Recunoscut: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP). False = Dezactivat; True = Activat."
+ files_chameleon_to_doc: "Căutați documente de office ale căror anteturi sunt incorecte. Recunoscut: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ. False = Dezactivat; True = Activat."
+ files_chameleon_to_img: "Căutați imagini ale căror anteturi sunt incorecte. Recunoscut: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP. False = Dezactivat; True = Activat."
  files_chameleon_to_pdf: "Căutați fișiere PDF ale căror anteturi sunt incorecte. False = Dezactivat; True = Activat."
- files_check_archives: "Încercați să verificați conținutul arhivelor? False = Nu verifica; True = Verifica [Implicit]. Recunoscut: Zip (necesită libzip), Tar, Rar (necesită extensia rar)."
+ files_check_archives: "Încercați să verificați conținutul arhivelor? False = Nu verifica; True = Verifica [Implicit]. Recunoscut: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD."
  files_corrupted_exe: "Fișiere corupte și erori de analiză. False = Ignora; True = Blocați [Implicit]. Detectați și blocați fișierele PE (Portable Executable) potențial corupte? Adesea (dar nu întotdeauna), atunci când anumite aspecte ale unui fișier PE sunt corupte sau nu pot fi analizate corect, poate indica o infecție virală. Procesele utilizate de majoritatea programelor antivirus pentru a detecta viruși în fișierele PE necesită analizarea acelor fișiere în anumite moduri, pe care, dacă programatorul unui virus este conștient, va încerca în mod special să le prevină, pentru a permite virusului lor să rămână nedetectat."
  files_decode_threshold: "Pragul pentru lungimea datelor brute în care ar trebui detectate comenzile de decodare (în cazul în care există probleme de performanță vizibile în timpul scanării). Implicit = 512KB. Zero sau null dezactivează pragul (eliminând orice astfel de limitare bazată pe dimensiunea fișierului)."
  files_entropy_filesize_limit: "Limita de entropie a dimensiunii fișierelor pentru semnăturile care utilizează date normalizate (implicit este 256KB). Când atât limita de entropie, cât și limita de dimensiune a fișierului de entropie sunt depășite, pentru a reduce riscul de fals pozitive, unele semnături care folosesc date normalizate vor fi ignorate."

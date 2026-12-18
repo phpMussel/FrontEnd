@@ -131,17 +131,17 @@ config:
   zh-Hans: "检测压缩包和压缩文件中不正确的文件头。 支持：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、JAR、LHA/LZH、LZ4、LZF、LZIP、RAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、ZIP、ZSTD。 False（假） = 关闭； True（真） = 开启。"
   zh-Hant: "偵測壓縮檔和壓縮檔案中不正確的標頭。 支援：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、JAR、LHA/LZH、LZ4、LZF、LZIP、RAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、ZIP、ZSTD。 False（假） = 關閉； True（真） = 開啟。"
  files_chameleon_to_doc:
-  zh-Hans: "搜索文件头不正确的办公文档（支持：DOC、DOCX、DOT、DOTX、ODP、ODT、ODS、PPS、PPT、PPTX、XLA、XLS、XLSX、WIZ）。 False（假） = 关闭； True（真） = 开启。"
-  zh-Hant: "搜尋標頭不正確的辦公文檔（支援：DOC、DOCX、DOT、DOTX、ODP、ODT、ODS、PPS、PPT、PPTX、XLA、XLS、XLSX、WIZ）。 False（假） = 關閉； True（真） = 開啟。"
+  zh-Hans: "搜索文件头不正确的办公文档。 支持：DOC、DOCX、DOT、DOTX、ODP、ODT、ODS、PPS、PPT、PPTX、XLA、XLS、XLSX、WIZ。 False（假） = 关闭； True（真） = 开启。"
+  zh-Hant: "搜尋標頭不正確的辦公文檔。 支援：DOC、DOCX、DOT、DOTX、ODP、ODT、ODS、PPS、PPT、PPTX、XLA、XLS、XLSX、WIZ。 False（假） = 關閉； True（真） = 開啟。"
  files_chameleon_to_img:
-  zh-Hans: "搜索文件头不正确的图像（支持：BMP、DIB、PNG、GIF、JPEG、JPG、XCF、PSD、PDD、WEBP）。 False（假） = 关闭； True（真） = 开启。"
-  zh-Hant: "搜尋標頭不正確的圖片（支援：BMP、DIB、PNG、GIF、JPEG、JPG、XCF、PSD、PDD、WEBP）。 False（假） = 關閉； True（真） = 開啟。"
+  zh-Hans: "搜索文件头不正确的图像。 支持：BMP、DIB、PNG、GIF、JPEG、JPG、XCF、PSD、PDD、WEBP。 False（假） = 关闭； True（真） = 开启。"
+  zh-Hant: "搜尋標頭不正確的圖片。 支援：BMP、DIB、PNG、GIF、JPEG、JPG、XCF、PSD、PDD、WEBP。 False（假） = 關閉； True（真） = 開啟。"
  files_chameleon_to_pdf:
   zh-Hans: "搜索文件头不正确的 PDF 文件。 False（假） = 关闭； True（真） = 开启。"
   zh-Hant: "搜尋標頭不正確的 PDF 檔案。 False（假） = 關閉； True（真） = 開啟。"
  files_check_archives:
-  zh-Hans: "尝试检查压缩包的内容吗？ False（假） = 不检查； True（真） = 检查【默认】。 支持：Zip（需要 libzip）、Tar、Rar（需要 rar 扩展）。"
-  zh-Hant: "嘗試檢查壓縮檔的內容嗎？ False（假） = 不檢查； True（真） = 檢查【預設】。 支援：Zip（需要 libzip）、Tar、Rar（需要 rar 擴充功能）。"
+  zh-Hans: "尝试检查压缩包的内容吗？ False（假） = 不检查； True（真） = 检查【默认】。 支持：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、JAR、LHA/LZH、LZ4、LZF、LZIP、RAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、ZIP、ZSTD。"
+  zh-Hant: "嘗試檢查壓縮檔的內容嗎？ False（假） = 不檢查； True（真） = 檢查【預設】。 支援：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、JAR、LHA/LZH、LZ4、LZF、LZIP、RAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、ZIP、ZSTD。"
  files_corrupted_exe:
   zh-Hans: "损坏的文件和解析错误。 False（假） = 忽略； True（真） = 阻止【默认】。 检测并阻止可能已损坏的 PE（可移植可执行文件）吗？ 通常（但并非总是），当 PE 文件的某些部分损坏或无法正确解析时，这可能表明存在病毒感染。 大多数防病毒程序用于检测 PE 文件中病毒的处理过程需要以特定方式解析这些文件，如果病毒作者意识到这一点，就会特意设法阻止，以便让他们的病毒保持不被检测到。"
   zh-Hant: "損壞的檔案與剖析錯誤。 False（假） = 忽略； True（真） = 阻止【預設】。 偵測並阻止可能已損壞的 PE（可攜式執行檔）嗎？ 通常（但並非總是），當 PE 檔案的某些部分損壞或無法正確剖析時，這可能表示存在病毒感染。 大多數防毒程式用於偵測 PE 檔案中病毒的處理程序需要以特定方式剖析這些檔案，如果病毒作者意識到這一點，就會特意設法阻止，以便讓他們的病毒保持不被偵測到。"

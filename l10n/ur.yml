@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Urdu language data (last modified: 2026.12.16).
+# This file: Urdu language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -85,7 +85,7 @@ config:
  files_chameleon_to_doc: "جن ہیڈرز غلط ہیں دفتر کی دستاویزات کے لیے تلاش کریں (تائید: DOC، DOCX، DOT، DOTX، ODP، ODT، ODS، PPS، PPT، PPTX، XLA، XLS، XLSX، WIZ). False (جھوٹی) = بند; True (سچے) = پر."
  files_chameleon_to_img: "جن ہیڈرز ہیں تصاویر کے لیے تلاش غلط (تائید: BMP، DIB، PNG، GIF، JPEG، JPG، XCF، PSD، PDD، WEBP). False (جھوٹی) = بند; True (سچے) = پر."
  files_chameleon_to_pdf: "PDF فائلوں جن ہیڈرز غلط ہیں کے لیے تلاش کریں. False (جھوٹی) = بند; True (سچے) = پر."
- files_check_archives: "ابلیھاگاروں کے مندرجات کو چیک کرنے کی کوشش؟ False (جھوٹی) = چیک نہ کریں؛ True (سچے) = چیک کریں [پہلے سے طے شدہ]. تائید: Zip (libzip کی ضرورت ہے)، Tar، Rar (rar توسیع کی ضرورت ہے)."
+ files_check_archives: "ابلیھاگاروں کے مندرجات کو چیک کرنے کی کوشش؟ False (جھوٹی) = چیک نہ کریں؛ True (سچے) = چیک کریں [پہلے سے طے شدہ]. تائید: 7Z/7ZIP، AAR، APK، AR/DEB، BZ/BZIP2، CAB، EAR، GZ/GZIP، JAR، LHA/LZH، LZ4، LZF، LZIP، RAR، TBZ، TGZ، TXZ، TZST، WAR، XZ، ZIP، ZSTD."
  files_corrupted_exe: "خراب فائلوں اور غلطیوں کا تجزیہ. False (جھوٹی) = نظرانداز کریں. True (سچے) = بلاک [پہلے سے طے شدہ]. پتہ لگانے اور ممکنہ طور پر خراب PE (پورٹ ایبل نفاذ پزیر) فائلوں کو بلاک؟ اکثر ایسا ہوتا ہے (لیکن ہمیشہ نہیں)، ایک PE فائل کے کچھ پہلوؤں کو خراب کر رہے ہیں یا/ سکتے ٹی صحیح تجزیہ کیا جائے تو یہ ایک وائرل انفیکشن کا اشارہ ہو سکتا ہے. سب سے زیادہ اینٹی وائرس پروگراموں کی طرف سے استعمال کیا جاتا ہے عمل UN رہنے کے لیے ان کے وائرس اجازت کرنے کے لیے، کچھ طریقوں سے، ایک وائرس کے پروگرامر کے بارے میں معلوم ہو تو خاص طور پر روکنے کی کوشش کریں گے، جس میں ان فائلوں کی تصریف ضرورت ہوتی PE فائلوں میں وائرس کا پتہ لگانے کے پتہ لگایا."
  files_decode_threshold: "خام ڈیٹا جس کے اندر ڈیکوڈ کمانڈز کے پتہ جانی چاہیے کی لمبائی کے حد سے (کے معاملے میں کسی بھی نمایاں کارکردگی کے مسائل جبکہ سکیننگ سے ہیں). پہلے سے طے شدہ = 512KB. زیرو یا شہوت انگیز null قیمت (فائل کی بنیاد پر اس طرح کے کسی بھی حد کو ہٹانے کے) حد سے نااہل کیا."
  files_entropy_filesize_limit: "عام ڈیٹا استعمال کرنے والے دستخطوں کے لیے اینٹروپی فائل سائز کی حد (ڈیفالٹ 256KB ہے). جب اینٹروپی کی حد اور اینٹروپی فائل کے سائز کی حد دونوں سے تجاوز کر جائے تو، غلط مثبت کے خطرے کو کم کرنے کے لیے، کچھ دستخطوں کو نظر انداز کر دیا جائے گا جو عام ڈیٹا کا استعمال کرتے ہیں."
