@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Norwegian language data (last modified: 2026.12.16).
+# This file: Norwegian language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -54,7 +54,7 @@ config:
  core_disabled_channels: "Dette kan brukes til å forhindre phpMussel i å bruke bestemte kanaler når du sender forespørsler."
  core_error_log: "En fil for logging av eventuelle ikke-fatale feil som er oppdaget. Angi et filnavn, eller la det være tomt for å deaktivere."
  core_hide_version: "Skjul versjoninformasjon fra logger og sideutdata? True = Ja; False = Nei [Standardverdi]."
- core_ipaddr: "Hvor finner jeg IP-adressen til å koble til forespørsler? (Nyttig for tjenester som Cloudflare). Standardverdi = REMOTE_ADDR. ADVARSEL: Ikke endre dette med mindre du vet hva du gjør!"
+ core_ipaddr: "Hvor finner jeg IP-adressen til å koble til forespørsler? Nyttig for tjenester som Cloudflare. Standardverdi = REMOTE_ADDR. ADVARSEL: Ikke endre dette med mindre du vet hva du gjør!"
  core_lang: "Angi standardspråket for phpMussel."
  core_lang_override: "Lokaliser i henhold til HTTP_ACCEPT_LANGUAGE når det er mulig? True = Ja [Standardverdi]; False = Nei."
  core_log_rotation_action: "Loggrotasjon begrenser antall loggfiler som bør eksistere til enhver tid. Når nye loggfiler blir opprettet, hvis det totale antall loggfiler overskrider den angitte grensen, den angitte handlingen vil bli utført. Du kan angi ønsket handling her."
@@ -184,6 +184,7 @@ field:
  Restore: "Restaurere"
  Set new password: "Sett inn nytt passord"
  True (True): "True (Ekte)"
+ Unknown: "Ukjent"
  Update signature files: "Oppdater signaturfiler"
  Update: "Oppdater"
  Use system default timezone: "Bruk systemets standard tidssone."

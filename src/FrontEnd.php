@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: Front-end handler (last modified: 2026.12.01).
+ * This file: Front-end handler (last modified: 2026.12.18).
  */
 
 namespace phpMussel\FrontEnd;
@@ -1035,13 +1035,13 @@ class FrontEnd
             ) ? $this->Loader->timeFormat(
                 (int)\substr($Head, $DatePos + 20, 16),
                 $this->Loader->Configuration['core']['time_format']
-            ) : $this->Loader->L10N->getString('field.Unknown');
+            ) : '<span class="txtRd">' . $this->Loader->L10N->getString('field.Unknown') . '</span>';
 
             /** Upload origin. */
             $Arr[$Key]['Upload-Origin'] = (
                 ($OriginStartPos = \strpos($Head, 'Uploaded From: ')) !== false &&
                 ($OriginEndPos = \strpos($Head, ' ', $OriginStartPos + 15)) !== false
-            ) ? \substr($Head, $OriginStartPos + 15, $OriginEndPos - $OriginStartPos - 15) : $this->Loader->L10N->getString('field.Unknown');
+            ) ? \substr($Head, $OriginStartPos + 15, $OriginEndPos - $OriginStartPos - 15) : '<span class="txtRd">' . $this->Loader->L10N->getString('field.Unknown') . '</span>';
 
             /** If the phpMussel QFU (Quarantined File Upload) header isn't found, it probably isn't a quarantined file. */
             if (($HeadPos = \strpos($Head, "\xA1phpMussel\x21")) !== false && (\substr($Head, $HeadPos + 31, 1) === "\1")) {
@@ -1051,8 +1051,8 @@ class FrontEnd
                 $Arr[$Key]['Upload-Size'] = isset($Arr[$Key]['Upload-Size'][1]) ? (int)$Arr[$Key]['Upload-Size'][1] : 0;
                 $this->formatFilesize($Arr[$Key]['Upload-Size']);
             } else {
-                $Arr[$Key]['Upload-MD5'] = $this->Loader->L10N->getString('field.Unknown');
-                $Arr[$Key]['Upload-Size'] = $this->Loader->L10N->getString('field.Unknown');
+                $Arr[$Key]['Upload-MD5'] = '<span class="txtRd">' . $this->Loader->L10N->getString('field.Unknown') . '</span>';
+                $Arr[$Key]['Upload-Size'] = '<span class="txtRd">' . $this->Loader->L10N->getString('field.Unknown') . '</span>';
             }
 
             /** Appends Virus Total search URL for this hash onto the hash. */

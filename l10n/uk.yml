@@ -185,6 +185,7 @@ field:
  Restore: "Відновити"
  Set new password: "Встановити новий пароль"
  True (True): "True (Правда)"
+ Unknown: "Невідомий"
  Update signature files: "Оновити файли сигнатур"
  Update: "Оновіть"
  Use system default timezone: "Використовуйте часовий пояс, визначений системою."

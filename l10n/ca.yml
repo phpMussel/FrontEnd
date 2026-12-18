@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Catalan language data (last modified: 2026.12.16).
+# This file: Catalan language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -55,7 +55,7 @@ config:
  core_disabled_channels: "Això es pot utilitzar per evitar que phpMussel utilitzi canals concrets quan s'envien sol·licituds."
  core_error_log: "Un fitxer per registrar qualsevol error no fatal detectat. Especifiqueu un nom de fitxer, o deixeu-lo en blanc per desactivar-lo."
  core_hide_version: "Amagar la informació de la versió dels registres i de la sortida de la pàgina? True/Cert = Sí; False/Fals = No [Predeterminat]."
- core_ipaddr: "On trobar l'adreça IP de les sol·licituds de connexió? (Útil per a serveis com Cloudflare). Predeterminat = REMOTE_ADDR. ADVERTIMENT: No canvieu això tret que sàpigues què estàs fent!"
+ core_ipaddr: "On trobar l'adreça IP de les sol·licituds de connexió? Útil per a serveis com Cloudflare. Predeterminat = REMOTE_ADDR. ADVERTIMENT: No canvieu això tret que sàpigues què estàs fent!"
  core_lang: "Especifiqueu l'idioma predeterminat per a phpMussel."
  core_lang_override: "Localitzar segons HTTP_ACCEPT_LANGUAGE sempre que sigui possible? True/Cert = Sí [Predeterminat]; False/Fals = No."
  core_log_rotation_action: "La rotació del registre limita el nombre de fitxers de registre que haurien d'existir en un moment determinat. Quan es creen fitxers de registre nous, si el nombre total de fitxers de registre supera el límit especificat, es realitzarà l'acció especificada. Aquí podeu especificar l'acció desitjada."
@@ -185,6 +185,7 @@ field:
  Restore: "Restaurar"
  Set new password: "Estableix una nova contrasenya"
  True (True): "True (Cert)"
+ Unknown: "Desconegut"
  Update signature files: "Actualitzar els fitxers de signatura"
  Update: "Actualitzeu-lo"
  Use system default timezone: "Utilitzeu la zona horària predeterminada del sistema."

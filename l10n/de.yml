@@ -185,6 +185,7 @@ field:
  Restore: "Wiederherstellen"
  Set new password: "Neues Passwort eingeben"
  True (True): "True (Wahr)"
+ Unknown: "Unbekannt"
  Update signature files: "Signaturdateien aktualisieren"
  Update: "Aktualisieren"
  Use system default timezone: "Standardzeitzone des Systems verwenden."

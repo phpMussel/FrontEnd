@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Punjabi language data (last modified: 2026.12.16).
+# This file: Punjabi language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -54,7 +54,7 @@ config:
  core_disabled_channels: "ਇਹ ਬੇਨਤੀਆਂ ਭੇਜਣ ਵੇਲੇ phpMussel ਨੂੰ ਖਾਸ ਚੈਨਲਾਂ ਦੀ ਵਰਤੋਂ ਕਰਨ ਤੋਂ ਰੋਕਣ ਲਈ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
  core_error_log: "ਖੋਜੀਆਂ ਗਈਆਂ ਕਿਸੇ ਵੀ ਗੈਰ-ਘਾਤਕ ਗਲਤੀਆਂ ਨੂੰ ਲੌਗ ਕਰਨ ਲਈ ਇੱਕ ਫਾਈਲ। ਇੱਕ ਫਾਈਲ ਨਾਮ ਦਿਓ, ਜਾਂ ਅਯੋਗ ਕਰਨ ਲਈ ਖਾਲੀ ਛੱਡੋ।"
  core_hide_version: "ਲੌਗਸ ਅਤੇ ਪੇਜ ਆਉਟਪੁੱਟ ਤੋਂ ਸੰਸਕਰਣ ਜਾਣਕਾਰੀ ਨੂੰ ਲੁਕਾਉਣਾ ਹੈ? True = ਹਾਂ; False = ਨਹੀਂ [ਡਿਫਾਲਟ]।"
- core_ipaddr: "ਅੰਦਰ ਵੱਲ ਬੇਨਤੀਆਂ ਦਾ IP ਪਤਾ ਕਿੱਥੇ ਲੱਭਣਾ ਹੈ? (Cloudflare ਵਰਗੀਆਂ ਸੇਵਾਵਾਂ ਲਈ ਉਪਯੋਗੀ)। ਡਿਫਾਲਟ = REMOTE_ADDR. ਚੇਤਾਵਨੀ: ਇਸ ਨੂੰ ਨਾ ਬਦਲੋ ਜੇਕਰ ਤੁਸੀਂ ਨਹੀਂ ਜਾਣਦੇ ਕਿ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ!"
+ core_ipaddr: "ਅੰਦਰ ਵੱਲ ਬੇਨਤੀਆਂ ਦਾ IP ਪਤਾ ਕਿੱਥੇ ਲੱਭਣਾ ਹੈ? Cloudflare ਵਰਗੀਆਂ ਸੇਵਾਵਾਂ ਲਈ ਉਪਯੋਗੀ। ਡਿਫਾਲਟ = REMOTE_ADDR. ਚੇਤਾਵਨੀ: ਇਸ ਨੂੰ ਨਾ ਬਦਲੋ ਜੇਕਰ ਤੁਸੀਂ ਨਹੀਂ ਜਾਣਦੇ ਕਿ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ!"
  core_lang: "phpMussel ਲਈ ਡਿਫਾਲਟ ਭਾਸ਼ਾ ਦਿਓ।"
  core_lang_override: "ਜਦੋਂ ਵੀ ਸੰਭਵ ਹੋਵੇ HTTP_ACCEPT_LANGUAGE ਦੇ ਅਨੁਸਾਰ ਸਥਾਨੀਕਰਨ ਕਰੀਏ? True = ਹਾਂ [ਡਿਫਾਲਟ]; False = ਨਹੀਂ।"
  core_log_rotation_action: "ਲੌਗ ਰੋਟੇਸ਼ਨ ਲੌਗ ਫਾਈਲਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਸੀਮਿਤ ਕਰਦਾ ਹੈ ਜੋ ਕਿਸੇ ਇੱਕ ਸਮੇਂ ਮੌਜੂਦ ਹੋਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ। ਜਦੋਂ ਨਵੀਆਂ ਲੌਗ ਫਾਈਲਾਂ ਬਣਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਜੇਕਰ ਲੌਗ ਫਾਈਲਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਨਿਰਧਾਰਤ ਸੀਮਾ ਤੋਂ ਵੱਧ ਜਾਂਦੀ ਹੈ, ਤਾਂ ਨਿਰਧਾਰਤ ਕਾਰਵਾਈ ਕੀਤੀ ਜਾਵੇਗੀ। ਤੁਸੀਂ ਇੱਥੇ ਲੋੜੀਂਦੀ ਕਾਰਵਾਈ ਨਿਰਧਾਰਤ ਕਰ ਸਕਦੇ ਹੋ।"
@@ -184,6 +184,7 @@ field:
  Restore: "ਰੀਸਟੋਰ ਕਰੋ"
  Set new password: "ਨਵਾਂ ਪਾਸਵਰਡ ਸੈੱਟ ਕਰੋ"
  True (True): "True (ਬੁਲੀਅਨ ਸੱਚ)"
+ Unknown: "ਅਣਜਾਣ"
  Update signature files: "ਦਸਤਖਤ ਫਾਈਲਾਂ ਨੂੰ ਅਪਡੇਟ ਕਰੋ"
  Update: "ਅੱਪਡੇਟ ਕਰੋ"
  Use system default timezone: "ਸਿਸਟਮ ਡਿਫੌਲਟ ਟਾਈਮ ਜ਼ੋਨ ਦੀ ਵਰਤੋਂ ਕਰੋ।"

@@ -185,6 +185,7 @@ field:
  Restore: "복구"
  Set new password: "새 암호를 설정합니다"
  True (True): "True (참된)"
+ Unknown: "알 수 없는"
  Update signature files: "서명 파일 업데이트"
  Update: "업데이트"
  Use system default timezone: "시스템 기본 시간대 사용."

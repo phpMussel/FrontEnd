@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Polish language data (last modified: 2026.12.16).
+# This file: Polish language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -54,7 +54,7 @@ config:
  core_disabled_channels: "Można tego użyć, aby zapobiec korzystaniu przez phpMussel z określonych kanałów podczas wysyłania żądań."
  core_error_log: "Plik służący do rejestrowania wykrytych błędów niekrytycznych. Podaj nazwę pliku lub pozostaw puste, aby wyłączyć."
  core_hide_version: "Ukryć informacje o wersji z dzienników i danych wyjściowych strony? True (Prawdziwe) = Tak; False (Fałszywy) = Nie [Domyślna]."
- core_ipaddr: "Gdzie znaleźć adres IP żądań połączenia? (Przydatny w przypadku usług takich jak Cloudflare). Domyślna = REMOTE_ADDR. OSTRZEŻENIE: Nie zmieniaj tego, jeśli nie wiesz, co robisz!"
+ core_ipaddr: "Gdzie znaleźć adres IP żądań połączenia? Przydatny w przypadku usług takich jak Cloudflare. Domyślna = REMOTE_ADDR. OSTRZEŻENIE: Nie zmieniaj tego, jeśli nie wiesz, co robisz!"
  core_lang: "Określ domyślny język dla phpMussel."
  core_lang_override: "Kiedy to możliwe, lokalizuj według HTTP_ACCEPT_LANGUAGE? True (Prawdziwe) = Tak [Domyślna]; False (Fałszywy) = Nie."
  core_log_rotation_action: "Rotacja dziennika ogranicza liczbę plików dziennika, które powinny istnieć jednocześnie. Po utworzeniu nowych plików dziennika, jeśli całkowita liczba plików dziennika przekroczy określony limit, zostanie wykonana określona akcja. Tutaj możesz określić żądaną akcję."
@@ -184,6 +184,7 @@ field:
  Restore: "Przywróć"
  Set new password: "Ustaw nowe hasło"
  True (True): "True (Prawdziwe)"
+ Unknown: "Nieznany"
  Update signature files: "Zaktualizuj pliki podpis"
  Update: "Zaktualizuj"
  Use system default timezone: "Użyj domyślnej strefy czasowej systemu."

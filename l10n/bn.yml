@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bangla language data (last modified: 2026.12.16).
+# This file: Bangla language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -55,7 +55,7 @@ config:
  core_disabled_channels: "এটি phpMusselমগুলিকে অনুরোধ পাঠাতে বিশেষ চ্যানেল ব্যবহার করে প্রতিরোধ করতে ব্যবহার করা যেতে পারে।"
  core_error_log: "কোনও অ মারাত্মক ত্রুটিগুলি লগ করার জন্য একটি ফাইল। ফাইলের নাম উল্লেখ করুন, অথবা নিষ্ক্রিয় করতে ফাঁকা রাখুন।"
  core_hide_version: "লগ এবং পৃষ্ঠা আউটপুট থেকে সংস্করণ তথ্য লুকান? True = হাঁ; False = না [ডিফল্ট]।"
- core_ipaddr: "ইনবাউন্ড অনুরোধের আইপি ঠিকানা কোথায় পাওয়া যায়? (যেমন Cloudflare সেবা জন্য দরকারী)। ডিফল্ট = REMOTE_ADDR। সতর্কতা: আপনি কি করছেন তা না জানলে তা পরিবর্তন করবেন না!"
+ core_ipaddr: "ইনবাউন্ড অনুরোধের আইপি ঠিকানা কোথায় পাওয়া যায়? যেমন Cloudflare সেবা জন্য দরকারী। ডিফল্ট = REMOTE_ADDR। সতর্কতা: আপনি কি করছেন তা না জানলে তা পরিবর্তন করবেন না!"
  core_lang: "phpMussel এর জন্য ডিফল্ট ভাষা নির্দিষ্ট করুন।"
  core_lang_override: "HTTP_ACCEPT_LANGUAGE অনুসারে স্থানীয়করণ যখনই সম্ভব? True = হাঁ [ডিফল্ট]; False = না।"
  core_log_rotation_action: "লগ আবর্তন যে কোন এক সময়ে উপস্থিত থাকা লগ ফাইলর সংখ্যা সীমাবদ্ধ করে। যখন নতুন লগ ফাইলগুলি তৈরি করা হয়, লগ ফাইলের মোট সংখ্যা নির্দিষ্ট সীমা অতিক্রম করে, তখন নির্দিষ্ট অ্যাকশনটি সঞ্চালিত হবে। আপনি এখানে পছন্দসই কর্ম উল্লেখ করতে পারেন।"
@@ -185,6 +185,7 @@ field:
  Restore: "পুনরুদ্ধার"
  Set new password: "নতুন পাসওয়ার্ড তৈরি করুন"
  True (True): "True (সত্য)"
+ Unknown: "অজানা"
  Update signature files: "স্বাক্ষর ফাইল আপডেট করুন"
  Update: "আপডেট করুন"
  Use system default timezone: "সিস্টেম ডিফল্ট টাইমজোন ব্যবহার করুন।"

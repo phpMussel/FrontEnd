@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Latvian language data (last modified: 2026.12.16).
+# This file: Latvian language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -54,7 +54,7 @@ config:
  core_disabled_channels: "To var izmantot, lai neļautu phpMussel izmantot noteiktus kanālus nosūtot pieprasījumus."
  core_error_log: "Fails reģistrēšanai visas atklātās kļūdas, kas nav fatālas. Norādiet faila nosaukumu, vai atstājiet tukšu, lai to atspējotu."
  core_hide_version: "Vai paslēpt versiju informāciju no logs un lapas izvades? True (Patiess) = Jā; False (Nepatiess) = Nē [Noklusējuma]."
- core_ipaddr: "Kur atrast savienojošo pieprasījumu IP adresi? (Noderīga tādiem pakalpojumiem kā Cloudflare). Noklusējuma = REMOTE_ADDR. BRĪDINĀJUMS: Nemainiet to, ja vien nezināt, ko darāt!"
+ core_ipaddr: "Kur atrast savienojošo pieprasījumu IP adresi? Noderīga tādiem pakalpojumiem kā Cloudflare. Noklusējuma = REMOTE_ADDR. BRĪDINĀJUMS: Nemainiet to, ja vien nezināt, ko darāt!"
  core_lang: "Norādiet phpMussel noklusējuma valodu."
  core_lang_override: "Ja iespējams, lokalizēt saskaņā ar HTTP_ACCEPT_LANGUAGE? True (Patiess) = Jā [Noklusējuma]; False (Nepatiess) = Nē."
  core_log_rotation_action: "Log rotācija ierobežo to logfailu skaitu, kuriem vajadzētu pastāvēt vienlaikus. Veidojot jaunus logfailus, ja kopējais logfailu skaits pārsniedz noteikto limitu, tiks veikta norādītā darbība. Šeit varat norādīt vēlamo darbību."
@@ -184,6 +184,7 @@ field:
  Restore: "Atjaunot"
  Set new password: "Iestatiet jauno paroli"
  True (True): "True (Patiess)"
+ Unknown: "Nezināms"
  Update signature files: "Atjauniniet paraksta failus"
  Update: "Atjauniniet"
  Use system default timezone: "Izmantojiet sistēmas noklusējuma laika joslu."

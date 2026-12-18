@@ -185,6 +185,7 @@ field:
  Restore: "ฟื้นฟู"
  Set new password: "ตั้งรหัสผ่านใหม่"
  True (True): "True (จริง)"
+ Unknown: "ไม่รู้จัก"
  Update signature files: "อัพเดตไฟล์ลายเซ็น"
  Update: "อัปเดต"
  Use system default timezone: "ใช้เขตเวลาเริ่มต้นของระบบ."

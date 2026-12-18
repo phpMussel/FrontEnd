@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Galician language data (last modified: 2026.12.16).
+# This file: Galician language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -54,7 +54,7 @@ config:
  core_disabled_channels: "Pódese usar para evitar que phpMussel use determinadas canles ao enviar solicitudes."
  core_error_log: "Un ficheiro para rexistrar os erros non graves detectados. Especifique un nome de ficheiro, ou déixeo en branco para desactivalo."
  core_hide_version: "Ocultar a información da versión dos rexistros e da saída da páxina? True/Verdadeiro = Si; False/Falso = Non [Predeterminado]."
- core_ipaddr: "Onde atopar o enderezo IP das solicitudes de conexión? (Útil para servizos como Cloudflare). Predeterminado = REMOTE_ADDR. AVISO: Non cambies isto a menos que saibas o que estás facendo!"
+ core_ipaddr: "Onde atopar o enderezo IP das solicitudes de conexión? Útil para servizos como Cloudflare. Predeterminado = REMOTE_ADDR. AVISO: Non cambies isto a menos que saibas o que estás facendo!"
  core_lang: "Especifique o idioma predeterminado para phpMussel."
  core_lang_override: "Localizar segundo HTTP_ACCEPT_LANGUAGE sempre que sexa posible? True/Verdadeiro = Si [Predeterminado]; False/Falso = Non."
  core_log_rotation_action: "A rotación do rexistro limita o número de ficheiros de rexistro que deberían existir en cada momento. Cando se crean novos ficheiros de rexistro, se o número total de ficheiros de rexistro supera o límite especificado, realizarase a acción especificada. Podes especificar a acción desexada aquí."
@@ -184,6 +184,7 @@ field:
  Restore: "Restaurar"
  Set new password: "Establece un novo contrasinal"
  True (True): "True (Verdadeiro)"
+ Unknown: "Descoñecido"
  Update signature files: "Actualizar ficheiros de sinatura"
  Update: "Actualizalo"
  Use system default timezone: "Usa o fuso horario predeterminada do sistema."

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data (last modified: 2026.12.16).
+# This file: Chinese language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -73,8 +73,8 @@ config:
  core_error_log: {"zh-Hans": "用于记录检测到的任何非致命错误的文件。 请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄偵測到的任何非致命錯誤的檔案。 請指定一個檔案名稱，或留空以停用。"}
  core_hide_version: {"zh-Hans": "从日志和页面输出中隐藏版本信息吗？ True（真） = 是； False（假） = 否【默认】。", "zh-Hant": "從日誌和頁面輸出中隱藏版本資訊嗎？ True（真） = 是； False（假） = 否【預設】。"}
  core_ipaddr:
-  zh-Hans: "在哪里可以找到连接请求的 IP 地址？（对于 Cloudflare 等服务有用）。 默认 = REMOTE_ADDR。 警告：除非您清楚自己在做什么，否则请勿更改此项！"
-  zh-Hant: "在哪裡可以找到連線請求的 IP 位址？（對於 Cloudflare 等服務有用）。 預設 = REMOTE_ADDR。 警告：除非您清楚自己在做什麼，否則請勿變更此項！"
+  zh-Hans: "在哪里可以找到连接请求的 IP 地址？ 对于 Cloudflare 等服务有用。 默认 = REMOTE_ADDR。 警告：除非您清楚自己在做什么，否则请勿更改此项！"
+  zh-Hant: "在哪裡可以找到連線請求的 IP 位址？ 對於 Cloudflare 等服務有用。 預設 = REMOTE_ADDR。 警告：除非您清楚自己在做什麼，否則請勿變更此項！"
  core_lang: {"zh-Hans": "指定 phpMussel 的默认语言。", "zh-Hant": "指定 phpMussel 的預設語言。"}
  core_lang_override: {"zh-Hans": "尽可能根据 HTTP_ACCEPT_LANGUAGE 进行本地化？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "盡可能根據 HTTP_ACCEPT_LANGUAGE 進行在地化？ True（真） = 是【預設】； False（假） = 否。"}
  core_log_rotation_action:
@@ -284,6 +284,7 @@ field:
  Restore: {"zh-Hans": "恢复", "zh-Hant": "恢復"}
  Set new password: {"zh-Hans": "设置新密码", "zh-Hant": "設定新密碼"}
  True (True): "True（真）"
+ Unknown: "未知"
  Update signature files: {"zh-Hans": "更新特征码文件", "zh-Hant": "更新特徵碼檔案"}
  Update: "更新"
  Use system default timezone: {"zh-Hans": "使用系统默认时区。", "zh-Hant": "使用系統預設時區。"}

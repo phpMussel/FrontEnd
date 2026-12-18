@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Afrikaans language data (last modified: 2026.12.16).
+# This file: Afrikaans language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -55,7 +55,7 @@ config:
  core_disabled_channels: "Dit kan gebruik word om te verhoed dat phpMussel bepaalde kanale gebruik wanneer versoeke gestuur word."
  core_error_log: "Lêer om enige nie-noodlottige foute wat bespeur is, aan te teken. Spesifiseer 'n lêernaam, of laat leeg om te deaktiveer."
  core_hide_version: "Versteek weergawe-inligting van logs en bladsy-uitvoer? True = Ja; False = Nee [Verstek]."
- core_ipaddr: "Waar om die IP-adres van inkomende versoeke te vind? (Nuttig vir dienste soos Cloudflare). Verstek = REMOTE_ADDR. WAARSKUWING: Moenie dit verander tensy jy weet wat jy doen nie!"
+ core_ipaddr: "Waar om die IP-adres van inkomende versoeke te vind? Nuttig vir dienste soos Cloudflare. Verstek = REMOTE_ADDR. WAARSKUWING: Moenie dit verander tensy jy weet wat jy doen nie!"
  core_lang: "Spesifiseer die verstektaal vir phpMussel."
  core_lang_override: "Lokaliseer volgens HTTP_ACCEPT_LANGUAGE waar moontlik? True = Ja [Verstek]; False = Nee."
  core_log_rotation_action: "Logrotasie beperk die aantal loglêers wat op enige tydstip moet bestaan. Wanneer nuwe loglêers geskep word, as die totale aantal loglêers die gespesifiseerde limiet oorskry, sal die gespesifiseerde aksie uitgevoer word. Jy kan die verlangde aksie hier spesifiseer."
@@ -185,6 +185,7 @@ field:
  Restore: "Herstel"
  Set new password: "Stel nuwe wagwoord in"
  True (True): "True (Waar)"
+ Unknown: "Onbekend"
  Update signature files: "Dateer handtekeninglêers op"
  Update: "Opdateer"
  Use system default timezone: "Gebruik stelsel verstek tydsone."

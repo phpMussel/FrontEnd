@@ -185,6 +185,7 @@ field:
  Restore: "Canlandır"
  Set new password: "Yeni şifre oluştur"
  True (True): "True (Doğru)"
+ Unknown: "Bilinmiyor"
  Update signature files: "İmza dosyalarını güncelle"
  Update: "Güncelle"
  Use system default timezone: "Sistem varsayılan saat dilimini kullanın."

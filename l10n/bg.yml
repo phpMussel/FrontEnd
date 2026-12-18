@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bulgarian language data (last modified: 2026.12.16).
+# This file: Bulgarian language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -54,7 +54,7 @@ config:
  core_disabled_channels: "Това може да се използва, за да се попречи на phpMussel да използва определени канали при изпращане на заявки."
  core_error_log: "Файл за регистриране на всички открити нефатални грешки. Посочете име на файл, или за да го деактивирате, оставете го празно."
  core_hide_version: "Да се скрие ли информацията за версията от регистрационните файлове и изхода на страницата? True (Вярно) = Да; False (Невярно) = Не [Стандарт]."
- core_ipaddr: "Къде да намеря IP адреса на входящи заявки? (Полезно за услуги като Cloudflare). Стандарт = REMOTE_ADDR. ВНИМАНИЕ: Не променяйте това, ако не знаете какво правите!"
+ core_ipaddr: "Къде да намеря IP адреса на входящи заявки? Полезно за услуги като Cloudflare. Стандарт = REMOTE_ADDR. ВНИМАНИЕ: Не променяйте това, ако не знаете какво правите!"
  core_lang: "Посочете стандартния език за phpMussel."
  core_lang_override: "Да се локализира според HTTP_ACCEPT_LANGUAGE, когато е възможно? True (Вярно) = Да [Стандарт]; False (Невярно) = Не."
  core_log_rotation_action: "Ротацията на регистрационните ограничава броя на регистрационните файлове, които трябва да съществуват във всеки един момент. Когато се създават нови регистрационни файлове, ако общият брой на регистрационните файлове надвиши указаното ограничение, определеното действие ще бъде извършено. Тук можете да посочите желаното действие."
@@ -184,6 +184,7 @@ field:
  Restore: "Възстановете"
  Set new password: "Задайте нова парола"
  True (True): "True (Вярно)"
+ Unknown: "Неизвестен"
  Update signature files: "Актуализирайте файловете за сигнатур"
  Update: "Актуализирайте"
  Use system default timezone: "Използвайте стандартната часова зона на системата."

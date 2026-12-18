@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Hindi language data (last modified: 2026.12.16).
+# This file: Hindi language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -55,7 +55,7 @@ config:
  core_disabled_channels: "अनुरोध भेजने पर विशेष चैनल का उपयोग करने से phpMussel को रोकने के लिए इसका उपयोग किया जा सकता है।"
  core_error_log: "किसी भी गैर घातक त्रुटियों का पता लगाने के लिए एक फाइल। एक फाइल नाम निर्दिष्ट करें, या निष्क्रिय करने के लिए खाली छोड़।"
  core_hide_version: "लॉग्स और पेज आउटपुट से संस्करण जानकारी छुपाएं? True (सत्य) = हाँ; False (असत्य) = नहीं [डिफ़ॉल्ट]।"
- core_ipaddr: "कहां अनुरोध जोड़ने के IP पते खोजने के लिए? (Cloudflare जैसी सेवाओं के लिए उपयोगी)। डिफ़ॉल्ट = REMOTE_ADDR। चेतावनी: जब तक कि आप को पता है तुम क्या कर रहे हो उसे बदल नहीं!"
+ core_ipaddr: "कहां अनुरोध जोड़ने के IP पते खोजने के लिए? Cloudflare जैसी सेवाओं के लिए उपयोगी। डिफ़ॉल्ट = REMOTE_ADDR। चेतावनी: जब तक कि आप को पता है तुम क्या कर रहे हो उसे बदल नहीं!"
  core_lang: "phpMussel लिए डिफ़ॉल्ट भाषा निर्दिष्ट।"
  core_lang_override: "जब भी संभव हो HTTP_ACCEPT_LANGUAGE के अनुसार स्थानीयकरण करें? True (सत्य) = हाँ [डिफ़ॉल्ट]; False (असत्य) = नहीं।"
  core_log_rotation_action: "लॉग रोटेशन लॉगफाइल की संख्या को सीमित करता है जो कि किसी भी समय मौजूद होना चाहिए। जब नई लॉगफाइल बनाई जाती हैं, यदि लॉगफाइल की कुल संख्या निर्दिष्ट सीमा से अधिक है, तो निर्दिष्ट कार्रवाई की जाएगी। आप यहां वांछित कार्रवाई निर्दिष्ट कर सकते हैं।"
@@ -185,6 +185,7 @@ field:
  Restore: "पुनर्स्थापित"
  Set new password: "नया पासवर्ड बनाएं"
  True (True): "True (सत्य)"
+ Unknown: "अनजान"
  Update signature files: "हस्ताक्षर फाइल अपडेट करें"
  Update: "अपडेट करो"
  Use system default timezone: "सिस्टम डिफ़ॉल्ट समयक्षेत्र का उपयोग करें।"

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Czech language data (last modified: 2026.12.16).
+# This file: Czech language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -54,7 +54,7 @@ config:
  core_disabled_channels: "To lze použít k zabránění phpMussel v používání konkrétních kanálů při odesílání požadavků."
  core_error_log: "Soubor pro protokolování všech zjištěných nezávažných chyb. Zadejte název souboru nebo ponechejte prázdné, chcete-li jej deaktivovat."
  core_hide_version: "Skrýt informace o verzi z protokolů a výstupu stránky? True (Pravdivé) = Ano; False (Nepravdivé) = Ne [Standardní]."
- core_ipaddr: "Kde najít IP adresu požadavků na připojení? (Užitečné pro služby jako Cloudflare). Standardní = REMOTE_ADDR. VAROVÁNÍ: Neměňte to, pokud nevíte co děláte!"
+ core_ipaddr: "Kde najít IP adresu požadavků na připojení? Užitečné pro služby jako Cloudflare. Standardní = REMOTE_ADDR. VAROVÁNÍ: Neměňte to, pokud nevíte co děláte!"
  core_lang: "Zadejte standardní jazyk pro phpMussel."
  core_lang_override: "Lokalizovat podle HTTP_ACCEPT_LANGUAGE, kdykoli je to možné? True (Pravdivé) = Ano [Standardní]; False (Nepravdivé) = Ne."
  core_log_rotation_action: "Rotace protokolu omezuje počet souborů protokolu, které by měly existovat v jednom okamžiku. Při vytváření nových souborů protokolu, pokud celkový počet souborů protokolu překročí zadaný limit, bude provedena zadaná akce. Zde můžete zadat požadovanou akci."
@@ -184,6 +184,7 @@ field:
  Restore: "Obnovte"
  Set new password: "Nastavte nové heslo"
  True (True): "True (Pravdivé)"
+ Unknown: "Neznámé"
  Update signature files: "Aktualizujte soubory podpisů"
  Update: "Aktualizujte"
  Use system default timezone: "Použijte časové pásmo systému."

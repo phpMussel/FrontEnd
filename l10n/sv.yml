@@ -184,6 +184,7 @@ field:
  Restore: "Restaurera"
  Set new password: "Ange nytt lösenord"
  True (True): "True (Sant)"
+ Unknown: "Okänd"
  Update signature files: "Uppdatera signaturfiler"
  Update: "Uppdatera"
  Use system default timezone: "Använd systemets standardtidzon."

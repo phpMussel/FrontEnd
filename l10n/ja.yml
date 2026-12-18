@@ -184,6 +184,7 @@ field:
  Restore: "復元"
  Set new password: "新しいパスワードを設定"
  True (True): "True （真）"
+ Unknown: "不明です"
  Update signature files: "シグネチャ・ファイルをアップデートする"
  Update: "アップデート"
  Use system default timezone: "システムのデフォルト・タイムゾーンを使用。"

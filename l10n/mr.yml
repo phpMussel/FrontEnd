@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Marathi language data (last modified: 2026.12.16).
+# This file: Marathi language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -54,7 +54,7 @@ config:
  core_disabled_channels: "विनंत्या पाठवताना phpMussel ला विशिष्ट चॅनेल वापरण्यापासून रोखण्यासाठी याचा वापर केला जाऊ शकतो."
  core_error_log: "आढळलेल्या कोणत्याही गैर-घातक त्रुटी लॉग करण्यासाठी एक फाइल. फाइलनाव निर्दिष्ट करा, किंवा अक्षम करण्यासाठी रिक्त सोडा."
  core_hide_version: "लॉग आणि पृष्ठ आउटपुटमधून आवृत्ती माहिती लपवायची? True = होय; False = नाही [डीफॉल्ट]."
- core_ipaddr: "येणाऱ्या विनंत्यांचा IP पत्ता कुठे शोधायचा? (क्लाउडफ्लेअर सेवांसाठी उपयुक्त). डीफॉल्ट = REMOTE_ADDR. चेतावणी: तुम्ही काय करत आहात हे माहित असल्याशिवाय हे बदलू नका!"
+ core_ipaddr: "येणाऱ्या विनंत्यांचा IP पत्ता कुठे शोधायचा? क्लाउडफ्लेअर सेवांसाठी उपयुक्त. डीफॉल्ट = REMOTE_ADDR. चेतावणी: तुम्ही काय करत आहात हे माहित असल्याशिवाय हे बदलू नका!"
  core_lang: "phpMussel साठी डीफॉल्ट भाषा निर्दिष्ट करा."
  core_lang_override: "शक्य असेल तेव्हा HTTP_ACCEPT_LANGUAGE नुसार स्थानिकीकरण करायचे? True = होय [डीफॉल्ट]; False = नाही."
  core_log_rotation_action: "लॉग रोटेशन कोणत्याही वेळी अस्तित्वात असलेल्या लॉग फायलींची संख्या मर्यादित करते. जेव्हा नवीन लॉग फायली तयार केल्या जातात, तेव्हा लॉग फायलींची एकूण संख्या निर्दिष्ट मर्यादेपेक्षा जास्त असल्यास, निर्दिष्ट क्रिया केली जाईल. तुम्ही येथे इच्छित कृती निर्दिष्ट करू शकता."
@@ -184,6 +184,7 @@ field:
  Restore: "पुनर्संचयित करा"
  Set new password: "नवीन पासवर्ड सेट करा"
  True (True): "खरे"
+ Unknown: "अज्ञात"
  Update signature files: "स्वाक्षरी फायली अपडेट करा"
  Update: "अपडेट करा"
  Use system default timezone: "सिस्टम डीफॉल्ट टाइमझोन वापरा."

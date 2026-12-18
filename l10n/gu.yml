@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Gujarati language data (last modified: 2026.12.16).
+# This file: Gujarati language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -54,7 +54,7 @@ config:
  core_disabled_channels: "આનો ઉપયોગ phpMussel ને વિનંતીઓ મોકલતી વખતે ચોક્કસ ચેનલોનો ઉપયોગ કરતા અટકાવવા માટે કરી શકાય છે."
  core_error_log: "શોધાયેલ કોઈપણ બિન-ઘાતક ભૂલોને લૉગ કરવા માટેની ફાઇલ. ફાઇલનામનો ઉલ્લેખ કરો, અથવા અક્ષમ કરવા માટે ખાલી છોડી દો."
  core_hide_version: "લૉગ્સ અને પૃષ્ઠ આઉટપુટમાંથી સંસ્કરણ માહિતી છુપાવીએ? True/સાચું = હા; False/ખોટા = ના [ડિફૉલ્ટ]."
- core_ipaddr: "કનેક્ટિંગ વિનંતીઓનું IP સરનામું ક્યાંથી મેળવવું? (Cloudflare જેવી સેવાઓ માટે ઉપયોગી). ડિફૉલ્ટ = REMOTE_ADDR. ચેતવણી: જો તમે જાણતા નથી કે તમે શું કરી રહ્યાં છો, તો આને બદલશો નહીં!"
+ core_ipaddr: "કનેક્ટિંગ વિનંતીઓનું IP સરનામું ક્યાંથી મેળવવું? Cloudflare જેવી સેવાઓ માટે ઉપયોગી. ડિફૉલ્ટ = REMOTE_ADDR. ચેતવણી: જો તમે જાણતા નથી કે તમે શું કરી રહ્યાં છો, તો આને બદલશો નહીં!"
  core_lang: "phpMussel માટે ડિફૉલ્ટ ભાષાનો ઉલ્લેખ કરો."
  core_lang_override: "જ્યારે પણ શક્ય હોય ત્યારે HTTP_ACCEPT_LANGUAGE અનુસાર સ્થાનિકીકરણ કરીએ? True/સાચું = હા [ડિફૉલ્ટ]; False/ખોટા = ના."
  core_log_rotation_action: "લોગ રોટેશન લોગ ફાઇલોની સંખ્યાને મર્યાદિત કરે છે જે કોઈપણ એક સમયે અસ્તિત્વમાં હોવી જોઈએ. જ્યારે નવી લોગ ફાઇલો બનાવવામાં આવે છે, જો લૉગ ફાઇલોની કુલ સંખ્યા નિર્દિષ્ટ મર્યાદા કરતાં વધી જાય, તો ઉલ્લેખિત ક્રિયા કરવામાં આવશે. તમે અહીં ઇચ્છિત ક્રિયાનો ઉલ્લેખ કરી શકો છો."
@@ -184,6 +184,7 @@ field:
  Restore: "પુનઃસ્થાપિત કરો"
  Set new password: "નવો પાસવર્ડ સેટ કરો"
  True (True): "True (સાચું)"
+ Unknown: "અજ્ઞાત"
  Update signature files: "સિગ્નેચર ફાઇલો અપડેટ કરો"
  Update: "અપડેટ કરો"
  Use system default timezone: "સિસ્ટમ ડિફૉલ્ટ ટાઇમઝોનનો ઉપયોગ કરો."

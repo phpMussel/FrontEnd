@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data (last modified: 2026.12.16).
+# This file: Portuguese language data (last modified: 2026.12.18).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -31,7 +31,7 @@ Glossary: !lazy
     Em geral, ao realizar um teste, quando os resultados são "positivos" (ou seja, as condições do teste são verdadeiras), mas o esperado (ou deveria ter sido) "negativo" (ou seja, os resultados do teste são errôneos), isso é chamado de "falso positivo". <em>Inglês: "false positive". Ou, em alternativa: "erro falso positivo"; "falso alarme".</em>
     Alguns termos relacionados são "verdadeiro positivo", "verdadeiro negativo", e "falso negativo". <em>Inglês: "true positive", "true negative", "false negative".</em> Um "verdadeiro positivo" ocorre quando os resultados do teste e o estado real da condição são ambos verdadeiros (ou "positivos"), e um "verdadeiro negativo" ocorre quando os resultados do teste e o estado real da condição são ambos falsos (ou "negativos"). Um "verdadeiro positivo" ou um "verdadeiro negativo" é considerado uma "inferência correta".
     O inverso de um "falso positivo" é um "falso negativo". Quando o resultado do teste é "negativo", mas o esperado (ou deveria ter sido) "positivo", o resultado é chamado de "falso negativo".
-    No contexto do phpMussel, esses termos normalmente se referem à capacidade do phpMussel de identificar corretamente se um arquivo é seguro ou prejudicial. Por exemplo, um arquivo completamente inofensivo ser identificado como uma ameaça seria um "falso positivo" e, inversamente, um arquivo perigoso (perigoso devido a malware, ransomware, infecção por vírus, etc) ser identificado como seguro seria um "falso negativo". Ao analisar um arquivo, o phpMussel emite um parecer com base em sua configuração e nos arquivos de assinatura disponíveis. A implicação de um resultado "positivo" para o gestor de carregamentos é normalmente o bloqueio do carregamento.
+    No contexto do phpMussel, esses termos normalmente se referem à capacidade do phpMussel de identificar corretamente se um arquivo é seguro ou prejudicial. Por exemplo, um arquivo completamente inofensivo ser identificado como uma ameaça seria um "falso positivo" e, inversamente, um arquivo perigoso (perigoso devido a malware, ransomware, infecção por vírus, etc.) ser identificado como seguro seria um "falso negativo". Ao analisar um arquivo, o phpMussel emite um parecer com base em sua configuração e nos arquivos de assinatura disponíveis. A implicação de um resultado "positivo" para o gestor de carregamentos é normalmente o bloqueio do carregamento.
     | | O arquivo é seguro (o carregamento NÃO deve ser bloqueado) | O arquivo é perigoso (o carregamento DEVE ser bloqueado) |
     | O arquivo foi identificado como seguro (o carregamento NÃO está bloqueado) | Verdadeiro negativo (inferência correta) | Detecção perdida (ou falso negativo) |
     | O arquivo foi identificado como perigoso (o carregamento ESTÁ bloqueado) | Falso positivo | Verdadeiro positivo (inferência correta) |
@@ -40,7 +40,7 @@ Glossary: !lazy
     Em geral, ao realizar um teste, quando os resultados são "positivos" (ou seja, as condições do teste são verdadeiras), mas o esperado (ou deveria ter sido) "negativo" (ou seja, os resultados do teste são erróneos), isto é designado por "falso positivo". <em>Inglês: "false positive". Ou, em alternativa: "erro falso positivo"; "falso alarme".</em>
     Alguns termos relacionados são "verdadeiro positivo", "verdadeiro negativo", e "falso negativo". <em>Inglês: "true positive", "true negative", "false negative".</em> Um "verdadeiro positivo" ocorre quando os resultados do teste e o estado real da condição são ambos verdadeiros (ou "positivos"), e um "verdadeiro negativo" ocorre quando os resultados do teste e o estado real da condição são ambos falsos (ou "negativos"). Um "verdadeiro positivo" ou um "verdadeiro negativo" é considerado uma "inferência correta".
     O inverso de um "falso positivo" é um "falso negativo". Quando o resultado do teste é "negativo", mas o esperado (ou deveria ter sido) "positivo", o resultado é designado por "falso negativo".
-    No contexto do phpMussel, estes termos referem-se normalmente à capacidade do phpMussel de identificar corretamente se um ficheiro é seguro ou prejudicial. Por exemplo, um ficheiro completamente inofensivo ser identificado como uma ameaça seria um "falso positivo" e, inversamente, um ficheiro perigoso (perigoso devido a malware, ransomware, infeção por vírus, etc) ser identificado como seguro seria um "falso negativo". Ao analisar um ficheiro, o phpMussel emite um parecer com base na sua configuração e nos ficheiros de assinatura disponíveis. A implicação de um resultado "positivo" para o gestor de carregamentos é normalmente o bloqueio do carregamento.
+    No contexto do phpMussel, estes termos referem-se normalmente à capacidade do phpMussel de identificar corretamente se um ficheiro é seguro ou prejudicial. Por exemplo, um ficheiro completamente inofensivo ser identificado como uma ameaça seria um "falso positivo" e, inversamente, um ficheiro perigoso (perigoso devido a malware, ransomware, infeção por vírus, etc.) ser identificado como seguro seria um "falso negativo". Ao analisar um ficheiro, o phpMussel emite um parecer com base na sua configuração e nos ficheiros de assinatura disponíveis. A implicação de um resultado "positivo" para o gestor de carregamentos é normalmente o bloqueio do carregamento.
     | | O ficheiro é seguro (o carregamento NÃO deve ser bloqueado) | O ficheiro é perigoso (o carregamento DEVE ser bloqueado) |
     | O ficheiro foi identificado como seguro (o carregamento NÃO está bloqueado) | Verdadeiro negativo (inferência correta) | Deteção perdida (ou falso negativo) |
     | O ficheiro foi identificado como perigoso (o carregamento ESTÁ bloqueado) | Falso positivo | Verdadeiro positivo (inferência correta) |
@@ -63,7 +63,7 @@ Glossary: !lazy
 checkbox:
  Delete orphaned values: "Deletar valores órfãos."
 config:
- core: "Configuração geral (qualquer configuração principal que não pertença a outras categorias)."
+ core: "Configuração geral (quaisquer diretivas de configuração básicas que não pertençam a outras categorias)."
  core_default_timeout:
   pt-BR: "Tempo limite padrão a ser usado para solicitações externas? Padrão = 12 segundos."
   pt-PT: "Tempo limite padrão a utilizar para solicitações externas? Padrão = 12 segundos."
@@ -78,7 +78,7 @@ config:
   pt-PT: "Um ficheiro para registar erros detetados que não são fatais. Especifique um nome de ficheiro, ou deixe em branco para desativar."
  core_hide_version: "Ocultar informações de versão dos logs e da saída das páginas? True = Sim; False = Não [Padrão]."
  core_ipaddr:
-  pt-BR: "Onde encontrar o endereço IP das solicitações recebidas? Útil para serviços como o Cloudflare. Padrão = REMOTE_ADDR. ATENÇÃO: Não altere isso a menos que saiba o que está fazendo!"
+  pt-BR: "Onde encontrar o endereço IP das solicitações recebidas? Útil para serviços como o Cloudflare. Padrão = REMOTE_ADDR. ATENÇÃO: Não altere isso, a menos que compreenda as consequências."
   pt-PT: "Onde encontrar o endereço IP das solicitações recebidas? Útil para serviços como o Cloudflare. Padrão = REMOTE_ADDR. ATENÇÃO: Não altere isto a menos que saiba o que está a fazer!"
  core_lang: "Especificar o idioma padrão do phpMussel."
  core_lang_override:
@@ -94,7 +94,7 @@ config:
   pt-BR: "Ativar o modo de manutenção? True = Sim; False = Não [Padrão]. Desativa tudo além do front-end. Às vezes útil para quando atualiza seu CMS, frameworks, etc."
   pt-PT: "Ativar o modo de manutenção? True = Sim; False = Não [Padrão]. Desativa tudo além do front-end. Às vezes útil para quando atualiza o seu CMS, frameworks, etc."
  core_outbound_request_log:
-  pt-BR: "Um arquivo para registrar os resultados de quaisquer solicitações de saída. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
+  pt-BR: "Um arquivo para registrar os resultados de quaisquer solicitações de saída. Especifique o nome de um arquivo, ou deixe em branco para desativar."
   pt-PT: "Um ficheiro para registar os resultados de quaisquer solicitações de saída. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  core_request_proxy:
   pt-BR: "Se você quiser que as solicitações de saída sejam enviadas por meio de um proxy, especifique esse proxy aqui. Caso contrário, deixe em branco."
@@ -113,8 +113,8 @@ config:
  core_time_format: "O formato de notação de data/tempo utilizado pelo phpMussel. Opções adicionais podem ser adicionadas mediante solicitação."
  core_time_offset: "Deslocamento do fuso horário em minutos."
  core_timezone:
-  pt-BR: "Isso é usado para especificar o fuso horário a ser usado (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc). Especifique "SYSTEM" para permitir que o PHP lide com isso automaticamente."
-  pt-PT: "Isto é utilizado para especificar o fuso horário a utilizar (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc). Especifique "SYSTEM" para permitir que o PHP lide com isto automaticamente."
+  pt-BR: "Isso serve para especificar o fuso horário a ser usado (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Especifique "SYSTEM" para permitir que o PHP lide com isso automaticamente."
+  pt-PT: "Isto é utilizado para especificar o fuso horário a utilizar (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Especifique "SYSTEM" para permitir que o PHP lide com isto automaticamente."
  core_truncate:
   pt-BR: "Truncar arquivos de log quando atingem um determinado tamanho? Valor é o tamanho máximo em B/KB/MB/GB/TB que um arquivo de log pode crescer antes de ser truncado. O valor padrão de 0KB desativa o truncamento (arquivos de log podem crescer indefinidamente). Nota: Aplica-se a arquivos de log individuais! O tamanho dos arquivos de log não é considerado coletivamente."
   pt-PT: "Truncar ficheiros de log quando atingem um determinado tamanho? Valor é o tamanho máximo em B/KB/MB/GB/TB que um ficheiro de log pode crescer antes de ser truncado. O valor padrão de 0KB desativa o truncamento (ficheiros de log podem crescer indefinidamente). Nota: Aplica-se a ficheiros de log individuais! O tamanho dos ficheiros de log não é considerado coletivamente."
@@ -211,10 +211,10 @@ config:
   pt-PT: "Inserido como HTML no início de todas as páginas do front-end. Isto pode ser útil caso queira incluir um logótipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas estas páginas."
  frontend_default_algo: "Define qual algoritmo usar para todas as futuras senhas e sessões."
  frontend_frontend_log:
-  pt-BR: "Um arquivo para registrar tentativas de login ao front-end. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
+  pt-BR: "Um arquivo para registrar tentativas de login ao front-end. Especifique o nome de um arquivo, ou deixe em branco para desativar."
   pt-PT: "Um ficheiro para registar tentativas de login ao front-end. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  frontend_magnification: "Ampliação da fonte. Padrão = 1."
- frontend_max_login_attempts: "Número máximo de tentativas de login ao front-end. Padrão = 5."
+ frontend_max_login_attempts: "Número máximo de tentativas de login no front-end. Padrão = 5."
  frontend_numbers: "Como você prefere que os números sejam exibidos? Selecione o exemplo que parece mais correto para você."
  frontend_theme:
   pt-BR: "O tema a ser usado no front-end."
@@ -223,9 +223,9 @@ config:
   pt-BR: "O modo para o tema a ser usado no front-end."
   pt-PT: "O modo para o tema a utilizar no front-end."
  legal: "Configuração para requisitos legais."
- legal_privacy_policy: "O endereço de uma política de privacidade relevante a ser exibida no rodapé de qualquer página gerada. Especifique um URL, ou deixe em branco para desabilitar."
+ legal_privacy_policy: "O endereço de uma política de privacidade relevante a ser exibida no rodapé de qualquer página gerada. Especifique um URL, ou deixe em branco para desativar."
  legal_pseudonymise_ip_addresses:
-  pt-BR: "Pseudonimiza endereços IP ao escrever os arquivos de log? True = Sim [Padrão]; False = Não."
+  pt-BR: "Pseudonimizar endereços IP ao gravar os arquivos de log? True = Sim [Padrão]; False = Não."
   pt-PT: "Pseudonimiza endereços IP ao escrever os ficheiros de log? True = Sim [Padrão]; False = Não."
  quarantine: "Configuração para a quarentena."
  quarantine_quarantine_key:
@@ -276,12 +276,12 @@ config:
  signatures_heuristic_threshold:
   pt-BR: "Existem assinaturas específicas de phpMussel para identificando suspeitas e qualidades potencialmente maliciosos dos arquivos que estão sendo carregados sem por si só identificando aqueles arquivos que estão sendo carregados especificamente como sendo maliciosos. Este "threshold" (limiar) valor instrui phpMussel o que o total máximo peso de suspeitas e qualidades potencialmente maliciosos dos arquivos que estão sendo carregados que é permitida é antes que esses arquivos devem ser sinalizada como maliciosos. A definição de peso neste contexto é o número total de suspeitas e qualidades potencialmente maliciosos identificado. Por padrão, este valor será definido como 3. Um menor valor geralmente resultará numa maior ocorrência de falsos positivos mas um maior número de arquivos maliciosos sendo sinalizado, enquanto um maior valor geralmente resultará numa menor ocorrência de falsos positivos mas um menor número de arquivos maliciosos sendo sinalizado. É geralmente melhor a deixar esse valor em seu padrão a menos que você está enfrentando problemas relacionados a ela."
   pt-PT: "Existem assinaturas específicas de phpMussel para identificar suspeitas e qualidades potencialmente maliciosos dos ficheiros que estão a ser carregados sem por si só identificar aqueles ficheiros que estão a ser carregados especificamente como a ser maliciosos. Este "threshold" (limiar) valor instrui phpMussel o que o total máximo peso de suspeitas e qualidades potencialmente maliciosos dos ficheiros que estão a ser carregados que é permitida é antes que esses ficheiros devem ser sinalizada como maliciosos. A definição de peso neste contexto é o número total de suspeitas e qualidades potencialmente maliciosas identificadas. Por padrão, este valor será definido como 3. Um menor valor geralmente resultará numa maior ocorrência de falsos positivos mas um maior número de ficheiros maliciosos a serem sinalizado, enquanto um valor mais elevado resultará geralmente numa menor ocorrência de falsos positivos mas um menor número de ficheiros maliciosos a serem sinalizados. É geralmente melhor a deixar este valor no seu padrão a menos que esteja a enfrentar problemas relacionados com ela."
- supplementary_cache_options: "Opções de cache suplementares. Nota: Alterar estes valores podem potencialmente fazer você ser estar desconectado."
+ supplementary_cache_options: "Opções de cache suplementares. Nota: Alterar esses valores pode, potencialmente, desconectar você."
  supplementary_cache_options_enable_apcu: "Especifica se deve tentar usar o APCu para armazenamento em cache. Padrão = True."
  supplementary_cache_options_enable_memcached: "Especifica se deve tentar usar o Memcached para armazenamento em cache. Padrão = False."
  supplementary_cache_options_enable_pdo: "Especifica se deve tentar usar o PDO para armazenamento em cache. Padrão = False."
  supplementary_cache_options_enable_redis: "Especifica se deve tentar usar o Redis para armazenamento em cache. Padrão = False."
- supplementary_cache_options_memcached_host: "Valor da host do Memcached. Padrão = localhost."
+ supplementary_cache_options_memcached_host: "Valor do host do Memcached. Padrão = localhost."
  supplementary_cache_options_memcached_port: "Valor da porta do Memcached. Padrão = \"11211\"."
  supplementary_cache_options_pdo_dsn: "Valor DSN do PDO. Padrão = \"mysql:dbname=phpmussel;host=localhost;port=3306\"."
  supplementary_cache_options_pdo_password: "A senha do PDO."
@@ -294,7 +294,7 @@ config:
  supplementary_cache_options_redis_database_number:
   pt-BR: "Número do banco de dados Redis. Padrão = 0. Nota: Não é possível usar valores diferentes de 0 com Redis Cluster."
   pt-PT: "Número da base de dados Redis. Padrão = 0. Nota: Não é possível utilizar valores diferentes de 0 com o Redis Cluster."
- supplementary_cache_options_redis_host: "Valor da host do Redis. Padrão = localhost."
+ supplementary_cache_options_redis_host: "Valor do host do Redis. Padrão = localhost."
  supplementary_cache_options_redis_port: "Valor da porta do Redis. Padrão = \"6379\"."
  supplementary_cache_options_redis_timeout: "Valor de tempo limite do Redis. Padrão = \"2.5\"."
  urlscanner: "Configuração para o analisador de URL."
@@ -343,6 +343,7 @@ field:
  Restore: "Restaurar"
  Set new password: "Definir nova senha"
  True (True): "True (Verdadeiro)"
+ Unknown: "Desconhecido"
  Update signature files: {"pt-BR": "Atualizar arquivos de assinaturas", "pt-PT": "Atualizar ficheiros de assinaturas"}
  Update: "Atualizar"
  Use system default timezone: "Usar o fuso horário padrão do sistema."
@@ -351,10 +352,10 @@ field:
   pt-PT: "Nome de utilizador"
  Your version: {"pt-BR": "Sua versão", "pt-PT": "A sua versão"}
  log_rotation_archive:
-  pt-BR: "Primeiramente arquivar, e então deletar os arquivos de log mais antigos, até o limite não seja mais excedido."
+  pt-BR: "Primeiro arquivar e depois excluir os arquivos de log mais antigos, até que o limite deixe de ser excedido."
   pt-PT: "Primeiramente arquivar, e depois deletar os ficheiros de log mais antigos, até o limite já não ser excedido."
  log_rotation_delete:
-  pt-BR: "Deletar os arquivos de log mais antigos, até o limite não seja mais excedido."
+  pt-BR: "Excluir os arquivos de log mais antigos, até que o limite deixe de ser excedido."
   pt-PT: "Deletar os ficheiros de log mais antigos, até o limite já não ser excedido."
  vt_suspicion_level_all:
   pt-BR: "Analisar todos os arquivos."
@@ -401,7 +402,7 @@ Some useful links:
       <ul class="pieul">
         <li><span class="comCat" role="region" aria-controls="menuTRP" aria-expanded="false">Ferramentas, recursos, etc para o phpMussel.</span>
           <ul class="comSub" id="menuTRP">
-            <li>{{Links.phpMussel.Issues}} – Página de problemas para phpMussel (apoio, assistência, etc).</li>
+            <li>{{Links.phpMussel.Issues}} – Página de problemas para phpMussel (apoio, assistência, etc.).</li>
             <li>{{Links.phpMussel.SigTool}} – Cria arquivos de assinatura para o phpMussel usando o banco de dados de assinaturas do ClamAV.</li>
             <li>{{Links.phpMussel.Extras}} – Vários extras.</li>
           </ul>
@@ -432,8 +433,8 @@ Some useful links:
           <ul class="comSub" id="menuILR">
             <li>{{Links.PHP.Earth.Website}} – PHP recursos de aprendizagem e discussão.</li>
             <li>{{Links.MDN.Homepage}} – Recursos para desenvolvedores, por desenvolvedores. Um recurso fantástico para aprender sobre HTML, CSS, JavaScript, acessibilidade, e muito mais.</li>
-            <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Mapas de Vulnerabilidade</a> – Lista as versões seguras/inseguras de vários pacotes (HHVM, PHP, phpMyAdmin, Python, etc).</li>
-            <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Mapas de Compatibilidade</a> – Lista informações de compatibilidade para vários pacotes (CIDRAM, phpMussel, etc).</li>
+            <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Mapas de Vulnerabilidade</a> – Lista as versões seguras/inseguras de vários pacotes (HHVM, PHP, phpMyAdmin, Python, etc.).</li>
+            <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Mapas de Compatibilidade</a> – Lista informações de compatibilidade para vários pacotes (CIDRAM, phpMussel, etc.).</li>
           </ul>
         </li>
       </ul>
@@ -442,7 +443,7 @@ Some useful links:
       <ul class="pieul">
         <li><span class="comCat" role="region" aria-controls="menuTRP" aria-expanded="false">Ferramentas, recursos, etc para o phpMussel.</span>
           <ul class="comSub" id="menuTRP">
-            <li>{{Links.phpMussel.Issues}} – Página de problemas para phpMussel (apoio, assistência, etc).</li>
+            <li>{{Links.phpMussel.Issues}} – Página de problemas para phpMussel (apoio, assistência, etc.).</li>
             <li>{{Links.phpMussel.SigTool}} – Cria ficheiros de assinatura para o phpMussel utilizando a base de dados de assinaturas do ClamAV.</li>
             <li>{{Links.phpMussel.Extras}} – Vários extras.</li>
           </ul>
@@ -473,8 +474,8 @@ Some useful links:
           <ul class="comSub" id="menuILR">
             <li>{{Links.PHP.Earth.Website}} – PHP recursos de aprendizagem e discussão.</li>
             <li>{{Links.MDN.Homepage}} – Recursos para desenvolvedores, por desenvolvedores. Um recurso fantástico para aprender sobre HTML, CSS, JavaScript, acessibilidade, e muito mais.</li>
-            <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Mapas de Vulnerabilidade</a> – Lista as versões seguras/inseguras de vários pacotes (HHVM, PHP, phpMyAdmin, Python, etc).</li>
-            <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Mapas de Compatibilidade</a> – Lista informações de compatibilidade para vários pacotes (CIDRAM, phpMussel, etc).</li>
+            <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Mapas de Vulnerabilidade</a> – Lista as versões seguras/inseguras de vários pacotes (HHVM, PHP, phpMyAdmin, Python, etc.).</li>
+            <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Mapas de Compatibilidade</a> – Lista informações de compatibilidade para vários pacotes (CIDRAM, phpMussel, etc.).</li>
           </ul>
         </li>
       </ul>
@@ -485,7 +486,9 @@ label:
  Active configuration file:
   pt-BR: "Arquivo de configuração ativo:"
   pt-PT: "Ficheiro de configuração ativo:"
- Active signature files: "Arquivos de assinaturas ativos"
+ Active signature files:
+  pt-BR: "Arquivos de assinaturas ativos"
+  pt-PT: "Ficheiros de assinaturas ativos"
  Branch latest stable: "Mais novo de estável de branch:"
  Client information: "Informação ao cliente:"
  Complete access: "Acesso completo"
@@ -505,8 +508,12 @@ label:
  Logged in: "Conectado."
  Logged out: "Desconectado."
  Login: "Login"
- No log file selected: "Não qualquer arquivo de log selecionado."
- No log files available: "Não quaisquer arquivos de log disponíveis."
+ No log file selected:
+  pt-BR: "Não qualquer arquivo de log selecionado."
+  pt-PT: "Não qualquer ficheiro de log selecionado."
+ No log files available:
+  pt-BR: "Não quaisquer arquivos de log disponíveis."
+  pt-PT: "Não quaisquer ficheiros de log disponíveis."
  Normal: "Normal"
  Objects flagged: "Objetos marcados"
  Objects scanned: "Objetos escaneados"
@@ -521,7 +528,9 @@ label:
  SAPI used: "SAPI usada:"
  Scan events: "Eventos de escaneamento"
  See also: "Veja também:"
- Selected log file doesn_t exist: "O arquivo de log selecionado não existe!"
+ Selected log file doesn_t exist:
+  pt-BR: "O arquivo de log selecionado não existe!"
+  pt-PT: "O ficheiro de log selecionado não existe!"
  Size in quarantine: "Tamanho em quarentena:"
  Start date: "Data de início"
  System information: "Informação do sistema:"
@@ -549,7 +558,7 @@ link:
  Glossary: "Glossário"
  Home: "Página principal"
  Log Out: "Sair"
- Logs: "Arquivos de log"
+ Logs: {"pt-BR": "Arquivos de log", "pt-PT": "Ficheiros de log"}
  Quarantine: "Quarentena"
  Signature Information: "Informações de assinaturas"
  Statistics: "Estatísticas"
@@ -580,15 +589,15 @@ response:
  Account successfully deleted: "Conta deletada com sucesso!"
  An account with that username already exists: "Uma conta com esse nome já existe!"
  Configuration successfully updated: "Configuração atualizada com sucesso."
- Corrupted file: "Arquivo corrompido!"
+ Corrupted file: {"pt-BR": "Arquivo corrompido!", "pt-PT": "Ficheiro corrompido!"}
  Failed to create: "Criação falhada!"
  Failed to delete: "Eliminação falhada!"
  Failed to restore: "Falha ao restaurar"
  Failed to update configuration: "Falha ao atualizar a configuração!"
  Failed to update: "Atualização falhada!"
  Failed: "Falhou"
- File successfully deleted: "Arquivo deletado com sucesso!"
- File successfully restored: "Arquivo restaurado com sucesso!"
+ File successfully deleted: {"pt-BR": "Arquivo deletado com sucesso!", "pt-PT": "Ficheiro deletado com sucesso!"}
+ File successfully restored: {"pt-BR": "Arquivo restaurado com sucesso!", "pt-PT": "Ficheiroo restaurado com sucesso!"}
  Incorrect 2FA code entered: "Código 2FA incorreto inserido. Autenticação falhou."
  Incorrect quarantine key: "Chave de quarentena incorreta!"
  Invalid password: "Falha no login! Senha inválida!"
@@ -612,12 +621,16 @@ response:
 Signature information: !lazy
  key_CVE: "Assinaturas que tratam de CVEs (Vulnerabilidades e Exposições Comuns)."
  key_Chameleon: "Assinaturas que tratam de "ataques de camaleão"."
- key_FN: "Assinaturas que trabalham com os nomes de arquivos (em oposição ao conteúdo dos arquivos)."
+ key_FN:
+  pt-BR: "Assinaturas que trabalham com os nomes de arquivos (em oposição ao conteúdo dos arquivos)."
+  pt-PT: "Assinaturas que trabalham com os nomes de ficheiros (em oposição ao conteúdo dos ficheiros)."
  key_Fake:
-  pt-BR: "Detecções são falsas, variantes maliciosas de entidades benignas (softwares, scripts, etc)."
-  pt-PT: "Deteções são falsas, variantes maliciosas de entidades benignas (softwares, scripts, etc)."
+  pt-BR: "Detecções são falsas, variantes maliciosas de entidades benignas (softwares, scripts, etc.)."
+  pt-PT: "Deteções são falsas, variantes maliciosas de entidades benignas (softwares, scripts, etc.)."
  key_HEUR: "Assinaturas derivadas de dados heurísticos."
- key_META: "Assinaturas que trabalham com metadados de arquivos (em oposição aos dados dos arquivos)."
+ key_META:
+  pt-BR: "Assinaturas que trabalham com metadados de arquivos (em oposição aos dados dos arquivos)."
+  pt-PT: "Assinaturas que trabalham com metadados de ficheiros (em oposição aos dados dos ficheiros)."
  key_Other: "Não identificado ou outro."
  key_Other_Metadata: "Nenhum metadado disponível."
  key_Suspect:
@@ -643,8 +656,8 @@ Signature information: !lazy
  sub_Vendors: "Contar por o fornecedor ou fonte de assinatura"
  xkey: "Identificado como \"%s\"."
 state_quarantine:
- - "Atualmente existe %s arquivo em quarentena."
- - "Atualmente existem %s arquivos em quarentena."
+ - {"pt-BR": "Atualmente existe %s arquivo em quarentena.", "pt-PT": "Atualmente existe %s ficheiro em quarentena."}
+ - {"pt-BR": "Atualmente existem %s arquivos em quarentena.", "pt-PT": "Atualmente existem %s ficheiros em quarentena."}
 tip:
  2FA Sent: "Um e-mail contendo um código de autenticação de dois fatores foi enviado para o seu endereço de e-mail. Por favor, confirme este código abaixo para obter acesso ao front-end. Se você não recebeu este e-mail, tente fazer logout, aguarde 10 minutos, e faça login novamente para receber um novo e-mail contendo um novo código."
  Accounts:
@@ -659,7 +672,9 @@ tip:
   pt-PT: "O glossário descreve alguns dos termos utilizados pelo phpMussel, para ajudar a esclarecer o significado pretendido no contexto em que são utilizados."
  Greeting: "Olá, %s."
  Home: "Esta é a página principal do phpMussel front-end. Selecione um link no menu de navegação à esquerda para continuar."
- Logs: "Selecionar um arquivo de log da lista abaixo para visualizar o conteúdo desse arquivo de log."
+ Logs:
+  pt-BR: "Selecionar um arquivo de log da lista abaixo para visualizar o conteúdo desse arquivo de log."
+  pt-PT: "Selecionar um ficheiro de log da lista abaixo para visualizar o conteúdo desse ficheiro de log."
  Quarantine is currently disabled: "Nota: A quarentena está atualmente desativada, mas pode ser ativada através da página de configuração."
  Quarantine:
   pt-BR: "Esta página lista todos os arquivos atualmente em quarentena e facilita o gerenciamento desses arquivos."
