@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data (last modified: 2026.12.18).
+# This file: Chinese language data (last modified: 2026.12.20).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -73,8 +73,8 @@ config:
  core_error_log: {"zh-Hans": "用于记录检测到的任何非致命错误的文件。 请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄偵測到的任何非致命錯誤的檔案。 請指定一個檔案名稱，或留空以停用。"}
  core_hide_version: {"zh-Hans": "从日志和页面输出中隐藏版本信息吗？ True（真） = 是； False（假） = 否【默认】。", "zh-Hant": "從日誌和頁面輸出中隱藏版本資訊嗎？ True（真） = 是； False（假） = 否【預設】。"}
  core_ipaddr:
-  zh-Hans: "在哪里可以找到连接请求的 IP 地址？ 对于 Cloudflare 等服务有用。 默认 = REMOTE_ADDR。 警告：除非您清楚自己在做什么，否则请勿更改此项！"
-  zh-Hant: "在哪裡可以找到連線請求的 IP 位址？ 對於 Cloudflare 等服務有用。 預設 = REMOTE_ADDR。 警告：除非您清楚自己在做什麼，否則請勿變更此項！"
+  zh-Hans: "应从哪里获取连接请求的 IP 地址？对 Cloudflare 等服务有用。 默认值 = REMOTE_ADDR。 警告：除非您了解这样做的后果，否则请勿更改此项！"
+  zh-Hant: "應從哪裡取得連線請求的 IP 位址？對 Cloudflare 等服務有用。 預設值 = REMOTE_ADDR。 警告：除非您了解這樣做的後果，否則請勿變更此項！"
  core_lang: {"zh-Hans": "指定 phpMussel 的默认语言。", "zh-Hant": "指定 phpMussel 的預設語言。"}
  core_lang_override: {"zh-Hans": "尽可能根据 HTTP_ACCEPT_LANGUAGE 进行本地化？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "盡可能根據 HTTP_ACCEPT_LANGUAGE 進行在地化？ True（真） = 是【預設】； False（假） = 否。"}
  core_log_rotation_action:
@@ -186,11 +186,11 @@ config:
  frontend_frontend_log: {"zh-Hans": "用于记录前端登录尝试的文件。请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄前端登入嘗試的檔案。請指定一個檔案名稱，或留空以停用。"}
  frontend_magnification: {"zh-Hans": "字体放大。默认值 = 1。", "zh-Hant": "字型放大。預設值 = 1。"}
  frontend_max_login_attempts: {"zh-Hans": "前端登录尝试的最大次数。默认值 = 5。", "zh-Hant": "前端登入嘗試的最大次數。預設值 = 5。"}
- frontend_numbers: {"zh-Hans": "您希望如何显示数字？请选择看起来最正确的示例。", "zh-Hant": "您希望如何顯示數字？請選擇看起來最正確的範例。"}
+ frontend_numbers: {"zh-Hans": "您希望如何显示数字？请选择在您看来最正确的示例。", "zh-Hant": "您希望如何顯示數字？請選擇在您看來最正確的範例。"}
  frontend_theme: {"zh-Hans": "用于前端的主题。", "zh-Hant": "用於前端的主題。"}
  frontend_theme_mode: {"zh-Hans": "用于前端主题的模式。", "zh-Hant": "用於前端主題的模式。"}
  legal: "法律要求的配置。"
- legal_privacy_policy: {"zh-Hans": "要在任何生成的页面页脚中显示的相关隐私政策的地址。请指定一个 URL，或留空以禁用。", "zh-Hant": "要在任何生成的頁面頁尾中顯示的相關隱私權政策的網址。請指定一個 URL，或留空以停用。"}
+ legal_privacy_policy: {"zh-Hans": "要在任何生成的页面的页脚中显示的相关隐私政策的地址。请指定一个 URL，或留空以禁用。", "zh-Hant": "要在任何生成的頁面頁尾中顯示的相關隱私權政策的網址。請指定一個 URL，或留空以停用。"}
  legal_pseudonymise_ip_addresses: {"zh-Hans": "记录日志时是否对 IP 地址进行假名化处理？True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "記錄日誌時是否對 IP 位址進行假名化處理？True（真） = 是【預設】； False（假） = 否。"}
  quarantine: {"zh-Hans": "隔离区的配置。", "zh-Hant": "隔離區的設定。"}
  quarantine_quarantine_key:

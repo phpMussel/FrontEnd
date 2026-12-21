@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Japanese language data (last modified: 2026.12.18).
+# This file: Japanese language data (last modified: 2026.12.20).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -69,8 +69,8 @@ config:
  core_statistics: "phpMussel使用統計を追跡しますか？ True = はい。 False = いいえ（Default/デフォルルト）。"
  core_time_format: "phpMusselで使用される日付表記形式。 追加のオプションがリクエストに応じて追加される場合があります。"
  core_time_offset: "タイムゾーン・オフセット（分）。"
- core_timezone: "使用するタイムゾーンを指定します​（例えば、「Africa/Cairo」、「America/New_York」、「Asia/Tokyo」、「Australia/Perth」、「Europe/Berlin」、「Pacific/Guam」、等）。 「SYSTEM」を指定すると、ＰＨＰがこれを自動的に処理します。"
- core_truncate: "ログ・ファイルが一定のサイズに達したら切り詰めますか？​値は、ログ・ファイルが切り捨てられる前に大きくなる可能性があるＢ/ＫＢ/ＭＢ/ＧＢ/ＴＢ単位の最大サイズです。 デフォルト値の０ＫＢは切り捨てを無効にします （ログ・ファイルは無期限に拡張できます）。 注：個々のログ・ファイルに適用されます。 ログ・ファイルのサイズは一括して考慮されません。"
+ core_timezone: "使用するタイムゾーンを指定します（例えば、「Africa/Cairo」、「America/New_York」、「Asia/Tokyo」、「Australia/Perth」、「Europe/Berlin」、「Pacific/Guam」、等）。 「SYSTEM」を指定すると、ＰＨＰがこれを自動的に処理します。"
+ core_truncate: "ログ・ファイルが一定のサイズに達したら切り詰めますか？値は、ログ・ファイルが切り捨てられる前に大きくなる可能性があるＢ/ＫＢ/ＭＢ/ＧＢ/ＴＢ単位の最大サイズです。 デフォルト値の０ＫＢは切り捨てを無効にします （ログ・ファイルは無期限に拡張できます）。 注：個々のログ・ファイルに適用されます。 ログ・ファイルのサイズは一括して考慮されません。"
  experimental: "不安定/実験的！"
  files: "スキャン時にファイルを処理する方法の詳細。"
  files_allow_leading_trailing_dots: "ファイル名に先頭と末尾のドットを使用できますか？​これは、ファイルを隠すためや、ディレクトリ・トラバーサルを許可するようにシステムを騙すために使用されることがあります。 False（偽）=許可しない（Default/デフォルト）。True（真）=許可。"
@@ -110,7 +110,7 @@ config:
  frontend_frontend_log: "フロントエンド・ログインの試みを記録するためのファイル。 ファイル名指定するか、無効にしたい場合は空白のままにして下さい。"
  frontend_magnification: "フォントの倍率。 Default/デフォルルト = １。"
  frontend_max_login_attempts: "ログイン試行の最大回数（フロントエンド）。 Default/デフォルルト = ５。"
- frontend_numbers: "どのように数字を表示するのが好きですか？​あなたに一番正しい例を選択してください。"
+ frontend_numbers: "どのように数字を表示するのが好きですか？あなたに一番正しい例を選択してください。"
  frontend_theme: "フロントエンドに使用するテーマ。"
  frontend_theme_mode: "フロントエンドに使用するテーマのモード。"
  legal: "法的要件のコンフィギュレーション。"
