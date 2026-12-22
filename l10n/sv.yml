@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Swedish language data (last modified: 2026.12.18).
+# This file: Swedish language data (last modified: 2026.12.22).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -128,7 +128,7 @@ config:
  signatures_detect_encryption: "Ska phpMussel upptäcka och blockera krypterade filer? False = Nej; True = Ja [Standard]."
  signatures_detect_joke_hoax: "Ska phpMussel bearbeta signaturer för att upptäcka skämt/hoax malware/virus? False = Nej; True = Ja [Standard]."
  signatures_detect_packer_packed: "Ska phpMussel bearbeta signaturer för att upptäcka packare och packade data? False = Nej; True = Ja [Standard]."
- signatures_detect_pua_pup: "Ska phpMussel bearbeta signaturer för att upptäcka PUAer/PUPer? False = Nej; True = Ja [Standard]."
+ signatures_detect_pua_pup: "Ska phpMussel bearbeta signaturer för att upptäcka PUA:er/PUP:er? False = Nej; True = Ja [Standard]."
  signatures_detect_shell: "Ska phpMussel bearbeta signaturer för att upptäcka skalskript? False = Nej; True = Ja [Standard]."
  signatures_fail_extensions_silently: "Ska phpMussel rapportera när tillägg saknas? Om <code>fail_extensions_silently</code> är inaktiverad, saknade tillägg kommer att rapporteras, och om <code>fail_extensions_silently</code> är aktiverat, saknade tillägg inte kommer att rapporteras, med skanningsrapportering för de filer som det inte finns några problem. Att inaktivera detta direktiv kan potentiellt öka din säkerhet, men kan också leda till en ökning av falska positiver. False = Inaktiverad; True = Aktiverad [Standard]."
  signatures_fail_silently: "Ska phpMussel rapportera när signaturfiler saknas eller är skadade? Om <code>fail_silently</code> är inaktiverad, saknade och skadade filer kommer att rapporteras vid skanning, och om <code>fail_silently</code> är aktiverat, saknade och skadade filer inte kommer att rapporteras vid skanning, med skanningsrapportering för de filer som det inte finns några problem. Detta bör i allmänhet lämnas ensam förutom om du har krasch eller liknande problem. False = Inaktiverad; True = Aktiverad [Standard]."
@@ -246,7 +246,7 @@ Some useful links: |+
        <li><span class="comCat" role="region" aria-controls="menuOUTRS" aria-expanded="false">Andra användbara verktyg, resurser, tjänster, osv.</span>
          <ul class="comSub" id="menuOUTRS">
            <li>{{Links.PhishTank}} – Phishing-databas som används av phpMussel URL-skannern.</li>
-           <li>{{Links.VirusTotal}} – VirusTotal är en gratistjänst för att analysera misstänkta filer och URLer.</li>
+           <li>{{Links.VirusTotal}} – VirusTotal är en gratistjänst för att analysera misstänkta filer och URL:er.</li>
            <li>{{Links.Hybrid Analysis}} – Hybrid Analysis är en gratis skadlig programvara analystjänst tillhandahålls av {{Links.Payload Security}}.</li>
            <li>{{Links.Malwarebytes}} – Dator och anti-malware specialister.</li>
          </ul>
