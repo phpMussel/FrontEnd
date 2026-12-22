@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Italian language data (last modified: 2026.12.18).
+# This file: Italian language data (last modified: 2026.12.22).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -165,12 +165,12 @@ confirm:
 field:
  2FA code: "Codice 2FA"
  Clear all: "Revoca tutto"
- Confirm: "Confermare"
+ Confirm: "Conferma"
  Create new account: "Crea un nuovo account"
  Delete account: "Elimina un account"
  Delete all: "Eliminare tutto"
- Delete: "Eliminare"
- Download: "Scaricare"
+ Delete: "Elimina"
+ Download: "Scarica"
  False (False): "False (Falso)"
  File: "File"
  Latest version: "Ultima versione"
@@ -181,13 +181,13 @@ field:
  Password: "Password"
  Permissions: "Permessi"
  Quarantine key: "Chiave di quarantena"
- Reset: "Azzerare"
+ Reset: "Azzera"
  Restore: "Ripristinare"
  Set new password: "Imposta una nuova password"
  True (True): "True (Vero)"
  Unknown: "Sconosciuto"
  Update signature files: "Aggiorna i file di firme"
- Update: "Aggiornarlo"
+ Update: "Aggiorna"
  Use system default timezone: "Utilizza il fuso orario predefinito del sistema."
  Username: "Nome Utente"
  Your version: "La vostra versione"

@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: German language data (last modified: 2026.12.18).
+# This file: German language data (last modified: 2026.12.22).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -367,7 +367,7 @@ response:
  Incorrect 2FA code entered: "Falscher 2FA-Code eingegeben. Authentifizierung fehlgeschlagen."
  Incorrect quarantine key: "Falscher Quarantäneschlüssel!"
  Invalid password: "Einloggen-Fehler! Ungültiges Passwort!"
- Maximum number of login attempts exceeded: "Maximale Anzahl der Versucht zu einloggen überschritten; Zugriff verweigert."
+ Maximum number of login attempts exceeded: "Maximale Anzahl an Anmeldeversuchen überschritten; Zugriff verweigert."
  Password field empty: "Passwort-Feld leer!"
  Password successfully updated: "Passwort erfolgreich aktualisiert!"
  Permissions not adequate to perform asynchronous requests: "Berechtigungen sind nicht ausreichend, um asynchrone Anfragen auszuführen. Versuchen Sie sich erneut anzumelden."
