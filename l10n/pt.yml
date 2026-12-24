@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data (last modified: 2026.12.20).
+# This file: Portuguese language data (last modified: 2026.12.24).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -72,7 +72,7 @@ config:
   pt-PT: "Ativar esta opção instrui o script a tentar eliminar imediatamente qualquer ficheiro de carregamento sinalizado que corresponda a algum critério de deteção, seja através de assinaturas ou de outra forma. Ficheiros considerados "limpos" não serão tocados. No caso de ficheiros comprimidos, todo o conteúdo será eliminado (independentemente de o ficheiro problemático ser apenas um entre vários contidos na compressão). No caso da análise de carregamentos de ficheiros, normalmente não é necessário ativar esta opção, pois o PHP tende a expurgar automaticamente os conteúdos do seu cache quando termina a execução, ou seja, em regra já elimina todos os ficheiros enviados ao servidor por seu intermédio, a menos que tenham sido movidos, copiados ou eliminados entretanto. Esta directiva foi aqui adicionada como medida adicional de segurança para quem tem cópias do PHP que nem sempre se comportam como seria de esperar. False = Depois da análise, deixar o ficheiro em paz [Padrão]; True = Depois da análise, se não estiver limpo, eliminar imediatamente."
  core_disabled_channels:
   pt-BR: "Isso pode ser usado para impedir que o phpMussel use canais específicos ao enviar solicitações."
-  pt-PT: "Isto pode ser utilizado para impedir que o phpMussel utilize canais específicos ao enviar solicitações."
+  pt-PT: "Isto pode ser utilizado para impedir que o phpMussel utilize canais específicos ao enviar pedidos."
  core_error_log:
   pt-BR: "Um arquivo para registrar erros detectados que não são fatais. Especifique um nome de arquivo, ou deixe em branco para desativar."
   pt-PT: "Um ficheiro para registar erros detetados que não são fatais. Especifique um nome de ficheiro, ou deixe em branco para desativar."
@@ -98,10 +98,10 @@ config:
   pt-PT: "Um ficheiro para registar os resultados de quaisquer pedidos de saída. Especifique o nome de um ficheiro, ou deixe em branco para desativar."
  core_request_proxy:
   pt-BR: "Se você quiser que as solicitações de saída sejam enviadas por meio de um proxy, especifique esse proxy aqui. Caso contrário, deixe em branco."
-  pt-PT: "Se quiser que as solicitações de saída sejam enviadas através de um proxy, especifique esse proxy aqui. Caso contrário, deixe em branco."
+  pt-PT: "Se quiser que os pedidos de saída sejam enviadas através de um proxy, especifique esse proxy aqui. Caso contrário, deixe em branco."
  core_request_proxyauth:
   pt-BR: "Se estiver enviando solicitações de saída por meio de um proxy e se esse proxy exigir um nome de usuário e uma senha, especifique esse nome de usuário e senha aqui (por exemplo, <code>user:pass</code>). Caso contrário, deixe em branco."
-  pt-PT: "Se estiver a enviar solicitações de saída por meio de um proxy e se esse proxy exigir um nome de utilizador e uma senha, especifique esse nome de utilizador e senha aqui (por exemplo, <code>user:pass</code>). Caso contrário, deixe em branco."
+  pt-PT: "Se estiver a enviar pedidos de saída por meio de um proxy e se esse proxy exigir um nome de utilizador e uma senha, especifique esse nome de utilizador e senha aqui (por exemplo, <code>user:pass</code>). Caso contrário, deixe em branco."
  core_scan_cache_expiry: "Por quanto tempo deve phpMussel cache os resultados do escaneamento? O valor é o número de segundos para armazenar em cache os resultados do escaneamento para. O padrão é 21600 segundo (6 horas); Um valor de 0 irá desativar o cache os resultados do escaneamento."
  core_scan_log:
   pt-BR: "Nome do arquivo para registrar todos os resultados do escaneamentos. Especifique um nome de arquivo, ou deixe branco para desativar."
@@ -300,17 +300,19 @@ config:
  urlscanner: "Configuração para o analisador de URL."
  urlscanner_cache_time: "Quanto tempo (em segundos) devem os resultados da API ser armazenados em cache? Padrão é 3600 segundos (1 hora)."
  urlscanner_google_api_key: "Permite o uso do Google Safe Browsing API quando a API chave necessária está definida."
- urlscanner_maximum_api_lookups: "Número máximo admissível de API solicitações para executar por cada iteração de análise. Porque cada API solicitação adicional irá acrescentar ao tempo total necessário para completar cada iteração de análise, você pode querer estipular uma limitação a fim de acelerar o processo de análise. Quando definido para 0, nenhuma número máximo admissível será aplicada. Definido para 10 por padrão."
+ urlscanner_maximum_api_lookups:
+  pt-BR: "Número máximo admissível de API solicitações para executar por cada iteração de análise. Porque cada API solicitação adicional irá acrescentar ao tempo total necessário para completar cada iteração de análise, você pode querer estipular uma limitação a fim de acelerar o processo de análise. Quando definido para 0, nenhuma número máximo admissível será aplicada. Definido para 10 por padrão."
+  pt-PT: "Número máximo admissível de API pedidos a executar por cada iteração de análise. Porque cada API pedido adicional irá acrescentar ao tempo total necessário para completar cada iteração de análise, pode querer estipular uma limitação de forma a acelerar o processo de análise. Quando definido para 0, não será aplicado nenhum número máximo admissível. Definido para 10 por predefinição."
  urlscanner_maximum_api_lookups_response:
   pt-BR: "Que fazer se o número máximo admissível de API solicitações está ultrapassado? False = Fazer nada (continuar o processamento) [Padrão]; True = Marcar/bloquear o arquivo."
-  pt-PT: "Que fazer se o número máximo admissível de API solicitações está ultrapassado? False = Fazer nada (continuar o processamento) [Padrão]; True = Marcar/bloquear o ficheiro."
+  pt-PT: "Que fazer se o número máximo admissível de API pedidos está ultrapassado? False = Fazer nada (continuar o processamento) [Padrão]; True = Marcar/bloquear o ficheiro."
  virustotal: "Configuração para integração do Virus Total."
  virustotal_vt_public_api_key:
   pt-BR: "Opcionalmente, phpMussel é capaz de verificar os arquivos usando o Virus Total API como uma maneira de fornecer um nível de proteção muito maior contra vírus, trojans, malware e outras ameaças. Por padrão, verificação de arquivos usando o Virus Total API está desativado. Para ativá-lo, um Virus Total API chave é necessária. Devido ao benefício significativo que isso poderia fornecer a você, é algo que eu recomendo ativar. Esteja ciente, porém, que para usar o Virus Total API, você <strong><em>DEVE</em></strong> concordar com seus Termos de Uso e você <strong><em>DEVE</em></strong> aderir a todas as orientações conforme descrito pelo da Virus Total documentação! Você NÃO tem permissão para usar este recurso de integração EXCETO SE: Você leu e concorda com os Termos de Uso da Virus Total e sua API. Você leu e você compreender, no mínimo, o preâmbulo da Virus Total Pública API documentação (tudo depois "VirusTotal Public API v2.0" mas antes "Contents")."
   pt-PT: "Opcionalmente, phpMussel é capaz de verificar os ficheiros utilizando o Virus Total API como uma maneira de fornecer um nível de proteção muito maior contra vírus, trojans, malware e outras ameaças. Por padrão, verificação de ficheiros utilizando o Virus Total API está desativado. Para ativá-lo, um Virus Total API chave é necessária. Devido ao benefício significativo que isso poderia fornecer a você, é algo que eu recomendo ativar. Esteja ciente, porém, que para usar o Virus Total API, você <strong><em>DEVE</em></strong> concordar com seus Termos de Uso e você <strong><em>DEVE</em></strong> aderir a todas as orientações conforme descrito pelo da Virus Total documentação! Você NÃO tem permissão para usar este recurso de integração EXCETO SE: Você leu e concorda com os Termos de Uso da Virus Total e sua API. Você leu e você compreender, no mínimo, o preâmbulo da Virus Total Pública API documentação (tudo depois "VirusTotal Public API v2.0" mas antes "Contents")."
  virustotal_vt_quota_rate:
   pt-BR: "De acordo com o Virus Total API documentação, é limitada a, no máximo, 4 solicitações de qualquer natureza dentro qualquer 1 minuto período de tempo. Se você executar um honeyclient, honeypot ou qualquer outro automação que vai fornecer recursos para Virus Total e não só recuperar relatórios você tem direito a uma melhor solicitações cota. Por padrão, phpMussel vai aderir estritamente a estas limitações, mas, devido à possibilidade de essas cotas a ser aumentada, estas duas diretivas são fornecidos como um meio para que você possa instruir phpMussel sobre o limite que deve aderir para. Excepto se tenha sido instruído a fazê-lo, não é recomendado para você aumentar esses valores, mas, se você encontrou problemas relacionados com a atingir sua cota, diminuir esses valores podem <strong><em>POR VEZES</em></strong> ajudá-lo em lidar com estes problemas. Seu taxa limite é determinada como <code>vt_quota_rate</code> solicitações de qualquer natureza dentro qualquer <code>vt_quota_time</code> minuto período de tempo."
-  pt-PT: "De acordo com o Virus Total API documentação, é limitada a, no máximo, 4 solicitações de qualquer natureza dentro qualquer 1 minuto período de tempo. Se você executar um honeyclient, honeypot ou qualquer outro automação que vai fornecer recursos para Virus Total e não só recuperar relatórios você tem direito a uma melhor solicitações cota. Por padrão, phpMussel vai aderir estritamente a estas limitações, mas, devido à possibilidade de essas cotas a ser aumentada, estas duas directivas são fornecidos como um meio para que você possa instruir phpMussel sobre o limite que deve aderir para. Excepto se tenha sido instruído a fazê-lo, não é recomendado para você aumentar esses valores, mas, se você encontrou problemas relacionados com a atingir sua cota, diminuir esses valores podem <strong><em>POR VEZES</em></strong> ajudá-lo em lidar com estes problemas. Seu taxa limite é determinada como <code>vt_quota_rate</code> solicitações de qualquer natureza dentro qualquer <code>vt_quota_time</code> minuto período de tempo."
+  pt-PT: "De acordo com o Virus Total API documentação, é limitada a, no máximo, 4 pedidos de qualquer natureza dentro qualquer 1 minuto período de tempo. Se executar um honeyclient, honeypot ou qualquer outro automação que vai fornecer recursos para Virus Total e não só recuperar relatórios você tem direito a uma melhor pedidos cota. Por padrão, phpMussel vai aderir estritamente a estas limitações, mas, devido à possibilidade de essas cotas a ser aumentada, estas duas directivas são fornecidos como um meio para que você possa instruir phpMussel sobre o limite que deve aderir para. Excepto se tenha sido instruído a fazê-lo, não é recomendado para você aumentar esses valores, mas, se você encontrou problemas relacionados com a atingir sua cota, diminuir esses valores podem <strong><em>POR VEZES</em></strong> ajudá-lo em lidar com estes problemas. Seu taxa limite é determinada como <code>vt_quota_rate</code> pedidos de qualquer natureza dentro qualquer <code>vt_quota_time</code> minuto período de tempo."
  virustotal_vt_quota_time: "(Ver descrição acima)."
  virustotal_vt_suspicion_level:
   pt-BR: "Por padrão, phpMussel restringirá os arquivos que são verificado usando o Virus Total API a esses arquivos que considera "suspeito". Opcionalmente, você pode ajustar essa restrição via alterando o valor ao <code>vt_suspicion_level</code> diretiva."
@@ -344,7 +346,9 @@ field:
  Set new password: "Definir nova senha"
  True (True): "True (Verdadeiro)"
  Unknown: "Desconhecido"
- Update signature files: {"pt-BR": "Atualizar arquivos de assinaturas", "pt-PT": "Atualizar ficheiros de assinaturas"}
+ Update signature files:
+  pt-BR: "Atualizar arquivos de assinaturas"
+  pt-PT: "Atualizar ficheiros de assinaturas"
  Update: "Atualizar"
  Use system default timezone: "Usar o fuso horário padrão do sistema."
  Username:
@@ -517,15 +521,21 @@ label:
  Normal: "Normal"
  Objects flagged: "Objetos marcados"
  Objects scanned: "Objetos escaneados"
- Operating system used: "Sistema operacional usada:"
+ Operating system used:
+  pt-BR: "Sistema operacional usada:"
+  pt-PT: "Sistema operativo utilizado:"
  Other: "Outros"
- PHP version used: "Versão do PHP usada:"
+ PHP version used:
+  pt-BR: "Versão do PHP usada:"
+  pt-PT: "Versão do PHP utilizada:"
  Page request completed in %s seconds: "Solicitação de página concluída em %s segundos."
  Partial access: "Acesso parcial"
  Password strength: "Força da senha: "
  Please log in to continue: "Por favor faça o login para continuar."
  Required: "Requisitos:"
- SAPI used: "SAPI usada:"
+ SAPI used:
+  pt-BR: "SAPI usada:"
+  pt-PT: "SAPI utilizada:"
  Scan events: "Eventos de escaneamento"
  See also: "Veja também:"
  Selected log file doesn_t exist:
@@ -542,9 +552,15 @@ label:
  Uploads blocked: "Carregamentos bloqueados"
  Uploads quarantined: "Carregamentos em quarentena"
  Uploads scanned: "Carregamentos escaneados"
- Your IP address: {"pt-BR": "Seu endereço IP:", "pt-PT": "O seu endereço IP:"}
- Your user agent: {"pt-BR": "Seu agente de usuário:", "pt-PT": "O seu agente de utilizador:"}
- phpMussel version used: "Versão do phpMussel usada:"
+ Your IP address:
+  pt-BR: "Seu endereço IP:"
+  pt-PT: "O seu endereço IP:"
+ Your user agent:
+  pt-BR: "Seu agente de usuário:"
+  pt-PT: "O seu agente de utilizador:"
+ phpMussel version used:
+  pt-BR: "Versão do phpMussel usada:"
+  pt-PT: "Versão do phpMussel utilizada:"
  risk:
   High: "Alto"
   Low: "Baixo"
@@ -604,7 +620,9 @@ response:
  Maximum number of login attempts exceeded: "Número máximo de tentativas de login foi excedido; Acesso negado."
  Password field empty: "Entrada de senha vazio!"
  Password successfully updated: "Senha atualizada com sucesso!"
- Permissions not adequate to perform asynchronous requests: "Permissões não adequadas para executar solicitações assíncronas. Tente fazer o login novamente."
+ Permissions not adequate to perform asynchronous requests:
+  pt-BR: "Permissões não adequadas para executar solicitações assíncronas. Tente fazer o login novamente."
+  pt-PT: "Permissões não adequadas para executar pedidos assíncronos. Tente fazer o login novamente."
  Please enter a valid quarantine key: "Por favor, insira uma chave de quarentena válida."
  Statistics cleared: "Estatísticas apagadas."
  Successfully authenticated: "Autenticado com sucesso."

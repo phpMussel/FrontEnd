@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malay language data (last modified: 2026.12.22).
+# This file: Malay language data (last modified: 2026.12.24).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -50,19 +50,19 @@ checkbox:
 config:
  core: "Konfigurasi generik (sebarang konfigurasi teras yang bukan tergolong dalam kategori lain)."
  core_default_timeout: "Tamat masa lalai yang digunakan untuk permintaan luaran? Lalai = 12 saat."
- core_delete_on_sight: "Mengaktifkan arahan ini akan mengarahkan skrip untuk cuba memadamkan sebarang muat naik fail percubaan yang diimbas dengan serta-merta yang sepadan dengan mana-mana kriteria pengesanan, sama ada melalui tandatangan atau sebaliknya. Fail yang dikenal pasti sebagai "bersih" tidak akan disentuh. Dalam kes arkib, keseluruhan arkib akan dipadamkan, tidak kira sama ada fail tersebut hanyalah satu daripada beberapa fail yang terkandung dalam arkib. Untuk kes pengimbasan muat naik fail, biasanya, arahan ini tidak perlu diaktifkan, kerana biasanya, PHP akan membersihkan kandungan cachenya secara automatik apabila pelaksanaan telah selesai, bermakna ia biasanya akan memadamkan mana-mana fail yang dimuat naik melaluinya ke pelayan melainkan ia telah dialihkan, disalin, atau dipadamkan. Arahan tersebut ditambahkan disini sebagai langkah keselamatan tambahan bagi mereka yang salinan PHPnya mungkin tidak selalu berkelakuan seperti yang diharapkan. False = Selepas mengimbas, biarkan fail tersebut sahaja [Lalai]; True = Selepas mengimbasnya, jika bukan bersih, padamkannya dengan serta-merta."
+ core_delete_on_sight: "Mengaktifkan arahan ini akan mengarahkan skrip untuk cuba memadamkan sebarang muat naik fail percubaan yang diimbas dengan serta-merta yang sepadan dengan mana-mana kriteria pengesanan, sama ada melalui tandatangan atau sebaliknya. Fail yang dikenal pasti sebagai "bersih" tidak akan disentuh. Dalam kes arkib, keseluruhan arkib akan dipadamkan, tidak kira sama ada fail tersebut hanyalah satu daripada beberapa fail yang terkandung dalam arkib. Untuk kes pengimbasan muat naik fail, biasanya, arahan ini tidak perlu diaktifkan, kerana biasanya, PHP akan membersihkan kandungan cachenya secara automatik apabila pelaksanaan telah selesai, bermakna ia biasanya akan memadamkan mana-mana fail yang dimuat naik melaluinya ke pelayan melainkan ia telah dialihkan, disalin, atau dipadamkan. Arahan tersebut ditambahkan di sini sebagai langkah keselamatan tambahan bagi mereka yang salinan PHPnya mungkin tidak selalu berkelakuan seperti yang diharapkan. False = Selepas mengimbas, biarkan fail tersebut sahaja [Lalai]; True = Selepas mengimbasnya, jika bukan bersih, padamkannya dengan serta-merta."
  core_disabled_channels: "Ini boleh digunakan untuk menghalang phpMussel daripada menggunakan saluran tertentu semasa menghantar permintaan."
  core_error_log: "Fail untuk mengelog sebarang ralat bukan maut yang dikesan. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
  core_hide_version: "Sembunyikan maklumat versi daripada log dan keluaran halaman? True = Ya; False = Tidak [Lalai]."
  core_ipaddr: "Di manakah boleh ditemui alamat IP bagi permintaan penyambungan? Berguna untuk perkhidmatan seperti Cloudflare. Lalai = REMOTE_ADDR. AMARAN: Jangan ganti ini melainkan anda tahu apa yang anda lakukan!"
  core_lang: "Tentukan bahasa lalai untuk phpMussel."
  core_lang_override: "Setempatkan mengikut HTTP_ACCEPT_LANGUAGE apabila boleh? True = Ya [Lalai]; False = Tidak."
- core_log_rotation_action: "Putaran log mengehadkan bilangan fail log yang sepatutnya wujud pada satu-satu masa. Apabila fail log baharu dicipta, jika jumlah bilangan fail log melebihi had yang ditentukan, tindakan yang ditentukan akan dilakukan. Anda boleh menentukan tindakan yang diingini disini."
- core_log_rotation_limit: "Putaran log mengehadkan bilangan fail log yang sepatutnya wujud pada satu-satu masa. Apabila fail log baharu dicipta, jika jumlah bilangan fail log melebihi had yang ditentukan, tindakan yang ditentukan akan dilakukan. Anda boleh menentukan had yang dikehendaki disini. Nilai 0 akan menyahaktifkan putaran log."
- core_maintenance_mode: "Aktifkan mod penyelenggaraan? True = Ya; False = Tidak [Lalai]. Menyahaktifkan semua selain bahagian hadapan. Kadangkala berguna apabila mengemas kini CMS anda, rangka kerja anda, dll."
+ core_log_rotation_action: "Putaran log mengehadkan bilangan fail log yang sepatutnya wujud pada satu-satu masa. Apabila fail log baharu dicipta, jika jumlah bilangan fail log melebihi had yang ditentukan, tindakan yang ditentukan akan dilakukan. Anda boleh menentukan tindakan yang diingini di sini."
+ core_log_rotation_limit: "Putaran log mengehadkan bilangan fail log yang sepatutnya wujud pada satu-satu masa. Apabila fail log baharu dicipta, jika jumlah bilangan fail log melebihi had yang ditentukan, tindakan yang ditentukan akan dilakukan. Anda boleh menentukan had yang dikehendaki di sini. Nilai 0 akan menyahaktifkan putaran log."
+ core_maintenance_mode: "Aktifkan mod penyelenggaraan? True = Ya; False = Tidak [Lalai]. Menyahaktifkan semua selain front-end. Kadangkala berguna apabila mengemas kini CMS anda, rangka kerja anda, dll."
  core_outbound_request_log: "Fail untuk mengelog hasil sebarang permintaan keluar. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
- core_request_proxy: "Jika anda mahu permintaan keluar dihantar melalui proksi, nyatakan proksi tersebut disini. Jika tidak, biarkan ini kosong."
- core_request_proxyauth: "Jika menghantar permintaan keluar melalui proksi dan jika proksi ini memerlukan nama pengguna dan kata laluan, nyatakan nama pengguna dan kata laluan tersebut disini (cth., <code>user:pass</code>). Jika tidak, biarkan ini kosong."
+ core_request_proxy: "Jika anda mahu permintaan keluar dihantar melalui proksi, nyatakan proksi tersebut di sini. Jika tidak, biarkan ini kosong."
+ core_request_proxyauth: "Jika menghantar permintaan keluar melalui proksi dan jika proksi ini memerlukan nama pengguna dan kata laluan, nyatakan nama pengguna dan kata laluan tersebut di sini (cth., <code>user:pass</code>). Jika tidak, biarkan ini kosong."
  core_scan_cache_expiry: "Berapa lama phpMussel perlu menyimpan hasil pengimbasan? Nilai ialah bilangan saat untuk cache hasil pengimbasan. Lalai ialah 21600 saat (6 jam); Nilai 0 menyahaktifkan cache hasil pengimbasan."
  core_scan_log: "Nama fail untuk log semua hasil pengimbasan. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
  core_scan_log_serialized: "Nama fail untuk log semua hasil pengimbasan (menggunakan format bersiri). Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
@@ -103,16 +103,16 @@ config:
  files_max_recursion: "Had kedalaman rekursi maksimum untuk arkib. Lalai = 3."
  files_only_allow_images: "Apabila ditetapkan kepada true, sebarang fail yang ditemui oleh pengimbas yang bukan imej akan dibenderakan serta-merta, tanpa diimbas. Ini boleh membantu mengurangkan masa yang diperlukan untuk menyelesaikan imbasan dalam beberapa kes. Ditetapkan kepada false secara lalai."
  files_scannable_threshold: "Ambang untuk panjang data mentah yang dibenarkan untuk dibaca dan diimbas oleh phpMussel (sekiranya terdapat sebarang isu prestasi yang ketara semasa mengimbas). Lalai = 32MB. Sifar akan nyahaktifkan ambang ini. Secara amnya, nilai ini tidak sepatutnya kurang daripada purata saiz muat naik fail yang anda mahu dan jangkakan terima ke pelayan atau tapak web anda, tidak sepatutnya lebih daripada arahan filesize_limit, dan tidak sepatutnya melebihi kira-kira satu perlima daripada jumlah peruntukan memori yang dibenarkan kepada PHP melalui fail konfigurasi "php.ini". Arahan ini wujud untuk cuba menghalang phpMussel daripada menggunakan terlalu banyak memori (yang boleh menghalangnya daripada berjaya mengimbas fail di atas saiz fail tertentu)."
- frontend: "Konfigurasi untuk bahagian hadapan."
- frontend_custom_footer: "Disisipkan sebagai HTML pada penghujung semua halaman bahagian hadapan. Ini mungkin berguna sekiranya anda ingin menyertakan notis undang-undang, pautan hubungan, maklumat perniagaan, dll pada semua halaman tersebut."
- frontend_custom_header: "Disisipkan sebagai HTML pada permulaan semua halaman bahagian hadapan. Ini mungkin berguna sekiranya anda ingin menyertakan logo tapak web, pengepala diperibadikan, skrip, dll pada semua halaman tersebut."
+ frontend: "Konfigurasi untuk front-end."
+ frontend_custom_footer: "Disisipkan sebagai HTML pada penghujung semua halaman front-end. Ini mungkin berguna sekiranya anda ingin menyertakan notis undang-undang, pautan hubungan, maklumat perniagaan, dll pada semua halaman tersebut."
+ frontend_custom_header: "Disisipkan sebagai HTML pada permulaan semua halaman front-end. Ini mungkin berguna sekiranya anda ingin menyertakan logo tapak web, pengepala diperibadikan, skrip, dll pada semua halaman tersebut."
  frontend_default_algo: "Mentakrifkan algoritma yang hendak digunakan untuk semua kata laluan dan sesi masa depan."
- frontend_frontend_log: "Fail untuk mengelog percubaan log masuk bahagian hadapan. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
+ frontend_frontend_log: "Fail untuk mengelog percubaan log masuk front-end. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
  frontend_magnification: "Pembesaran fon. Lalai = 1."
- frontend_max_login_attempts: "Jumlah maksimum percubaan log masuk bahagian hadapan. Lalai = 5."
+ frontend_max_login_attempts: "Jumlah maksimum percubaan log masuk front-end. Lalai = 5."
  frontend_numbers: "Bagaimanakah anda lebih suka nombor untuk dipaparkan? Pilih contoh yang kelihatan paling betul untuk anda."
- frontend_theme: "Tema yang akan digunakan untuk bahagian hadapan."
- frontend_theme_mode: "Mod untuk tema yang akan digunakan untuk bahagian hadapan."
+ frontend_theme: "Tema yang akan digunakan untuk front-end."
+ frontend_theme_mode: "Mod untuk tema yang akan digunakan untuk front-end."
  legal: "Konfigurasi untuk keperluan undang-undang."
  legal_privacy_policy: "Alamat kepada dasar privasi yang akan dipaparkan dalam pengaki mana-mana halaman yang dijana. Tentukan URL, atau biarkan kosong untuk menyahaktifkan."
  legal_pseudonymise_ip_addresses: "Pseudonimisasikan alamat IP apabila mengelog? True = Ya [Lalai]; False = Tidak."
@@ -143,7 +143,7 @@ config:
  supplementary_cache_options_pdo_dsn: "Nilai DSN PDO. Lalai = \"mysql:dbname=phpmussel;host=localhost;port=3306\"."
  supplementary_cache_options_pdo_password: "Kata laluan PDO."
  supplementary_cache_options_pdo_username: "Nama pengguna PDO."
- supplementary_cache_options_prefix: "Nilai yang dinyatakan disini akan ditambahkan pada permulaan kunci untuk semua entri dalam cache. Lalai = \"phpMussel_\". Apabila berbilang pemasangan wujud pada pelayan yang sama, ini boleh berguna untuk memastikan cache mereka berasingan antara satu sama lain."
+ supplementary_cache_options_prefix: "Nilai yang dinyatakan di sini akan ditambahkan pada permulaan kunci untuk semua entri dalam cache. Lalai = \"phpMussel_\". Apabila berbilang pemasangan wujud pada pelayan yang sama, ini boleh berguna untuk memastikan cache mereka berasingan antara satu sama lain."
  supplementary_cache_options_redis_database_number: "Nombor pangkalan data Redis. Lalai = 0. Nota: Tidak boleh menggunakan nilai selain 0 dengan Redis Cluster."
  supplementary_cache_options_redis_host: "Nilai hos Redis. Lalai = localhost."
  supplementary_cache_options_redis_port: "Nilai port Redis. Lalai = \"6379\"."
@@ -338,7 +338,7 @@ link:
 msg_subject_2fa: "Pengesahan Dua-Faktor"
 msg_template_2fa: |
  <center><p>Salam, %s.<br /><br />
- Kod pengesahan dua-faktor anda untuk masuk ke bahagian hadapan phpMussel:</p>
+ Kod pengesahan dua-faktor anda untuk masuk ke front-end phpMussel:</p>
  <h1>%s</h1>
  <p>Kod ini tamat tempoh dalam masa 10 minit.</p></center>
 previewer:
@@ -402,13 +402,13 @@ Signature information: !lazy
  xkey: "Dikenali sebagai \"%s\"."
 state_quarantine: "Terdapat %s fail sedang dalam kuarantin."
 tip:
- 2FA Sent: "E-mel yang mengandungi kod pengesahan dua-faktor telah dihantar ke alamat e-mel anda. Sila sahkan kod ini di bawah untuk mendapatkan akses kepada bahagian hadapan. Jika anda tidak menerima e-mel ini, cuba log keluar, tunggu selama 10 minit, dan log masuk semula untuk menerima e-mel baharu yang mengandungi kod baharu."
- Accounts: "Halaman akaun membolehkan anda mengawal siapa yang boleh mengakses bahagian hadapan phpMussel."
- Cache Data: "Disini anda boleh menyemak kandungan cache."
- Configuration: "Halaman konfigurasi membolehkan anda mengubah suai konfigurasi untuk phpMussel dari bahagian hadapan."
+ 2FA Sent: "E-mel yang mengandungi kod pengesahan dua-faktor telah dihantar ke alamat e-mel anda. Sila sahkan kod ini di bawah untuk mendapatkan akses kepada front-end. Jika anda tidak menerima e-mel ini, cuba log keluar, tunggu selama 10 minit, dan log masuk semula untuk menerima e-mel baharu yang mengandungi kod baharu."
+ Accounts: "Halaman akaun membolehkan anda mengawal siapa yang boleh mengakses front-end phpMussel."
+ Cache Data: "Di sini anda boleh menyemak kandungan cache."
+ Configuration: "Halaman konfigurasi membolehkan anda mengubah suai konfigurasi untuk phpMussel dari front-end."
  Glossary: "Glosari ini menerangkan beberapa terminologi yang digunakan oleh phpMussel, untuk membantu menjelaskan maksud yang dimaksudkan dalam konteks penggunaannya."
  Greeting: "Salam, %s."
- Home: "Ini ialah halaman utama untuk bahagian hadapan phpMussel. Pilih pautan daripada menu navigasi di sebelah kiri untuk meneruskan."
+ Home: "Ini ialah halaman utama untuk front-end phpMussel. Pilih pautan daripada menu navigasi di sebelah kiri untuk meneruskan."
  Logs: "Pilih fail log daripada senarai di bawah untuk melihat kandungan fail log tersebut."
  Quarantine is currently disabled: "Nota: Kuarantin kini dinyahaktifkan, tetapi boleh diaktifkan melalui halaman konfigurasi."
  Quarantine: "Halaman ini menyenaraikan semua fail yang sedang dalam kuarantin dan memudahkan pengurusan fail tersebut."
@@ -420,7 +420,7 @@ tip:
 warning: !lazy
  Cookies: "Nota: phpMussel menggunakan kuki untuk mengesahkan log masuk. Dengan melog masuk, anda memberikan persetujuan agar kuki dibuat dan disimpan oleh penyemak imbas anda."
  Extremely common passwords should be avoided: "Amaran: Kata laluan yang terlalu lazim harus dielakkan."
- JavaScript required: "Amaran: Sesetengah kefungsian bahagian hadapan memerlukan JavaScript. Untuk memastikan bahawa keseluruhan bahagian hadapan berkelakuan seperti yang diharapkan, mendayakan JavaScript adalah disyorkan."
+ JavaScript required: "Amaran: Sesetengah kefungsian front-end memerlukan JavaScript. Untuk memastikan bahawa keseluruhan front-end berkelakuan seperti yang diharapkan, mendayakan JavaScript adalah disyorkan."
  Maintenance mode is enabled: "Amaran: Beroperasi dalam mod penyelenggaraan!"
  No signature files are active: "Amaran: Tiada fail tandatangan yang aktif!"
  Proceeding will log out all users: "Amaran: Meneruskan akan log keluar semua pengguna."
