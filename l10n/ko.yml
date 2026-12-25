@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Korean language data (last modified: 2026.12.18).
+# This file: Korean language data (last modified: 2026.12.25).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -55,9 +55,9 @@ config:
  core_disabled_channels: "이것은 phpMussel이 요청을 보낼 때 특정 채널을 사용하지 못하게하는 데 사용할 수 있습니다."
  core_error_log: "감지된 치명적이지 않은 오류를 기록할 파일. 파일 이름을 지정하거나, 비활성화하려면 비워 두세요."
  core_hide_version: "로그 및 페이지 출력에서 버전 정보 숨기기? True = 예; False = 아니오 (Default / 기본 설정)."
- core_ipaddr: "연결 요청의 IP 주소를 어디에서 찾을 것인가에 대해 (Cloudflare와 같은 서비스에 유용합니다). Default (기본 설정) = REMOTE_ADDR. 주의: 당신이 무엇을하고 있는지 모르는 한이를 변경하지 마십시오."
+ core_ipaddr: "연결 요청의 IP 주소를 어디에서 찾을 것인가에 대해 (Cloudflare와 같은 서비스에 유용합니다). Default (기본 설정) = REMOTE_ADDR. 주의: 당신이 무엇을 하고 있는지 모르는 한 이를 변경하지 마십시오."
  core_lang: "phpMussel의 기본 언어를 설정합니다."
- core_lang_override: "가능할 때마다 HTTP_ACCEPT_LANGUAGE에 따라 현지화 하시겠습니까? True = 예 (Default / 기본값); False = 아니오."
+ core_lang_override: "가능할 때마다 HTTP_ACCEPT_LANGUAGE에 따라 현지화하시겠습니까? True = 예 (Default / 기본값); False = 아니오."
  core_log_rotation_action: "Log rotation은 한 번에 존재하는 로그 파일 개수를 제한합니다. 새 로그 파일이 만들어질 때 총 로그 파일 개수가 지정된 제한을 초과하면 지정된 동작이 수행됩니다. 여기에서 원하는 동작을 지정할 수 있습니다."
  core_log_rotation_limit: "Log rotation은 한 번에 존재하는 로그 파일 개수를 제한합니다. 새 로그 파일이 만들어질 때 총 로그 파일 개수가 지정된 제한을 초과하면 지정된 동작이 수행됩니다. 여기에서 원하는 제한을 지정할 수 있습니다. 값을 0으로 설정하면 log rotation이 비활성화됩니다."
  core_maintenance_mode: "유지 관리 모드를 사용 하시겠습니까? True = 예; False = 아니오 (Default / 기본 설정). 프런트 엔드 이외의 모든 것을 비활성화합니다. CMS, 프레임 워크 등을 업데이트 할 때 유용합니다."
@@ -115,8 +115,8 @@ config:
  frontend_theme: "프런트 엔드에 사용할 테마입니다."
  frontend_theme_mode: "프런트 엔드에 사용할 테마의 모드입니다."
  legal: "법적 요구 사항 설정."
- legal_privacy_policy: "생성 된 페이지의 꼬리말에 표시 할 관련 개인 정보 정책 방침의 주소입니다. URL 지정, 또는 사용하지 않으려면 비워 두십시오."
- legal_pseudonymise_ip_addresses: "로그 파일을 쓸 때 가명으로 하다 IP 주소? True = 예 (Default / 기본 설정); False = 아니오."
+ legal_privacy_policy: "생성된 페이지의 바닥글에 표시할 관련 개인정보 처리방침의 주소입니다. URL을 지정하거나, 사용하지 않으려면 비워 두십시오."
+ legal_pseudonymise_ip_addresses: "로그 파일을 쓸 때 IP 주소를 가명화하시겠습니까? True = 예 (Default / 기본 설정); False = 아니오."
  quarantine: "검역 설정."
  quarantine_quarantine_key: "phpMussel은, 필요하다면, 차단된 파일 업로드를 격리 할 수 있습니다. 일반적인 phpMussel 사용자는 웹 사이트 및 호스팅 환경 보호가 있으면 충분하다고 생각하고 플래그가있는 같은 것이 추가 분석을 가하려까지 요청이없는 것이므로 무효로 될 수 있습니다. 그렇지만 상세하게 분석하여 악성 코드에 대비하려는 사용자는 사용하면 좋습니다. 플래그 첨부 파일 업로드 격리 가양 디버깅에 도움이 될 수 있습니다. 격리 기능을 해제하려면<code>quarantine_key</code> 지시문을 비워 두거나 비어 있지 않은 경우 지시문의 내용을 삭제하십시오. 활성화하려면 데이레쿠티부에 어떤 값을 넣어주세요. <code>quarantine_key</code> 격리 기능의 중요한 보안 요소이며, 검역 기능에 저장된 데이터의 집행을 각종 공격으로부터 지키고 있습니다. <code>quarantine_key</code>는 암호처럼 생각하세요. 긴 것이 더 안전 할 수 있습니다. 가장 효과적인 사용법은<code>delete_on_sight</code>과 함께합니다."
  quarantine_quarantine_max_files: "격리에 존재할 수있는 최대 파일 수입니다. 격리 저장소에 새 파일이 추가되면이 수가 초과되면 나머지 파일이 더 이상이 수를 초과하지 않을 때까지 오래된 파일이 삭제됩니다. 기본 설정은 100입니다."
@@ -196,9 +196,9 @@ field:
  vt_suspicion_level_all: "모든 파일을 스캔합니다."
  vt_suspicion_level_executable: "휴리스틱 가중치가 있는 파일, 실행 파일, 및 잠재적으로 실행 가능 데이터가 포함된 파일을 검사합니다.\n실행 파일 및 잠재적으로 실행 데이터를 포함하는 파일의 예로는 Windows PE 파일, Linux ELF 파일, Mach-O 파일, DOCX 파일, ZIP 파일, 등이 있습니다."
  vt_suspicion_level_heuristic_only: "휴리스틱 가중치가 있는 파일만 검사합니다.\n휴리스틱 가중치가 발생하는 경우에만 파일이 검색됩니다. 감염을 암시하지만 감염을 보장하지는 않는 지문을 포착하기 위한 서명에서 휴리스틱 가중치가 발생할 수 있습니다. 의심을 정당화하지만 확실성을 제공하지 않는 결과의 경우 검색을 통해 두 번째 의견을 제공할 수 있습니다."
-hints_logging_datetime: "유용한 팁: 시간 형식 placeholder를 사용하여 로그 파일 이름에 날짜/시간 정보를 붙일 수 있습니다. 사용할 수 있는 시간 형식 placeholder는 {{Links.ConfigRef.time_format}}에 표시되어 있습니다."
+hints_logging_datetime: "유용한 팁: 시간 형식 자리 표시자를 사용하여 로그 파일 이름에 날짜/시간 정보를 붙일 수 있습니다. 사용할 수 있는 시간 형식 자리 표시자는 {{Links.ConfigRef.time_format}}에 표시되어 있습니다."
 hints_pdo_dsn:
- 자주하는 질문.: "<em><a href="{{Links.phpMussel.Docs Base Path}}readme.ko.md\#user-content-HOW_TO_USE_PDO" hreflang="ko-KR">"PDO DSN"은 무엇입니까? phpMussel과 함께 PDO를 사용하려면 어떻게해야합니까?</a></em>"
+ 자주하는 질문.: "<em><a href="{{Links.phpMussel.Docs Base Path}}readme.ko.md\#user-content-HOW_TO_USE_PDO" hreflang="ko-KR">"PDO DSN"은 무엇입니까? phpMussel과 함께 PDO를 사용하려면 어떻게해야 합니까?</a></em>"
 hints_time_format: |
  <strong><em>Placeholder – 설명 – 2024-04-30T18:27:49+08:00 기준 예시.</em></strong><br />
  <code class="s">{yyyy}</code> – 연도 – 예: 2024.<br />
@@ -301,7 +301,7 @@ label:
  Required: "필수 사항:"
  SAPI used: "사용된 SAPI:"
  Scan events: "스캔 이벤트"
- See also: "또한보십시오:"
+ See also: "참조:"
  Selected log file doesn_t exist: "선택한 로그는 존재하지 않습니다!"
  Size in quarantine: "격리 크기:"
  Start date: "시작일"
