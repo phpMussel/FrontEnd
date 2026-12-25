@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malay language data (last modified: 2026.12.24).
+# This file: Malay language data (last modified: 2026.12.25).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,11 +81,11 @@ config:
  files_can_contain_php_file_extensions: "Senarai sambungan fail yang dibenarkan mengandungi kod PHP, dipisahkan dengan koma. Jika pengesanan serangan chameleon PHP didayakan, fail yang mengandungi kod PHP, yang mempunyai sambungan yang tiada dalam senarai ini, akan dikesan sebagai serangan chameleon PHP."
  files_chameleon_from_exe: "Cari pengepala yang boleh dilaksanakan dalam fail, yang bukan arkib yang boleh dilaksanakan mahupun arkib yang diiktiraf, dan untuk fail yang boleh dilaksanakan yang pengepalanya tidak betul. False = Dimatikan; True = Dihidupkan."
  files_chameleon_from_php: "Cari pengepala PHP dalam fail yang bukan fail PHP mahupun arkib yang diiktiraf. False = Dimatikan; True = Dihidupkan."
- files_chameleon_to_archive: "Kesan pengepala yang salah dalam arkib dan fail termampat. Disokong: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Dimatikan; True = Dihidupkan."
- files_chameleon_to_doc: "Cari dokumen pejabat yang pengepalanya tidak betul. Disokong: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ. False = Dimatikan; True = Dihidupkan."
+ files_chameleon_to_archive: "Kesan pengepala yang salah dalam arkib dan fail termampat. Disokong: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Dimatikan; True = Dihidupkan."
+ files_chameleon_to_doc: "Cari dokumen pejabat yang pengepalanya tidak betul. Disokong: DOC, DOCM, DOCX, DOT, DOTM, DOTX, ODF, ODG, ODP, ODS, ODT, OTG, OTP, OTS, OTT, POT, POTM, POTX, PPA, PPAM, PPS, PPSM, PPSX, PPT, PPTM, PPTX, SLDM, SLDX, WIZ, XLA, XLAM, XLM, XLS, XLSB, XLSM, XLSX, XLT, XLTM, XLTX, XLW. False = Dimatikan; True = Dihidupkan."
  files_chameleon_to_img: "Cari imej yang pengepalanya tidak betul. Disokong: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP. False = Dimatikan; True = Dihidupkan."
  files_chameleon_to_pdf: "Cari fail PDF yang pengepalanya tidak betul. False = Dimatikan; True = Dihidupkan."
- files_check_archives: "Cuba menyemak kandungan arkib? False = Jangan semak; True = Semak [Lalai]. Disokong: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD."
+ files_check_archives: "Cuba menyemak kandungan arkib? False = Jangan semak; True = Semak [Lalai]. Disokong: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, ISO, JAR, LHA/LZH, LZF, LZMA, PHAR, RAR, TAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, Z, ZIP, ZSTD."
  files_corrupted_exe: "Fail rosak dan ralat penghurai. False = Abaikan; True = Sekat [Lalai]. Kesan dan sekat fail PE (Portable Executable) yang berpotensi rosak? Selalunya (tetapi tidak selalu), apabila aspek tertentu fail PE adalah rosak atau tidak dapat dihuraikan dengan betul, ia boleh menunjukkan jangkitan virus. Proses yang digunakan oleh kebanyakan program anti-virus untuk mengesan virus dalam fail PE memerlukan menghuraikan fail tersebut dengan cara tertentu, yang pengaturcara virus akan spesifik cuba dihalang jika mereka sedarnya, untuk membolehkan virus mereka kekal sebagai tidak boleh dikesan."
  files_decode_threshold: "Ambang bagi panjang data mentah yang di dalamnya perintah penyahkodan harus dikesan (sekiranya terdapat sebarang isu prestasi yang ketara semasa mengimbas). Lalai = 512KB. Sifar akan nyahaktifkan ambang ini (mengalih keluar sebarang had sedemikian berdasarkan saiz fail)."
  files_entropy_filesize_limit: "Had saiz fail entropi untuk tandatangan yang menggunakan data ternormal (lalai ialah 256KB). Apabila kedua-dua had entropi dan had saiz fail entropi dilampaui, untuk mengurangkan risiko positif palsu, beberapa tandatangan yang menggunakan data ternormal akan diabaikan."

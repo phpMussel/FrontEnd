@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bulgarian language data (last modified: 2026.12.18).
+# This file: Bulgarian language data (last modified: 2026.12.25).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,11 +81,11 @@ config:
  files_can_contain_php_file_extensions: "Списък с файлови разширения, които могат да съдържат PHP код, разделени със запетаи. Ако откриването на PHP хамелеон атака е активирано, файловете, които съдържат PHP код, които имат разширения, които не са в този списък, ще бъдат открити като PHP хамелеон атаки."
  files_chameleon_from_exe: "Търсете изпълними заглавки във файлове, които не са нито изпълними, нито разпознати архиви, и за изпълними файлове, чиито заглавки са неправилни. False (Невярно) = Изключен; True (Вярно) = Включен."
  files_chameleon_from_php: "Търсете PHP заглавки във файлове, които не са нито PHP файлове, нито разпознати архиви. False (Невярно) = Изключен; True (Вярно) = Включен."
- files_chameleon_to_archive: "Откриване на неправилни заглавки в архиви и компресирани файлове. Поддържа се: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False (Невярно) = Изключен; True (Вярно) = Включен."
- files_chameleon_to_doc: "Търсете документи на Office, чиито заглавки са неправилни. Поддържа се: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ. False (Невярно) = Изключен; True (Вярно) = Включен."
+ files_chameleon_to_archive: "Откриване на неправилни заглавки в архиви и компресирани файлове. Поддържа се: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False (Невярно) = Изключен; True (Вярно) = Включен."
+ files_chameleon_to_doc: "Търсете документи на Office, чиито заглавки са неправилни. Поддържа се: DOC, DOCM, DOCX, DOT, DOTM, DOTX, ODF, ODG, ODP, ODS, ODT, OTG, OTP, OTS, OTT, POT, POTM, POTX, PPA, PPAM, PPS, PPSM, PPSX, PPT, PPTM, PPTX, SLDM, SLDX, WIZ, XLA, XLAM, XLM, XLS, XLSB, XLSM, XLSX, XLT, XLTM, XLTX, XLW. False (Невярно) = Изключен; True (Вярно) = Включен."
  files_chameleon_to_img: "Търсете изображения, чиито заглавки са неправилни. Поддържа се: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP. False (Невярно) = Изключен; True (Вярно) = Включен."
  files_chameleon_to_pdf: "Търсете PDF файлове, чиито заглавки са неправилни. False (Невярно) = Изключен; True (Вярно) = Включен."
- files_check_archives: "Опит за проверка на съдържанието на архивите? False (Невярно) = Не проверявайте; True (Вярно) = Проверете [Стандарт]. Поддържа се: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD."
+ files_check_archives: "Опит за проверка на съдържанието на архивите? False (Невярно) = Не проверявайте; True (Вярно) = Проверете [Стандарт]. Поддържа се: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, ISO, JAR, LHA/LZH, LZF, LZMA, PHAR, RAR, TAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, Z, ZIP, ZSTD."
  files_corrupted_exe: "Повредени файлове и грешки при анализ. False (Невярно) = Игнорирайте; True (Вярно) = Блокирайте [Стандарт]. Откриване и блокиране на потенциално повредени PE (Portable Executable) файлове? Често (но не винаги), когато определени аспекти на PE файл са повредени или не могат да бъдат анализирани правилно, това може да е показателно за вирусна инфекция. Процесите, използвани от повечето антивирусни програми за откриване на вируси в PE файлове, изискват анализиране на тези файлове по определени начини, които, ако програмистът на вируса е наясно, ще се опита конкретно да предотврати, за да позволи на техния вирус да остане неоткрит."
  files_decode_threshold: "Праг за дължината на необработените данни, в рамките на която трябва да бъдат открити команди за декодиране (в случай че има забележими проблеми с производителността по време на сканиране). Стандарт = 512КБ. Нула деактивира прага (премахвайки всяко подобно ограничение въз основа на размера на файла)."
  files_entropy_filesize_limit: "Ограничението за размера на файла на ентропията за сигнатури, които използват нормализирани данни (стандартът е 256КБ). Когато както ограничението на ентропията и ограничението за размера на файла на ентропията е надвишено, за да се намали рискът от фалшиви положителни, някои сигнатури, които използват нормализирани данни, ще бъдат игнорирани."

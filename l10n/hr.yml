@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Croatian language data (last modified: 2026.12.18).
+# This file: Croatian language data (last modified: 2026.12.25).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,11 +81,11 @@ config:
  files_can_contain_php_file_extensions: "Popis ekstenzija datoteka kojima je dopušteno sadržavati PHP kôd, odvojenih zarezima. Ako je omogućeno otkrivanje PHP kameleonskog napada, datoteke koje sadrže PHP kod, a imaju ekstenzije koje nisu na ovom popisu, bit će otkrivene kao PHP kameleonski napadi."
  files_chameleon_from_exe: "Potražite izvršna zaglavlja u datotekama koje nisu ni izvršne ni prepoznate arhive te izvršne čija su zaglavlja netočna. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
  files_chameleon_from_php: "Potražite PHP zaglavlja u datotekama koje nisu ni PHP datoteke ni prepoznate arhive. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
- files_chameleon_to_archive: "Otkrijte netočna zaglavlja u arhivama i komprimiranim datotekama. Podržano: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
- files_chameleon_to_doc: "Potražite office dokumente čija su zaglavlja netočna. Podržano: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
+ files_chameleon_to_archive: "Otkrijte netočna zaglavlja u arhivama i komprimiranim datotekama. Podržano: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
+ files_chameleon_to_doc: "Potražite office dokumente čija su zaglavlja netočna. Podržano: DOC, DOCM, DOCX, DOT, DOTM, DOTX, ODF, ODG, ODP, ODS, ODT, OTG, OTP, OTS, OTT, POT, POTM, POTX, PPA, PPAM, PPS, PPSM, PPSX, PPT, PPTM, PPTX, SLDM, SLDX, WIZ, XLA, XLAM, XLM, XLS, XLSB, XLSM, XLSX, XLT, XLTM, XLTX, XLW. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
  files_chameleon_to_img: "Potražite slike čija su zaglavlja netočna. Podržano: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
  files_chameleon_to_pdf: "Potražite PDF datoteke čija su zaglavlja netočna. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."
- files_check_archives: "Pokušati provjeriti sadržaj arhive? False/Lažno = Ne provjeravajte; True/Istinito = Provjerite [Zadano]. Podržano: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD."
+ files_check_archives: "Pokušati provjeriti sadržaj arhive? False/Lažno = Ne provjeravajte; True/Istinito = Provjerite [Zadano]. Podržano: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, ISO, JAR, LHA/LZH, LZF, LZMA, PHAR, RAR, TAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, Z, ZIP, ZSTD."
  files_corrupted_exe: "Oštećene datoteke i pogreške raščlanjivanje. False/Lažno = Ignorirajte; True/Istinito = Blokiraj [Zadano]. Otkriti i blokirati potencijalno oštećene PE (Portable Executable) datoteke? Često (ali ne uvijek), kada su određeni aspekti PE datoteke oštećeni ili se ne mogu ispravno analizirati, to može ukazivati na virusnu infekciju. Ako je programer virusa svjestan kako antivirusni program analizira PE datoteke, može to posebno pokušati spriječiti, kako bi dopustio da njihov virus ostane neotkriven."
  files_decode_threshold: "Maksimalna duljina neobrađenih podataka gdje bi se trebale otkriti naredbe za dekodiranje (u slučaju da postoje vidljivi problemi s performansama tijekom skeniranja). Zadano = 512KB. Nula uklanja sva takva ograničenja na temelju veličine datoteke."
  files_entropy_filesize_limit: "Ograničenje veličine datoteke entropije za potpise koji koriste normalizirane podatke (zadana vrijednost je 256KB). Kada se prekorače i ograničenje entropije i ograničenje veličine datoteke entropije, kako bi se smanjio rizik od lažno pozitivnih, neki će se potpisi koji koriste normalizirane podatke zanemariti."

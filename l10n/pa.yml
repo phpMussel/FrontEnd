@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Punjabi language data (last modified: 2026.12.18).
+# This file: Punjabi language data (last modified: 2026.12.25).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -81,11 +81,11 @@ config:
  files_can_contain_php_file_extensions: "PHP ਕੋਡ ਰੱਖਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿੱਤੀ ਗਈ ਫਾਈਲ ਐਕਸਟੈਂਸ਼ਨਾਂ ਦੀ ਇੱਕ ਸੂਚੀ, ਕਾਮਿਆਂ ਦੁਆਰਾ ਵੱਖ ਕੀਤੀ ਗਈ। ਜੇਕਰ PHP ਗਿਰਗਿਟ ਹਮਲੇ ਦੀ ਖੋਜ ਨੂੰ ਕਿਰਿਆਸ਼ੀਲ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਫਾਈਲਾਂ ਜਿਹਨਾਂ ਵਿੱਚ PHP ਕੋਡ ਹੁੰਦਾ ਹੈ, ਜਿਹਨਾਂ ਵਿੱਚ ਐਕਸਟੈਂਸ਼ਨਾਂ ਹਨ ਜੋ ਇਸ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ ਹਨ, ਨੂੰ PHP ਗਿਰਗਿਟ ਹਮਲੇ ਵਜੋਂ ਖੋਜਿਆ ਜਾਵੇਗਾ।"
  files_chameleon_from_exe: "ਉਹਨਾਂ ਫਾਈਲਾਂ ਵਿੱਚ ਐਗਜ਼ੀਕਿਊਟੇਬਲ ਸਿਰਲੇਖਾਂ ਦੀ ਖੋਜ ਕਰੋ ਜੋ ਨਾ ਤਾਂ ਐਗਜ਼ੀਕਿਊਟੇਬਲ ਹਨ ਅਤੇ ਨਾ ਹੀ ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਪੁਰਾਲੇਖ ਹਨ ਅਤੇ ਉਹਨਾਂ ਐਗਜ਼ੀਕਿਊਟੇਬਲਾਂ ਲਈ ਜਿਨ੍ਹਾਂ ਦੇ ਸਿਰਲੇਖ ਗਲਤ ਹਨ। False = ਬੰਦ; True = ਚਾਲੂ।"
  files_chameleon_from_php: "ਉਹਨਾਂ ਫਾਈਲਾਂ ਵਿੱਚ PHP ਸਿਰਲੇਖਾਂ ਦੀ ਖੋਜ ਕਰੋ ਜੋ ਨਾ ਤਾਂ PHP ਫਾਈਲਾਂ ਹਨ ਅਤੇ ਨਾ ਹੀ ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਆਰਕਾਈਵ ਹਨ। False = ਬੰਦ; True = ਚਾਲੂ।"
- files_chameleon_to_archive: "ਪੁਰਾਲੇਖਾਂ ਅਤੇ ਸੰਕੁਚਿਤ ਫਾਈਲਾਂ ਵਿੱਚ ਗਲਤ ਸਿਰਲੇਖਾਂ ਦਾ ਪਤਾ ਲਗਾਓ। ਸਮਰਥਿਤ: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = ਬੰਦ; True = ਚਾਲੂ।"
- files_chameleon_to_doc: "ਦਫਤਰੀ ਦਸਤਾਵੇਜ਼ਾਂ ਦੀ ਖੋਜ ਕਰੋ ਜਿਨ੍ਹਾਂ ਦੇ ਸਿਰਲੇਖ ਗਲਤ ਹਨ। ਸਮਰਥਿਤ: DOC, DOCX, DOT, DOTX, ODP, ODT, ODS, PPS, PPT, PPTX, XLA, XLS, XLSX, WIZ. False = ਬੰਦ; True = ਚਾਲੂ।"
+ files_chameleon_to_archive: "ਪੁਰਾਲੇਖਾਂ ਅਤੇ ਸੰਕੁਚਿਤ ਫਾਈਲਾਂ ਵਿੱਚ ਗਲਤ ਸਿਰਲੇਖਾਂ ਦਾ ਪਤਾ ਲਗਾਓ। ਸਮਰਥਿਤ: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = ਬੰਦ; True = ਚਾਲੂ।"
+ files_chameleon_to_doc: "ਦਫਤਰੀ ਦਸਤਾਵੇਜ਼ਾਂ ਦੀ ਖੋਜ ਕਰੋ ਜਿਨ੍ਹਾਂ ਦੇ ਸਿਰਲੇਖ ਗਲਤ ਹਨ। ਸਮਰਥਿਤ: DOC, DOCM, DOCX, DOT, DOTM, DOTX, ODF, ODG, ODP, ODS, ODT, OTG, OTP, OTS, OTT, POT, POTM, POTX, PPA, PPAM, PPS, PPSM, PPSX, PPT, PPTM, PPTX, SLDM, SLDX, WIZ, XLA, XLAM, XLM, XLS, XLSB, XLSM, XLSX, XLT, XLTM, XLTX, XLW. False = ਬੰਦ; True = ਚਾਲੂ।"
  files_chameleon_to_img: "ਉਹਨਾਂ ਚਿੱਤਰਾਂ ਦੀ ਖੋਜ ਕਰੋ ਜਿਹਨਾਂ ਦੇ ਸਿਰਲੇਖ ਗਲਤ ਹਨ। ਸਮਰਥਿਤ: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP. False = ਬੰਦ; True = ਚਾਲੂ।"
  files_chameleon_to_pdf: "ਉਹਨਾਂ PDF ਫਾਈਲਾਂ ਦੀ ਖੋਜ ਕਰੋ ਜਿਹਨਾਂ ਦੇ ਸਿਰਲੇਖ ਗਲਤ ਹਨ। False = ਬੰਦ; True = ਚਾਲੂ।"
- files_check_archives: "ਆਰਕਾਈਵ ਦੀ ਸਮੱਗਰੀ ਦੀ ਜਾਂਚ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼? False = ਜਾਂਚ ਨਾ ਕਰੋ; True = ਜਾਂਚ ਕਰੋ [ਡਿਫਾਲਟ]। ਸਮਰਥਿਤ: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZF, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD."
+ files_check_archives: "ਆਰਕਾਈਵ ਦੀ ਸਮੱਗਰੀ ਦੀ ਜਾਂਚ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼? False = ਜਾਂਚ ਨਾ ਕਰੋ; True = ਜਾਂਚ ਕਰੋ [ਡਿਫਾਲਟ]। ਸਮਰਥਿਤ: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, ISO, JAR, LHA/LZH, LZF, LZMA, PHAR, RAR, TAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, Z, ZIP, ZSTD."
  files_corrupted_exe: "ਖਰਾਬ ਫਾਈਲਾਂ ਅਤੇ ਪਾਰਸ ਗਲਤੀਆਂ। False = ਅਣਡਿੱਠ ਕਰੋ; True = ਬਲਾਕ ਕਰੋ [ਡਿਫਾਲਟ]। ਕੀ ਸੰਭਾਵੀ ਤੌਰ 'ਤੇ ਖਰਾਬ PE (ਪੋਰਟੇਬਲ ਐਗਜ਼ੀਕਿਊਟੇਬਲ) ਫਾਈਲਾਂ ਨੂੰ ਖੋਜਣਾ ਅਤੇ ਬਲੌਕ ਕਰਨਾ ਹੈ? ਅਕਸਰ (ਪਰ ਹਮੇਸ਼ਾ ਨਹੀਂ), ਜਦੋਂ PE ਫਾਈਲ ਦੇ ਕੁਝ ਪਹਿਲੂ ਖਰਾਬ ਹੋ ਜਾਂਦੇ ਹਨ ਜਾਂ ਸਹੀ ਢੰਗ ਨਾਲ ਪਾਰਸ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕਦੇ ਹਨ, ਤਾਂ ਇਹ ਵਾਇਰਲ ਲਾਗ ਦਾ ਸੰਕੇਤ ਹੋ ਸਕਦਾ ਹੈ। PE ਫਾਈਲਾਂ ਵਿੱਚ ਵਾਇਰਸਾਂ ਦਾ ਪਤਾ ਲਗਾਉਣ ਲਈ ਜ਼ਿਆਦਾਤਰ ਐਂਟੀ-ਵਾਇਰਸ ਪ੍ਰੋਗਰਾਮਾਂ ਦੁਆਰਾ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਲਈ ਫਾਈਲਾਂ ਨੂੰ ਖਾਸ ਤਰੀਕਿਆਂ ਨਾਲ ਪਾਰਸ ਕਰਨ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ, ਅਤੇ ਜੇਕਰ ਕਿਸੇ ਵਾਇਰਸ ਦੇ ਪ੍ਰੋਗਰਾਮਰ ਨੂੰ ਉਹਨਾਂ ਖਾਸ ਤਰੀਕਿਆਂ ਬਾਰੇ ਪਤਾ ਹੈ, ਤਾਂ ਉਹ ਇਸਨੂੰ ਰੋਕਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਨਗੇ, ਤਾਂ ਜੋ ਉਹਨਾਂ ਦੇ ਵਾਇਰਸ ਦਾ ਪਤਾ ਨਾ ਲੱਗੇ।"
  files_decode_threshold: "ਕੱਚੇ ਡੇਟਾ ਦੀ ਲੰਬਾਈ ਲਈ ਥ੍ਰੈਸ਼ਹੋਲਡ ਜਿਸ ਦੇ ਅੰਦਰ ਡੀਕੋਡ ਕਮਾਂਡਾਂ ਦਾ ਪਤਾ ਲਗਾਇਆ ਜਾਣਾ ਚਾਹੀਦਾ ਹੈ (ਸਕੈਨਿੰਗ ਦੌਰਾਨ ਕੋਈ ਵੀ ਧਿਆਨ ਦੇਣ ਯੋਗ ਕਾਰਗੁਜ਼ਾਰੀ ਸਮੱਸਿਆਵਾਂ ਹੋਣ ਦੀ ਸਥਿਤੀ ਵਿੱਚ)। ਡਿਫਾਲਟ = 512KB. ਜ਼ੀਰੋ ਜਾਂ ਨਲ ਥ੍ਰੈਸ਼ਹੋਲਡ ਨੂੰ ਅਸਮਰੱਥ ਬਣਾਉਂਦਾ ਹੈ (ਫਾਇਲ ਆਕਾਰ ਦੇ ਅਧਾਰ ਤੇ ਅਜਿਹੀ ਕਿਸੇ ਵੀ ਸੀਮਾ ਨੂੰ ਹਟਾਉਣਾ)।"
  files_entropy_filesize_limit: "ਸਾਧਾਰਨ ਡੇਟਾ ਦੀ ਵਰਤੋਂ ਕਰਨ ਵਾਲੇ ਦਸਤਖਤਾਂ ਲਈ ਐਂਟਰੋਪੀ ਫਾਈਲ ਆਕਾਰ ਸੀਮਾ (ਡਿਫਾਲਟ 256KB ਹੈ)। ਜਦੋਂ ਐਂਟਰੋਪੀ ਸੀਮਾ ਅਤੇ ਐਂਟਰੋਪੀ ਫਾਈਲ ਆਕਾਰ ਸੀਮਾ ਦੋਵੇਂ ਪਾਰ ਹੋ ਜਾਂਦੀਆਂ ਹਨ, ਤਾਂ ਗਲਤ ਸਕਾਰਾਤਮਕਤਾ ਦੇ ਜੋਖਮ ਨੂੰ ਘਟਾਉਣ ਲਈ, ਕੁਝ ਦਸਤਖਤ ਜੋ ਸਧਾਰਣ ਡੇਟਾ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹਨ, ਨੂੰ ਅਣਡਿੱਠਾ ਕਰ ਦਿੱਤਾ ਜਾਵੇਗਾ।"
