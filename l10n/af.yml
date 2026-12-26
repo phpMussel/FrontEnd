@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Afrikaans language data (last modified: 2026.12.25).
+# This file: Afrikaans language data (last modified: 2026.12.26).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -77,7 +77,7 @@ config:
  files_allow_leading_trailing_dots: "Laat voorste en agterste kolletjies in lêername toe? Dit kan soms gebruik word om lêers te versteek, of om sommige stelsels te mislei om deurgang van die gids toe te laat. False = Moenie dit toelaat nie [Verstek]. True = Laat dit toe."
  files_archive_file_extensions: "Herkende argieflêeruitbreidings (formaat is CSV; moet slegs byvoeg of verwyder wanneer probleme voorkom; onnodige verwydering kan veroorsaak dat vals positiewes vir argieflêers verskyn, terwyl onnodige byvoeging in wese sal witlys wat jy byvoeg vanaf aanvalspesifieke-opsporing; verander met omsigtigheid; let ook daarop dat dit geen effek het op watter argiewe op inhoudsvlak ontleed kan word en nie). Die lys, soos dit by verstek is, lys die formate wat die meeste oor die meeste stelsels en CMS gebruik word, maar is doelbewus nie noodwendig omvattend nie."
  files_block_control_characters: "Blokkeer enige lêers wat enige beheerkarakters bevat (behalwe nuwe reëls)? As jy net gewone teks oplaai, kan jy hierdie opsie aanskakel om bykomende beskerming aan jou stelsel te bied. As jy egter enigiets anders as gewone teks oplaai, kan dit lei tot vals positiewe as jy dit aanskakel. False = Moenie blokkeer nie [Verstek]; True = Blokkeer."
- files_block_encrypted_archives: "Bespeur en blokkeer geënkripteerde argiewe? Omdat phpMussel nie die inhoud van geënkripteerde argiewe kan skandeer nie, is dit moontlik dat argiefkodering deur 'n aanvaller gebruik kan word as 'n manier om phpMussel, anti-virus skandeerders en ander sulke beskermings te omseil. Deur phpMussel opdrag te gee om enige argiewe wat dit ontdek om geënkripteer te blokkeer, kan moontlik help om enige risiko verbonde aan hierdie sulke moontlikhede te verminder. False = Nee; True = Ja [Verstek]."
+ files_block_encrypted_archives: "Bespeur en blokkeer geënkripteerde argiewe en ander geënkripteerde houers (soos wagwoordbeskermde PDF-dokumente en Microsoft Office-dokumente)? Omdat phpMussel nie die inhoud van geënkripteerde argiewe en houers kan skandeer nie, is dit moontlik dat enkripsie deur 'n aanvaller gebruik kan word as 'n manier om phpMussel, anti-virus skandeerders en ander sulke beskermings te omseil. Die blokkering hiervan kan help om sulke risiko's te verminder. Wanneer hulle nie geblokkeer is nie, word die skandering as slegs gedeeltelik gerapporteer. False = Nee; True = Ja [Verstek]."
  files_block_macros: "Probeer om enige lêers wat makro's bevat te blokkeer? Sommige tipes dokumente en sigblaaie kan uitvoerbare makro's bevat, wat dus 'n gevaarlike potensiële wanwarevektor verskaf. False = Moenie blokkeer nie [Verstek]; True = Blokkeer."
  files_can_contain_php_file_extensions: "Lys van lêeruitbreidings wat toegelaat word om PHP-kode te bevat, geskei deur kommas. Wanneer dit geaktiveer is, sal lêers wat PHP-kode bevat, waarvan die uitbreidings nie op hierdie lys is nie, bespeur word as PHP-verkleurmannetjiesaanvalle."
  files_chameleon_from_exe: "Soek vir uitvoerbare opskrifte in lêers wat nóg uitvoerbare nóg erkende argiewe is en vir uitvoerbare items waarvan die opskrifte verkeerd is. False = Af; True = Aan."

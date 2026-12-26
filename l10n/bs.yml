@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bosnian language data (last modified: 2026.12.25).
+# This file: Bosnian language data (last modified: 2026.12.26).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -77,7 +77,7 @@ config:
  files_allow_leading_trailing_dots: "Dozvoliti vodeće i zadnje tačke u nazivima datoteka? Ovo se ponekad može koristiti za sakrivanje datoteka ili za prevariti neke sisteme da dozvole prelazak preko direktorija. False/Lažno = Ne dozvoli [Zadano]. True/Istinito = Dozvoli."
  files_archive_file_extensions: "Prepoznate ekstenzije arhivskih datoteka (format je CSV; treba dodati ili ukloniti samo kada se pojave problemi; nepotrebno uklanjanje može uzrokovati pojavu lažnih rezultata za arhivske datoteke, dok će nepotrebni dodaci u suštini staviti na bijelu listu ono što dodajete iz detekcije specifičnog za napad; modificirajte s oprezom; također imajte na umu da ovo nema utjecaja na to koje arhive mogu, a koje ne mogu biti analizirane na nivou sadržaja). Lista, kao što je podrazumevano, navodi one formate koji se najčešće koriste u većini sistema i CMS-a, ali namerno nije nužno sveobuhvatna."
  files_block_control_characters: "Blokirati sve datoteke koje sadrže bilo koje kontrolne znakove (osim novih redova)? Ako otpremate <strong><em>SAMO</em></strong> običan tekst, onda omogućavanje ove opcije može pružiti dodatnu zaštitu vašem sistemu. Međutim, ako otpremate bilo što osim običnog teksta, omogućavanje ove opcije može dovesti do lažnih pozitivnih rezultata. False/Lažno = Ne blokiraj [Zadano]; True/Istinito = Blokiraj."
- files_block_encrypted_archives: "Otkriti i blokirati šifrirane arhive? Budući da phpMussel nije u stanju da skenira sadržaj šifrovanih arhiva, moguće je da napadač koristi šifrovanje arhive kao način pokušaja da zaobiđe phpMussel, antivirusne skenere i druge takve zaštite. Upućivanje phpMusselu da blokira sve arhive za koje otkrije da su šifrirane moglo bi potencijalno pomoći u smanjenju takvog rizika. False/Lažno = Ne; True/Istinito = Da [Zadano]."
+ files_block_encrypted_archives: "Otkriti i blokirati šifriranih arhiva i drugih šifriranih kontejnera (kao što su PDF dokumenti zaštićeni lozinkom i Microsoft Office dokumenti)? Budući da phpMussel nije u stanju da skenira sadržaj šifriranih arhiva i kontejnera, moguće je da napadač koristi šifriranje kao način pokušaja da zaobiđe phpMussel, antivirusne skenere i druge takve zaštite. Blokiranje ovoga moglo bi pomoći u smanjenju takvih rizika. Kada nisu blokirani, skeniranje se prijavljuje kao samo djelimično. False/Lažno = Ne; True/Istinito = Da [Zadano]."
  files_block_macros: "Pokušati blokirati sve datoteke koje sadrže makroe? Neke vrste dokumenata i tabela mogu sadržavati izvršne makroe, što predstavlja opasan potencijalni vektor zlonamjernog softvera. False/Lažno = Ne blokiraj [Zadano]; True/Istinito = Blokiraj."
  files_can_contain_php_file_extensions: "Lista ekstenzija datoteka kojima je dozvoljeno da sadrže PHP kod, odvojenih zarezima. Ako je detekcija PHP kameleonskog napada omogućena, datoteke koje sadrže PHP kod, koje imaju ekstenzije koje nisu na ovoj listi, biće otkrivene kao PHP kameleon napadi."
  files_chameleon_from_exe: "Potražite zaglavlja izvršnih datoteka u datotekama koje nisu ni izvršne ni priznate arhive i izvršne datoteke čija su zaglavlja netačna. False/Lažno = Onemogućeno; True/Istinito = Omogućeno."

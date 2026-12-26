@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Latvian language data (last modified: 2026.12.25).
+# This file: Latvian language data (last modified: 2026.12.26).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -76,7 +76,7 @@ config:
  files_allow_leading_trailing_dots: "Vai failu nosaukumos atļaut vadošos un beigu punktus? Dažreiz to var izmantot, lai slēptu failus vai arī pievilinātu dažas sistēmas, ļaujot direktoriju šķērsošanai. False (Nepatiess) = Neļauj [Noklusējuma]. True (Patiess) = Ļauj."
  files_archive_file_extensions: "Atzīti arhīva failu paplašinājumi (formāts ir CSV; vajadzētu pievienot vai noņemt tikai tad, kad rodas problēmas; nevajadzīga noņemšana var izraisīt nepatiesi pozitīvu rezultātu parādīšanos arhīva failos, tā kā nevajadzīga pievienošana efektīvi iekļaus baltajā sarakstā to, ko pievienojat pret uzbrukuma specifisko atklāšanu; modificēt piesardzīgi; ņemiet vērā arī to, ka tas neietekmē to, kurus arhīvus var un nevar analizēt satura līmenī). Šajā noklusējuma sarakstā ir uzskaitīti formāti, kurus visbiežāk izmanto lielākajā daļā sistēmu un CMS, bet ar nodomu tas nebūt nav visaptverošs."
  files_block_control_characters: "Vai bloķēt failus, kas satur kontroles zīmes (izņemot jaunrindas)? Ja augšupielādējat <strong><em>TIKAI</em></strong> vienkāršu tekstu, varat ieslēgt šo opciju, lai jūsu sistēmai nodrošinātu papildu aizsardzību. Tomēr, ja augšupielādējat kaut ko citu, nevis vienkāršu tekstu, ieslēdzot to, iespējams, tiek iegūti nepatiesi pozitīvu. False (Nepatiess) = Nebloķējiet [Noklusējuma]; True (Patiess) = Bloķējiet."
- files_block_encrypted_archives: "Atklāt un bloķēt šifrētus arhīvus? Uzskatot par phpMussel nevar skenēt šifrētu arhīvu saturu, iespējams, ka uzbrucējs var izmantot arhīva šifrēšanu, lai mēģinātu apiet phpMussel, pretvīrusu skenerus un citas šādas aizsardzības. Uzdot phpMussel bloķēt visus arhīvus, kurus tā atklāj par šifrētu, iespējams, varētu samazināt risku, kas saistīts ar šīm šādām iespējām. False (Nepatiess) = Nē; True (Patiess) = Jā [Noklusējuma]."
+ files_block_encrypted_archives: "Atklāt un bloķēt šifrētus arhīvus un citus šifrētus konteinerus (piemēram, ar paroli aizsargātus PDF dokumentus un Microsoft Office dokumentus)? Uzskatot par phpMussel nevar skenēt šifrētu arhīvu un konteineru saturu, iespējams, ka uzbrucējs var izmantot šifrēšana, lai mēģinātu apiet phpMussel, pretvīrusu skenerus un citas šādas aizsardzības. To bloķēšana varētu palīdzēt samazināt šādus riskus. Ja tie netiek bloķēti, skenēšana tiek uzrādīta kā tikai daļēja. False (Nepatiess) = Nē; True (Patiess) = Jā [Noklusējuma]."
  files_block_macros: "Vai mēģināt bloķēt failus, kas satur makro? Dažos dokumentu un izklājlapu veidos var saturēt izpildāmie makro, tādējādi nodrošinot bīstamu potenciālo ļaunprātīgas programmatūras vektoru. False (Nepatiess) = Nebloķējiet [Noklusējuma]; True (Patiess) = Bloķējiet."
  files_can_contain_php_file_extensions: "Failu paplašinājumu saraksts, kuriem atļauts saturēt PHP kodu, atdalīts ar komatiem. Ja ir iespējota PHP hameleona uzbrukuma noteikšana, faili, kas satur PHP kodu un kuru paplašinājumi nav šajā sarakstā, tiks atklāti kā PHP hameleonu uzbrukumi."
  files_chameleon_from_exe: "Meklējiet izpildāmās galvenes failos, kas nav izpildāmi un nav atzīti arhīvi, un meklējiet izpildāmās failos, kuru galvenes nav pareizas. False (Nepatiess) = Atspējots; True (Patiess) = Iespējots."
