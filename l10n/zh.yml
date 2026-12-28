@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data (last modified: 2026.12.26).
+# This file: Chinese language data (last modified: 2026.12.28).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -83,9 +83,15 @@ config:
  core_log_rotation_limit:
   zh-Hans: "日志轮转限制了任意时刻允许存在的日志文件数量。 当创建新的日志文件时，如果日志文件总数超过指定的限制，将执行指定的操作。 您可以在此处指定所需的限制。 值为 0 将禁用日志轮转。"
   zh-Hant: "日誌輪替限制了任意時刻允許存在的日誌檔案數量。 當建立新的日誌檔案時，如果日誌檔案總數超過指定的限制，將執行指定的操作。 您可以在此處指定所需的限制。 值為 0 將停用日誌輪替。"
- core_maintenance_mode: {"zh-Hans": "启用维护模式？ True（真） = 是； False（假） = 否【默认】。 除前端外，停用所有功能。 有时在更新 CMS、框架等时会很有用。", "zh-Hant": "啟用維護模式？ True（真） = 是； False（假） = 否【預設】。 除前端外，停用所有功能。 有時在更新 CMS、框架等時會很有用。"}
- core_outbound_request_log: {"zh-Hans": "用于记录任何出站请求结果的文件。 请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄任何出站請求結果的檔案。 請指定一個檔案名稱，或留空以停用。"}
- core_request_proxy: {"zh-Hans": "如果您希望通过代理发送出站请求，请在此处指定该代理。 否则，请留空。", "zh-Hant": "如果您希望透過代理傳送出站請求，請在此處指定該代理。 否則，請留空。"}
+ core_maintenance_mode:
+  zh-Hans: "启用维护模式？ True（真） = 是； False（假） = 否【默认】。 除前端外，停用所有功能。 有时在更新 CMS、框架等时会很有用。"
+  zh-Hant: "啟用維護模式？ True（真） = 是； False（假） = 否【預設】。 除前端外，停用所有功能。 有時在更新 CMS、框架等時會很有用。"
+ core_outbound_request_log:
+  zh-Hans: "用于记录任何出站请求结果的文件。 请指定一个文件名，或留空以禁用。"
+  zh-Hant: "用於記錄任何出站請求結果的檔案。 請指定一個檔案名稱，或留空以停用。"
+ core_request_proxy:
+  zh-Hans: "如果您希望通过代理发送出站请求，请在此处指定该代理。 否则，请留空。"
+  zh-Hant: "如果您希望透過代理傳送出站請求，請在此處指定該代理。 否則，請留空。"
  core_request_proxyauth:
   zh-Hans: "如果通过代理发送出站请求，且该代理需要用户名和密码，请在此处指定该用户名和密码（例如，<code>user:pass</code>）。 否则，请留空。"
   zh-Hant: "如果透過代理傳送出站請求，且該代理需要使用者名稱和密碼，請在此處指定該使用者名稱和密碼（例如，<code>user:pass</code>）。 否則，請留空。"
@@ -105,7 +111,9 @@ config:
   zh-Hant: "當日誌檔案達到一定大小時是否截斷？ 該值為日誌檔案在被截斷前允許增長到的最大大小，單位為 B/KB/MB/GB/TB。 預設值 0KB 會停用截斷（日誌檔案可以無限增長）。 注意：適用於單個日誌檔案！ 日誌檔案的大小不合併計算。"
  experimental: {"zh-Hans": "不稳定/实验性功能！", "zh-Hant": "不穩定/實驗性功能！"}
  files: {"zh-Hans": "扫描时如何处理文件的具体细节。", "zh-Hant": "掃描時如何處理檔案的具體細節。"}
- files_allow_leading_trailing_dots: {"zh-Hans": "允许文件名中使用前导点和尾随点吗？ 这有时可用于隐藏文件，或诱使某些系统允许目录遍历。 False（假） = 不允许【默认】； True（真） = 允许。", "zh-Hant": "允許檔案名稱中使用前導點和尾隨點嗎？ 這有時可用於隱藏檔案，或誘使某些系統允許目錄遍歷。 False（假） = 不允許【預設】； True（真） = 允許。"}
+ files_allow_leading_trailing_dots:
+  zh-Hans: "允许文件名中使用前导点和尾随点吗？ 这有时可用于隐藏文件，或诱使某些系统允许目录遍历。 False（假） = 不允许【默认】； True（真） = 允许。"
+  zh-Hant: "允許檔案名稱中使用前導點和尾隨點嗎？ 這有時可用於隱藏檔案，或誘使某些系統允許目錄遍歷。 False（假） = 不允許【預設】； True（真） = 允許。"
  files_archive_file_extensions:
   zh-Hans: "可识别的压缩包文件扩展名（格式为 CSV；仅应在出现问题时才增删；不必要的删除可能导致压缩包文件出现误报，而不必要的添加则实质上会把您所添加的扩展名从针对攻击的检测中列入白名单；修改时请务必谨慎；另请注意，这不会影响哪些压缩包可以在内容层面进行分析）。 默认列表列出了大多数系统和 CMS 中最常用的格式，但有意不追求全面。"
   zh-Hant: "可識別的壓縮檔副檔名（格式為 CSV；僅應在出現問題時才增刪；不必要的刪除可能導致壓縮檔檔案出現誤報，而不必要的新增則實質上會把您所新增的副檔名從針對攻擊的偵測中列入白名單；修改時請務必謹慎；另請注意，這不會影響哪些壓縮檔可以在內容層面進行分析）。 預設清單列出了大多數系統和 CMS 中最常用的格式，但有意不追求全面。"
@@ -160,17 +168,21 @@ config:
  files_filesize_limit:
   zh-Hans: "文件大小限制，单位为 KB。 65536 = 64MB【默认】；0 = 无限制（始终列入灰名单）。 可接受任何（正）数值。 当您的 PHP 配置限制了一个进程可占用的内存量，或您的 PHP 配置限制了上传文件的大小时，此设置可能会很有用。"
   zh-Hant: "檔案大小限制，單位為 KB。 65536 = 64MB【預設】；0 = 無限制（始終列入灰名單）。 可接受任何（正）數值。 當您的 PHP 設定限制了一個處理程序可佔用的記憶體量，或您的 PHP 設定限制了上傳檔案的大小時，此設定可能會很有用。"
- files_filesize_response: {"zh-Hans": "如何处理超过文件大小限制的文件（如果存在限制）。 False（假） = 白名单； True（真） = 黑名单【默认】。", "zh-Hant": "如何處理超過檔案大小限制的檔案（如果存在限制）。 False（假） = 白名單； True（真） = 黑名單【預設】。"}
- files_filetype_archives: {"zh-Hans": "将文件类型黑名单/白名单沿用到压缩包内容吗？ False（假） = 否（仅将所有内容列入灰名单）【默认】； True（真） = 是。", "zh-Hant": "將檔案類型黑名單/白名單沿用到壓縮檔內容嗎？ False（假） = 否（僅將所有內容列入灰名單）【預設】； True（真） = 是。"}
+ files_filesize_response:
+  zh-Hans: "如何处理超过文件大小限制的文件（如果存在限制）。 False（假） = 白名单； True（真） = 黑名单【默认】。"
+  zh-Hant: "如何處理超過檔案大小限制的檔案（如果存在限制）。 False（假） = 白名單； True（真） = 黑名單【預設】。"
+ files_filetype_archives:
+  zh-Hans: "将文件类型黑名单/白名单沿用到压缩包内容吗？ False（假） = 否（仅将所有内容列入灰名单）【默认】； True（真） = 是。"
+  zh-Hant: "將檔案類型黑名單/白名單沿用到壓縮檔內容嗎？ False（假） = 否（僅將所有內容列入灰名單）【預設】； True（真） = 是。"
  files_filetype_blacklist: {"zh-Hans": "黑名单：", "zh-Hant": "黑名單："}
  files_filetype_greylist: {"zh-Hans": "灰名单：", "zh-Hant": "灰名單："}
  files_filetype_whitelist: {"zh-Hans": "白名单：", "zh-Hant": "白名單："}
  files_max_decompressed_entry_size:
-  zh-Hans: "当 phpMussel 扫描压缩文件（GZ、BZ、LZF）以及 PDF 文档或 OLE 复合文件（例如旧版 Microsoft Office 文档）的内容时，其中任何单个内容项在解压或解码后所允许达到的最大尺寸。 超出此尺寸的内容会被截断。 默认值 = 32MB。 设置为零或更小的值将恢复为默认值（之所以刻意不提供“无限制”的选项，是因为那样会使 phpMussel 容易受到“解压缩炸弹”攻击）。 扫描过程所需的内存约为待扫描数据量的数倍；因此，与 scannable_threshold 指令类似，该值不应超过分配给 PHP 的内存总量的五分之一左右（若 PHP 可用内存较少，phpMussel 会自动调低此限制）。 此数值不应超过总大小限制。"
-  zh-Hant: "當 phpMussel 掃描壓縮檔案（GZ、BZ、LZF）以及 PDF 文件或 OLE 複合檔案（例如舊版 Microsoft Office 文件）時，單一內容項目經解壓縮或解碼後所能達到的最大大小。 超過此大小的內容將在此處被截斷。 預設值 = 32MB。 設定為 0 或更小的值將恢復為預設值（刻意不提供「無限制」選項，是因為這會讓 phpMussel 暴露於「解壓縮炸彈」攻擊之中）。 由於掃描過程所需的記憶體量約為待掃描資料量的數倍，因此——如同 scannable_threshold 設定——此數值不應超過分配給 PHP 記憶體總量的五分之一左右（若 PHP 可用的記憶體不足，phpMussel 會自動調降此限制）。 此數值不應超過總大小上限。"
+  zh-Hans: "当 phpMussel 扫描压缩文件（例如 GZ、BZ、XZ、Zstandard、LZMA、Z 和 LZF）、归档文件（如 ZIP、RAR、7Z、CAB、ISO、LHA、PHAR 和 AR）中的文件以及 PDF 文档或 OLE 复合文件（例如旧版 Microsoft Office 文档）的内容时，其中任何单个内容项在解压或解码后所允许达到的最大尺寸。 TAR 归档文件不受影响，因为其中的内容并未经过压缩。 超出此尺寸的内容会被截断。 默认值 = 32MB。 设置为零或更小的值将恢复为默认值（之所以刻意不提供“无限制”的选项，是因为那样会使 phpMussel 容易受到“解压缩炸弹”攻击）。 扫描过程所需的内存约为待扫描数据量的数倍；因此，与 scannable_threshold 指令类似，该值不应超过分配给 PHP 的内存总量的五分之一左右（若 PHP 可用内存较少，phpMussel 会自动调低此限制）。 此数值不应超过总大小限制。"
+  zh-Hant: "當 phpMussel 掃描壓縮檔案（例如 GZ、BZ、XZ、Zstandard、LZMA、Z 和 LZF）、壓縮檔（例如 ZIP、RAR、7Z、CAB、ISO、LHA、PHAR 和 AR）內的檔案以及 PDF 文件或 OLE 複合檔案（例如舊版 Microsoft Office 文件）時，單一內容項目經解壓縮或解碼後所能達到的最大大小。 TAR 封存檔不受影響，因為其中的內容並未經過壓縮。 超過此大小的內容將在此處被截斷。 預設值 = 32MB。 設定為 0 或更小的值將恢復為預設值（刻意不提供「無限制」選項，是因為這會讓 phpMussel 暴露於「解壓縮炸彈」攻擊之中）。 由於掃描過程所需的記憶體量約為待掃描資料量的數倍，因此——如同 scannable_threshold 設定——此數值不應超過分配給 PHP 記憶體總量的五分之一左右（若 PHP 可用的記憶體不足，phpMussel 會自動調降此限制）。 此數值不應超過總大小上限。"
  files_max_decompressed_total_size:
-  zh-Hans: "当 phpMussel 扫描单个 PDF 文档或 OLE 复合文件（例如旧版 Microsoft Office 文档）时，从该文件中提取出的所有内容在解压或解码后，其总大小所允许达到的最大值。 达到此大小后，后续内容将不再被提取。 默认值 = 128MB。 值为零或更小将恢复为默认值。 此指令旨在防止小型文件在解码时占用过多内存。 此外，PDF 文档还会受到 PHP 可用内存的限制。"
-  zh-Hant: "當 phpMussel 掃描單一 PDF 文件或 OLE 複合檔案（例如舊版 Microsoft Office 文件）時，從該檔案中提取出的所有內容，在解壓縮或解碼後，其合計大小的上限。 一旦達到此大小，後續內容將不再被擷取。 預設值 = 128MB。 數值為零或更小，將會還原為預設值。 此指令旨在防止小型檔案在解碼時耗用過多記憶體。 此外，PDF 文件還會受到 PHP 可用記憶體量的限制。"
+  zh-Hans: "当 phpMussel 扫描单个归档文件（例如 ZIP、RAR、7Z、CAB、ISO、LHA、PHAR 或 AR）、PDF 文档或 OLE 复合文件（例如旧版 Microsoft Office 文档）时，从该文件中提取出的所有内容在解压或解码后，其总大小所允许达到的最大值。 达到此大小后，后续内容将不再被提取。 默认值 = 128MB。 值为零或更小将恢复为默认值。 此指令旨在防止小型文件在解码时占用过多内存。 此外，PDF 文档还会受到 PHP 可用内存的限制。"
+  zh-Hant: "當 phpMussel 掃描單一壓縮檔（例如 ZIP、RAR、7Z、CAB、ISO、LHA、PHAR 或 AR）、PDF 文件或 OLE 複合檔案（例如舊版 Microsoft Office 文件）時，從該檔案中提取出的所有內容，在解壓縮或解碼後，其合計大小的上限。 一旦達到此大小，後續內容將不再被擷取。 預設值 = 128MB。 數值為零或更小，將會還原為預設值。 此指令旨在防止小型檔案在解碼時耗用過多記憶體。 此外，PDF 文件還會受到 PHP 可用記憶體量的限制。"
  files_max_files_in_archives: {"zh-Hans": "在中断扫描之前，从压缩包内扫描的最大文件数。 默认 = 0（无上限）。", "zh-Hant": "在中斷掃描之前，從壓縮檔內掃描的最大檔案數。 預設 = 0（無上限）。"}
  files_max_recursion: {"zh-Hans": "压缩包的最大递归深度限制。 默认 = 3。", "zh-Hant": "壓縮檔的最大遞迴深度限制。 預設 = 3。"}
  files_only_allow_images:
@@ -180,8 +192,12 @@ config:
   zh-Hans: "phpMussel 被允许读取和扫描的原始数据长度阈值（以防扫描时出现任何明显的性能问题）。 默认 = 32MB。 值为零或空将禁用该阈值。 通常，此值不应小于您希望并预期服务器或网站接收的上传文件的平均大小，不应大于 <code>filesize_limit</code> 指令，也不应大于通过“php.ini”配置文件授予 PHP 的总可用内存分配的大约五分之一。 此指令旨在防止 phpMussel 占用过多内存（否则会导致其无法成功扫描超过某一大小的文件）。"
   zh-Hant: "phpMussel 被允許讀取和掃描的原始資料長度閾值（以防掃描時出現任何明顯的效能問題）。 預設 = 32MB。 值為零或空將停用該閾值。 通常，此值不應小於您希望並預期伺服器或網站接收的上傳檔案的平均大小，不應大於 <code>filesize_limit</code> 指令，也不應大於透過「php.ini」設定檔授予 PHP 的總可用記憶體分配的大約五分之一。 此指令旨在防止 phpMussel 佔用過多記憶體（否則會導致其無法成功掃描超過某一大小的檔案）。"
  frontend: "前端配置。"
- frontend_custom_footer: {"zh-Hans": "在所有前端页面的最底部以 HTML 形式插入。如果您想在所有此类页面中包含法律声明、联系链接、业务信息或类似内容，这会很有用。", "zh-Hant": "在所有前端頁面的最底部以 HTML 形式插入。如果您想在所有此類頁面中包含法律聲明、聯絡連結、業務資訊或類似內容，這會很有用。"}
- frontend_custom_header: {"zh-Hans": "在所有前端页面的最开头以 HTML 形式插入。如果您想在所有此类页面中包含网站徽标、个性化页头、脚本或类似内容，这会很有用。", "zh-Hant": "在所有前端頁面的最開頭以 HTML 形式插入。如果您想在所有此類頁面中包含網站標誌、個人化頁首、指令碼或類似內容，這會很有用。"}
+ frontend_custom_footer:
+  zh-Hans: "在所有前端页面的最底部以 HTML 形式插入。 如果您想在所有此类页面中包含法律声明、联系链接、业务信息或类似内容，这会很有用。"
+  zh-Hant: "在所有前端頁面的最底部以 HTML 形式插入。 如果您想在所有此類頁面中包含法律聲明、聯絡連結、業務資訊或類似內容，這會很有用。"
+ frontend_custom_header:
+  zh-Hans: "在所有前端页面的最开头以 HTML 形式插入。 如果您想在所有此类页面中包含网站徽标、个性化页头、脚本或类似内容，这会很有用。"
+  zh-Hant: "在所有前端頁面的最開頭以 HTML 形式插入。 如果您想在所有此類頁面中包含網站標誌、個人化頁首、指令碼或類似內容，這會很有用。"
  frontend_default_algo: {"zh-Hans": "定义今后所有密码和会话要使用的算法。", "zh-Hant": "定義今後所有密碼和會話要使用的演算法。"}
  frontend_frontend_log: {"zh-Hans": "用于记录前端登录尝试的文件。请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄前端登入嘗試的檔案。請指定一個檔案名稱，或留空以停用。"}
  frontend_magnification: {"zh-Hans": "字体放大。默认值 = 1。", "zh-Hant": "字型放大。預設值 = 1。"}
