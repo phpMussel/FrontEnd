@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data (last modified: 2026.12.28).
+# This file: Chinese language data (last modified: 2026.12.29).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -28,32 +28,32 @@ Glossary: !lazy
  Entries:
   假阳性/假陽性:
    zh-Hans: |
-    进行测试时，如果结果为“阳性”（即测试条件为真），但预期应为“阴性”（即测试结果有误），则称为“假阳性”。 <em>英语：“false positive”。 或者也可以说：“假阳性错误”、“虚假警报”、“误报”、“虚惊”。</em>
-    一些相关术语包括“真阳性”、“真阴性”和“假阴性”。 <em>英语：“true positive”、“true negative”、“false negative”。</em> “真阳性”是指检测结果和实际情况均为真（或“阳性”），而“真阴性”是指检测结果和实际情况均为假（或“阴性”）。 “真阳性”或“真阴性”被认为是“正确的推断”。
-    “假阳性”的反义词是“假阴性”。 当检测结果为“阴性”，但预期应为“阳性”时，这就是“假阴性”。
-    在phpMussel 的语境下，这些术语通常指phpMussel 能否正确地将文件识别为安全或有害。 例如，把完全无害的文件识别为威胁，这属于“假阳性”；反过来，把危险文件（因恶意软件、勒索软件、病毒感染等原因而危险）识别为安全文件，这属于“假阴性”。 phpMussel 在扫描文件时，会根据其配置和可用的特征码文件做出判断。 对于上传处理程序，“阳性”通常意味着上传被阻止。
+    进行测试时，如果结果为“阳性”（即测试条件为真），但预期应为“阴性”（即测试结果有误），则称为“假阳性”。<em>英语：“false positive”。或者也可以说：“假阳性错误”、“虚假警报”、“误报”、“虚惊”。</em>
+    一些相关术语包括“真阳性”、“真阴性”和“假阴性”。<em>英语：“true positive”、“true negative”、“false negative”。</em> “真阳性”是指检测结果和实际情况均为真（或“阳性”），而“真阴性”是指检测结果和实际情况均为假（或“阴性”）。“真阳性”或“真阴性”被认为是“正确的推断”。
+    “假阳性”的反义词是“假阴性”。当检测结果为“阴性”，但预期应为“阳性”时，这就是“假阴性”。
+    在 phpMussel 的语境下，这些术语通常指 phpMussel 能否正确地将文件识别为安全或有害。例如，把完全无害的文件识别为威胁，这属于“假阳性”；反过来，把危险文件（因恶意软件、勒索软件、病毒感染等原因而危险）识别为安全文件，这属于“假阴性”。phpMussel 在扫描文件时，会根据其配置和可用的特征码文件做出判断。对于上传处理程序，“阳性”通常意味着上传被阻止。
     | | 文件实际安全（**不应**阻止上传） | 文件实际危险（**应**阻止上传） |
     | 文件被识别为安全（**未**阻止上传） | 真阴性（正确的推断） | 漏检（或假阴性） |
     | 文件被识别为危险（**已**阻止上传） | 假阳性 | 真阳性（正确的推断） |
-    如果遇到假阳性，您可以向phpMussel 的问题跟踪系统报告。
+    如果遇到假阳性，您可以向 phpMussel 的问题跟踪系统报告。
    zh-Hant: |
-    進行測試時，如果結果為「陽性」（即測試條件為真），但預期應為「陰性」（即測試結果有誤），則稱為「假陽性」。 <em>英語：「false positive」。 或者也可以說：「假陽性錯誤」、「虛假警報」、「誤報」、「虛驚」。</em>
-    一些相關術語包括「真陽性」、「真陰性」和「假陰性」。 <em>英語：「true positive」、「true negative」、「false negative」。</em> 「真陽性」是指檢測結果及實際情況均為真（或「陽性」），而「真陰性」是指檢測結果及實際情況均為假（或「陰性」）。 「真陽性」或「真陰性」被認為是「正確的推斷」。
-    「假陽性」的反義詞是「假陰性」。 當檢測結果為「陰性」，但預期應為「陽性」時，這就是「假陰性」。
-    在phpMussel 的語境下，這些術語通常指phpMussel 能否正確地將檔案識別為安全或有害。 例如，把完全無害的檔案識別為威脅，這屬於「假陽性」；反過來，把危險檔案（因惡意軟體、勒索軟體、病毒感染等原因而危險）識別為安全檔案，這屬於「假陰性」。 phpMussel 在掃描檔案時，會根據其設定和可用的特徵碼檔案做出判斷。 對於上傳處理常式，「陽性」通常意味著上傳被阻止。
+    進行測試時，如果結果為「陽性」（即測試條件為真），但預期應為「陰性」（即測試結果有誤），則稱為「假陽性」。<em>英語：「false positive」。或者也可以說：「假陽性錯誤」、「虛假警報」、「誤報」、「虛驚」。</em>
+    一些相關術語包括「真陽性」、「真陰性」和「假陰性」。<em>英語：「true positive」、「true negative」、「false negative」。</em> 「真陽性」是指檢測結果及實際情況均為真（或「陽性」），而「真陰性」是指檢測結果及實際情況均為假（或「陰性」）。「真陽性」或「真陰性」被認為是「正確的推斷」。
+    「假陽性」的反義詞是「假陰性」。當檢測結果為「陰性」，但預期應為「陽性」時，這就是「假陰性」。
+    在 phpMussel 的語境下，這些術語通常指 phpMussel 能否正確地將檔案識別為安全或有害。例如，把完全無害的檔案識別為威脅，這屬於「假陽性」；反過來，把危險檔案（因惡意軟體、勒索軟體、病毒感染等原因而危險）識別為安全檔案，這屬於「假陰性」。phpMussel 在掃描檔案時，會根據其設定和可用的特徵碼檔案做出判斷。對於上傳處理常式，「陽性」通常意味著上傳被阻止。
     | | 檔案實際安全（**不應**阻止上傳） | 檔案實際危險（**應**阻止上傳） |
     | 檔案被識別為安全（**未**阻止上傳） | 真陰性（正確的推斷） | 漏檢（或假陰性） |
     | 檔案被識別為危險（**已**阻止上傳） | 假陽性 | 真陽性（正確的推斷） |
-    如果遇到假陽性，您可以向phpMussel 的問題追蹤系統回報。
+    如果遇到假陽性，您可以向 phpMussel 的問題追蹤系統回報。
   特征码/特徵碼:
    zh-Hans: |
-    在phpMussel 的语境下，特征码（英文为“signature”）指的是用于识别恶意文件、已知攻击向量及其他此类威胁的数据（类似于一种数字指纹）。
+    在 phpMussel 的语境下，特征码（英文为“signature”）指的是用于识别恶意文件、已知攻击向量及其他此类威胁的数据（类似于一种数字指纹）。
     这类数据通常以校验和、哈希值，或经中和处理并以十六进制编码的文件片段或攻击向量片段的形式出现，并附有标签，有时还会附有其他元数据用于描述和说明其上下文。
-    特征码通常集中存储在特征码文件中。 phpMussel 需要这些特征码文件才能检测病毒、木马及其他各种威胁。
+    特征码通常集中存储在特征码文件中。phpMussel 需要这些特征码文件才能检测病毒、木马及其他各种威胁。
    zh-Hant: |
-    在phpMussel 的語境下，特徵碼（英文為「signature」）指的是用於識別惡意檔案、已知攻擊向量及其他此類威脅的資料（類似於一種數位指紋）。
+    在 phpMussel 的語境下，特徵碼（英文為「signature」）指的是用於識別惡意檔案、已知攻擊向量及其他此類威脅的資料（類似於一種數位指紋）。
     這類資料通常以校驗和、雜湊值，或經中和處理並以十六進位編碼的檔案片段或攻擊向量片段的形式出現，並附有標籤，有時還會附有其他中繼資料用於描述和說明其上下文。
-    特徵碼通常集中儲存在特徵碼檔案中。 phpMussel 需要這些特徵碼檔案才能偵測病毒、木馬及其他各種威脅。
+    特徵碼通常集中儲存在特徵碼檔案中。phpMussel 需要這些特徵碼檔案才能偵測病毒、木馬及其他各種威脅。
  Indexes:
   [假阴性/假陰性, 假阳性/假陽性, 真阴性/真陰性, 真阳性/真陽性]: "false_positive"
   特征码/特徵碼: "signature"
@@ -65,139 +65,139 @@ checkbox:
  Delete orphaned values: {"zh-Hans": "删除孤立值。", "zh-Hant": "刪除孤立值。"}
 config:
  core: {"zh-Hans": "常规配置（任何不属于其他类别的核心配置）。", "zh-Hant": "一般設定（任何不屬於其他類別的核心設定）。"}
- core_default_timeout: {"zh-Hans": "用于外部请求的默认超时？ 默认 = 12 秒。", "zh-Hant": "用於外部請求的預設逾時？ 預設 = 12 秒。"}
+ core_default_timeout: {"zh-Hans": "用于外部请求的默认超时？默认 = 12 秒。", "zh-Hant": "用於外部請求的預設逾時？預設 = 12 秒。"}
  core_delete_on_sight:
-  zh-Hans: "启用此指令将指示脚本立即尝试删除任何被扫描到的、符合任何检测标准（无论是否通过特征码或其他方式）的上传文件。 被判定为“干净”的文件不会被处理。 对于压缩包，整个压缩包将被删除，无论违规文件是否只是压缩包内多个文件中的一个。 对于文件上传扫描，通常无需启用此指令，因为通常情况下，PHP 在执行结束后会自动清除其缓存内容，这意味着除非文件已被移动、复制或删除，否则通过 PHP 上传到服务器的文件通常会被删除。 此处添加此指令，是为了给那些 PHP 副本可能不总是按预期方式运行的用户提供额外的安全措施。 False（假） = 扫描后保留文件【默认】； True（真） = 扫描后，若文件不干净则立即删除。"
-  zh-Hant: "啟用此指令將指示指令碼立即嘗試刪除任何被掃描到的、符合任何偵測標準（無論是否透過特徵碼或其他方式）的上傳檔案。 被判定為「乾淨」的檔案不會被處理。 對於壓縮檔，整個壓縮檔將被刪除，無論違規檔案是否只是壓縮檔內多個檔案中的一個。 對於檔案上傳掃描，通常無需啟用此指令，因為通常情況下，PHP 在執行結束後會自動清除其快取內容，這意味著除非檔案已被移動、複製或刪除，否則透過 PHP 上傳到伺服器的檔案通常會被刪除。 此處新增此指令，是為了給那些 PHP 副本可能不總是按預期方式運作的使用者提供額外的安全措施。 False（假） = 掃描後保留檔案【預設】； True（真） = 掃描後，若檔案不乾淨則立即刪除。"
+  zh-Hans: "启用此指令将指示脚本立即尝试删除任何被扫描到的、符合任何检测标准（无论是否通过特征码或其他方式）的上传文件。被判定为“干净”的文件不会被处理。对于压缩包，整个压缩包将被删除，无论违规文件是否只是压缩包内多个文件中的一个。对于文件上传扫描，通常无需启用此指令，因为通常情况下，PHP 在执行结束后会自动清除其缓存内容，这意味着除非文件已被移动、复制或删除，否则通过 PHP 上传到服务器的文件通常会被删除。此处添加此指令，是为了给那些 PHP 副本可能不总是按预期方式运行的用户提供额外的安全措施。False（假） = 扫描后保留文件【默认】；True（真） = 扫描后，若文件不干净则立即删除。"
+  zh-Hant: "啟用此指令將指示指令碼立即嘗試刪除任何被掃描到的、符合任何偵測標準（無論是否透過特徵碼或其他方式）的上傳檔案。被判定為「乾淨」的檔案不會被處理。對於壓縮檔，整個壓縮檔將被刪除，無論違規檔案是否只是壓縮檔內多個檔案中的一個。對於檔案上傳掃描，通常無需啟用此指令，因為通常情況下，PHP 在執行結束後會自動清除其快取內容，這意味著除非檔案已被移動、複製或刪除，否則透過 PHP 上傳到伺服器的檔案通常會被刪除。此處新增此指令，是為了給那些 PHP 副本可能不總是按預期方式運作的使用者提供額外的安全措施。False（假） = 掃描後保留檔案【預設】；True（真） = 掃描後，若檔案不乾淨則立即刪除。"
  core_disabled_channels: {"zh-Hans": "此选项可用于阻止 phpMussel 在发送请求时使用特定通道。", "zh-Hant": "此選項可用於阻止 phpMussel 在傳送請求時使用特定通道。"}
- core_error_log: {"zh-Hans": "用于记录检测到的任何非致命错误的文件。 请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄偵測到的任何非致命錯誤的檔案。 請指定一個檔案名稱，或留空以停用。"}
- core_hide_version: {"zh-Hans": "从日志和页面输出中隐藏版本信息吗？ True（真） = 是； False（假） = 否【默认】。", "zh-Hant": "從日誌和頁面輸出中隱藏版本資訊嗎？ True（真） = 是； False（假） = 否【預設】。"}
+ core_error_log: {"zh-Hans": "用于记录检测到的任何非致命错误的文件。请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄偵測到的任何非致命錯誤的檔案。請指定一個檔案名稱，或留空以停用。"}
+ core_hide_version: {"zh-Hans": "从日志和页面输出中隐藏版本信息吗？True（真） = 是；False（假） = 否【默认】。", "zh-Hant": "從日誌和頁面輸出中隱藏版本資訊嗎？True（真） = 是；False（假） = 否【預設】。"}
  core_ipaddr:
-  zh-Hans: "应从哪里获取连接请求的 IP 地址？对 Cloudflare 等服务有用。 默认值 = REMOTE_ADDR。 警告：除非您了解这样做的后果，否则请勿更改此项！"
-  zh-Hant: "應從哪裡取得連線請求的 IP 位址？對 Cloudflare 等服務有用。 預設值 = REMOTE_ADDR。 警告：除非您了解這樣做的後果，否則請勿變更此項！"
+  zh-Hans: "应从哪里获取连接请求的 IP 地址？对 Cloudflare 等服务有用。默认值 = REMOTE_ADDR。警告：除非您了解这样做的后果，否则请勿更改此项！"
+  zh-Hant: "應從哪裡取得連線請求的 IP 位址？對 Cloudflare 等服務有用。預設值 = REMOTE_ADDR。警告：除非您了解這樣做的後果，否則請勿變更此項！"
  core_lang: {"zh-Hans": "指定 phpMussel 的默认语言。", "zh-Hant": "指定 phpMussel 的預設語言。"}
- core_lang_override: {"zh-Hans": "尽可能根据 HTTP_ACCEPT_LANGUAGE 进行本地化？ True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "盡可能根據 HTTP_ACCEPT_LANGUAGE 進行在地化？ True（真） = 是【預設】； False（假） = 否。"}
+ core_lang_override: {"zh-Hans": "尽可能根据 HTTP_ACCEPT_LANGUAGE 进行本地化？True（真） = 是【默认】；False（假） = 否。", "zh-Hant": "盡可能根據 HTTP_ACCEPT_LANGUAGE 進行在地化？True（真） = 是【預設】；False（假） = 否。"}
  core_log_rotation_action:
-  zh-Hans: "日志轮转限制了任意时刻允许存在的日志文件数量。 当创建新的日志文件时，如果日志文件总数超过指定的限制，将执行指定的操作。 您可以在此处指定所需的操作。"
-  zh-Hant: "日誌輪替限制了任意時刻允許存在的日誌檔案數量。 當建立新的日誌檔案時，如果日誌檔案總數超過指定的限制，將執行指定的操作。 您可以在此處指定所需的操作。"
+  zh-Hans: "日志轮转限制了任意时刻允许存在的日志文件数量。当创建新的日志文件时，如果日志文件总数超过指定的限制，将执行指定的操作。您可以在此处指定所需的操作。"
+  zh-Hant: "日誌輪替限制了任意時刻允許存在的日誌檔案數量。當建立新的日誌檔案時，如果日誌檔案總數超過指定的限制，將執行指定的操作。您可以在此處指定所需的操作。"
  core_log_rotation_limit:
-  zh-Hans: "日志轮转限制了任意时刻允许存在的日志文件数量。 当创建新的日志文件时，如果日志文件总数超过指定的限制，将执行指定的操作。 您可以在此处指定所需的限制。 值为 0 将禁用日志轮转。"
-  zh-Hant: "日誌輪替限制了任意時刻允許存在的日誌檔案數量。 當建立新的日誌檔案時，如果日誌檔案總數超過指定的限制，將執行指定的操作。 您可以在此處指定所需的限制。 值為 0 將停用日誌輪替。"
+  zh-Hans: "日志轮转限制了任意时刻允许存在的日志文件数量。当创建新的日志文件时，如果日志文件总数超过指定的限制，将执行指定的操作。您可以在此处指定所需的限制。值为 0 将禁用日志轮转。"
+  zh-Hant: "日誌輪替限制了任意時刻允許存在的日誌檔案數量。當建立新的日誌檔案時，如果日誌檔案總數超過指定的限制，將執行指定的操作。您可以在此處指定所需的限制。值為 0 將停用日誌輪替。"
  core_maintenance_mode:
-  zh-Hans: "启用维护模式？ True（真） = 是； False（假） = 否【默认】。 除前端外，停用所有功能。 有时在更新 CMS、框架等时会很有用。"
-  zh-Hant: "啟用維護模式？ True（真） = 是； False（假） = 否【預設】。 除前端外，停用所有功能。 有時在更新 CMS、框架等時會很有用。"
+  zh-Hans: "启用维护模式？True（真） = 是；False（假） = 否【默认】。除前端外，停用所有功能。有时在更新 CMS、框架等时会很有用。"
+  zh-Hant: "啟用維護模式？True（真） = 是；False（假） = 否【預設】。除前端外，停用所有功能。有時在更新 CMS、框架等時會很有用。"
  core_outbound_request_log:
-  zh-Hans: "用于记录任何出站请求结果的文件。 请指定一个文件名，或留空以禁用。"
-  zh-Hant: "用於記錄任何出站請求結果的檔案。 請指定一個檔案名稱，或留空以停用。"
+  zh-Hans: "用于记录任何出站请求结果的文件。请指定一个文件名，或留空以禁用。"
+  zh-Hant: "用於記錄任何出站請求結果的檔案。請指定一個檔案名稱，或留空以停用。"
  core_request_proxy:
-  zh-Hans: "如果您希望通过代理发送出站请求，请在此处指定该代理。 否则，请留空。"
-  zh-Hant: "如果您希望透過代理傳送出站請求，請在此處指定該代理。 否則，請留空。"
+  zh-Hans: "如果您希望通过代理发送出站请求，请在此处指定该代理。否则，请留空。"
+  zh-Hant: "如果您希望透過代理傳送出站請求，請在此處指定該代理。否則，請留空。"
  core_request_proxyauth:
-  zh-Hans: "如果通过代理发送出站请求，且该代理需要用户名和密码，请在此处指定该用户名和密码（例如，<code>user:pass</code>）。 否则，请留空。"
-  zh-Hant: "如果透過代理傳送出站請求，且該代理需要使用者名稱和密碼，請在此處指定該使用者名稱和密碼（例如，<code>user:pass</code>）。 否則，請留空。"
+  zh-Hans: "如果通过代理发送出站请求，且该代理需要用户名和密码，请在此处指定该用户名和密码（例如，<code>user:pass</code>）。否则，请留空。"
+  zh-Hant: "如果透過代理傳送出站請求，且該代理需要使用者名稱和密碼，請在此處指定該使用者名稱和密碼（例如，<code>user:pass</code>）。否則，請留空。"
  core_scan_cache_expiry:
-  zh-Hans: "phpMussel 应缓存扫描结果多长时间？ 该值为缓存扫描结果的秒数。 默认为 21600 秒（6 小时）；值为 0 将禁用扫描结果缓存。"
-  zh-Hant: "phpMussel 應快取掃描結果多長時間？ 該值為快取掃描結果的秒數。 預設為 21600 秒（6 小時）；值為 0 將停用掃描結果快取。"
- core_scan_log: {"zh-Hans": "用于记录所有扫描结果的文件名。 请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄所有掃描結果的檔案名稱。 請指定一個檔案名稱，或留空以停用。"}
- core_scan_log_serialized: {"zh-Hans": "用于记录所有扫描结果的文件名（使用序列化格式）。 请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄所有掃描結果的檔案名稱（使用序列化格式）。 請指定一個檔案名稱，或留空以停用。"}
- core_statistics: {"zh-Hans": "跟踪 phpMussel 使用情况统计？ True（真） = 是； False（假） = 否【默认】。", "zh-Hant": "追蹤 phpMussel 使用情況統計？ True（真） = 是； False（假） = 否【預設】。"}
- core_time_format: {"zh-Hans": "phpMussel 使用的日期/时间表示格式。 可根据请求添加其他选项。", "zh-Hant": "phpMussel 使用的日期/時間表示格式。 可根據請求新增其他選項。"}
+  zh-Hans: "phpMussel 应缓存扫描结果多长时间？该值为缓存扫描结果的秒数。默认为 21600 秒（6 小时）；值为 0 将禁用扫描结果缓存。"
+  zh-Hant: "phpMussel 應快取掃描結果多長時間？該值為快取掃描結果的秒數。預設為 21600 秒（6 小時）；值為 0 將停用掃描結果快取。"
+ core_scan_log: {"zh-Hans": "用于记录所有扫描结果的文件名。请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄所有掃描結果的檔案名稱。請指定一個檔案名稱，或留空以停用。"}
+ core_scan_log_serialized: {"zh-Hans": "用于记录所有扫描结果的文件名（使用序列化格式）。请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄所有掃描結果的檔案名稱（使用序列化格式）。請指定一個檔案名稱，或留空以停用。"}
+ core_statistics: {"zh-Hans": "跟踪 phpMussel 使用情况统计？True（真） = 是；False（假） = 否【默认】。", "zh-Hant": "追蹤 phpMussel 使用情況統計？True（真） = 是；False（假） = 否【預設】。"}
+ core_time_format: {"zh-Hans": "phpMussel 使用的日期/时间表示格式。可根据请求添加其他选项。", "zh-Hant": "phpMussel 使用的日期/時間表示格式。可根據請求新增其他選項。"}
  core_time_offset: {"zh-Hans": "时区偏移量，以分钟为单位。", "zh-Hant": "時區偏移量，以分鐘為單位。"}
  core_timezone:
-  zh-Hans: "用于指定要使用的时区（例如，Africa/Cairo、America/New_York、Asia/Tokyo、Australia/Perth、Europe/Berlin、Pacific/Guam 等）。 指定“SYSTEM”可让 PHP 自动为您处理。"
-  zh-Hant: "用於指定要使用的時區（例如，Africa/Cairo、America/New_York、Asia/Tokyo、Australia/Perth、Europe/Berlin、Pacific/Guam 等）。 指定「SYSTEM」可讓 PHP 自動為您處理。"
+  zh-Hans: "用于指定要使用的时区（例如，Africa/Cairo、America/New_York、Asia/Tokyo、Australia/Perth、Europe/Berlin、Pacific/Guam 等）。指定“SYSTEM”可让 PHP 自动为您处理。"
+  zh-Hant: "用於指定要使用的時區（例如，Africa/Cairo、America/New_York、Asia/Tokyo、Australia/Perth、Europe/Berlin、Pacific/Guam 等）。指定「SYSTEM」可讓 PHP 自動為您處理。"
  core_truncate:
-  zh-Hans: "当日志文件达到一定大小时是否截断？ 该值为日志文件在被截断前允许增长到的最大大小，单位为 B/KB/MB/GB/TB。 默认值 0KB 会禁用截断（日志文件可以无限增长）。 注意：适用于单个日志文件！ 日志文件的大小不合并计算。"
-  zh-Hant: "當日誌檔案達到一定大小時是否截斷？ 該值為日誌檔案在被截斷前允許增長到的最大大小，單位為 B/KB/MB/GB/TB。 預設值 0KB 會停用截斷（日誌檔案可以無限增長）。 注意：適用於單個日誌檔案！ 日誌檔案的大小不合併計算。"
+  zh-Hans: "当日志文件达到一定大小时是否截断？该值为日志文件在被截断前允许增长到的最大大小，单位为 B/KB/MB/GB/TB。默认值 0KB 会禁用截断（日志文件可以无限增长）。注意：适用于单个日志文件！日志文件的大小不合并计算。"
+  zh-Hant: "當日誌檔案達到一定大小時是否截斷？該值為日誌檔案在被截斷前允許增長到的最大大小，單位為 B/KB/MB/GB/TB。預設值 0KB 會停用截斷（日誌檔案可以無限增長）。注意：適用於單個日誌檔案！日誌檔案的大小不合併計算。"
  experimental: {"zh-Hans": "不稳定/实验性功能！", "zh-Hant": "不穩定/實驗性功能！"}
  files: {"zh-Hans": "扫描时如何处理文件的具体细节。", "zh-Hant": "掃描時如何處理檔案的具體細節。"}
  files_allow_leading_trailing_dots:
-  zh-Hans: "允许文件名中使用前导点和尾随点吗？ 这有时可用于隐藏文件，或诱使某些系统允许目录遍历。 False（假） = 不允许【默认】； True（真） = 允许。"
-  zh-Hant: "允許檔案名稱中使用前導點和尾隨點嗎？ 這有時可用於隱藏檔案，或誘使某些系統允許目錄遍歷。 False（假） = 不允許【預設】； True（真） = 允許。"
+  zh-Hans: "允许文件名中使用前导点和尾随点吗？这有时可用于隐藏文件，或诱使某些系统允许目录遍历。False（假） = 不允许【默认】；True（真） = 允许。"
+  zh-Hant: "允許檔案名稱中使用前導點和尾隨點嗎？這有時可用於隱藏檔案，或誘使某些系統允許目錄遍歷。False（假） = 不允許【預設】；True（真） = 允許。"
  files_archive_file_extensions:
-  zh-Hans: "可识别的压缩包文件扩展名（格式为 CSV；仅应在出现问题时才增删；不必要的删除可能导致压缩包文件出现误报，而不必要的添加则实质上会把您所添加的扩展名从针对攻击的检测中列入白名单；修改时请务必谨慎；另请注意，这不会影响哪些压缩包可以在内容层面进行分析）。 默认列表列出了大多数系统和 CMS 中最常用的格式，但有意不追求全面。"
-  zh-Hant: "可識別的壓縮檔副檔名（格式為 CSV；僅應在出現問題時才增刪；不必要的刪除可能導致壓縮檔檔案出現誤報，而不必要的新增則實質上會把您所新增的副檔名從針對攻擊的偵測中列入白名單；修改時請務必謹慎；另請注意，這不會影響哪些壓縮檔可以在內容層面進行分析）。 預設清單列出了大多數系統和 CMS 中最常用的格式，但有意不追求全面。"
+  zh-Hans: "可识别的压缩包文件扩展名（格式为 CSV；仅应在出现问题时才增删；不必要的删除可能导致压缩包文件出现误报，而不必要的添加则实质上会把您所添加的扩展名从针对攻击的检测中列入白名单；修改时请务必谨慎；另请注意，这不会影响哪些压缩包可以在内容层面进行分析）。默认列表列出了大多数系统和 CMS 中最常用的格式，但有意不追求全面。"
+  zh-Hant: "可識別的壓縮檔副檔名（格式為 CSV；僅應在出現問題時才增刪；不必要的刪除可能導致壓縮檔檔案出現誤報，而不必要的新增則實質上會把您所新增的副檔名從針對攻擊的偵測中列入白名單；修改時請務必謹慎；另請注意，這不會影響哪些壓縮檔可以在內容層面進行分析）。預設清單列出了大多數系統和 CMS 中最常用的格式，但有意不追求全面。"
  files_block_control_characters:
-  zh-Hans: "阻止任何包含控制字符（换行符除外）的文件吗？ 如果您<strong><em>仅</em></strong>上传纯文本，则可启用此选项，为系统提供额外保护。 但是，如果您上传的是纯文本以外的任何内容，启用此选项可能会导致误报。 False（假） = 不阻止【默认】； True（真） = 阻止。"
-  zh-Hant: "阻止任何包含控制字元（換行符除外）的檔案嗎？ 如果您<strong><em>僅</em></strong>上傳純文字，則可啟用此選項，為系統提供額外保護。 但是，如果您上傳的是純文字以外的任何內容，啟用此選項可能會導致誤報。 False（假） = 不阻止【預設】； True（真） = 阻止。"
+  zh-Hans: "阻止任何包含控制字符（换行符除外）的文件吗？如果您<strong><em>仅</em></strong>上传纯文本，则可启用此选项，为系统提供额外保护。但是，如果您上传的是纯文本以外的任何内容，启用此选项可能会导致误报。False（假） = 不阻止【默认】；True（真） = 阻止。"
+  zh-Hant: "阻止任何包含控制字元（換行符除外）的檔案嗎？如果您<strong><em>僅</em></strong>上傳純文字，則可啟用此選項，為系統提供額外保護。但是，如果您上傳的是純文字以外的任何內容，啟用此選項可能會導致誤報。False（假） = 不阻止【預設】；True（真） = 阻止。"
  files_block_encrypted_archives:
-  zh-Hans: "检测并拦截加密归档文件及其他加密容器（例如受密码保护的 PDF 文档和 Microsoft Office 文档）？ 由于 phpMussel 无法扫描加密压缩包或容器的内容，攻击者可能会利用加密来尝试绕过 phpMussel、防病毒扫描程序及其他此类防护措施。 阻止这些或许有助于降低此类风险。 若未被拦截，扫描结果会显示为仅部分完成。 False（假） = 否； True（真） = 是【默认】。"
-  zh-Hant: "偵測並封鎖加密封存檔及其他加密容器（例如受密碼保護的 PDF 文件與 Microsoft Office 文件）？ 由於 phpMussel 無法掃描加密壓縮檔或容器的內容，攻擊者可能會利用加密來嘗試繞過 phpMussel、防毒掃描程式及其他此類防護措施。 封鎖這些項目可能有助於降低此類風險。 若未遭到阻擋，掃描結果會顯示為僅部分完成。 False（假） = 否； True（真） = 是【預設】。"
+  zh-Hans: "检测并拦截加密压缩包及其他加密容器（例如受密码保护的 PDF 文档和 Microsoft Office 文档）？由于 phpMussel 无法扫描加密压缩包或容器的内容，攻击者可能会利用加密来尝试绕过 phpMussel、防病毒扫描程序及其他此类防护措施。阻止这些或许有助于降低此类风险。若未被拦截，扫描结果会显示为仅部分完成。False（假） = 否；True（真） = 是【默认】。"
+  zh-Hant: "偵測並封鎖加密封存檔及其他加密容器（例如受密碼保護的 PDF 文件與 Microsoft Office 文件）？由於 phpMussel 無法掃描加密壓縮檔或容器的內容，攻擊者可能會利用加密來嘗試繞過 phpMussel、防毒掃描程式及其他此類防護措施。封鎖這些項目可能有助於降低此類風險。若未遭到阻擋，掃描結果會顯示為僅部分完成。False（假） = 否；True（真） = 是【預設】。"
  files_block_macros:
-  zh-Hans: "尝试阻止任何包含宏的文件吗？ 某些类型的文档和电子表格可能包含可执行宏，从而构成危险的潜在恶意软件向量。 False（假） = 不阻止【默认】； True（真） = 阻止。"
-  zh-Hant: "嘗試阻止任何包含巨集的檔案嗎？ 某些類型的文件與試算表可能包含可執行巨集，從而構成危險的潛在惡意軟體向量。 False（假） = 不阻止【預設】； True（真） = 阻止。"
+  zh-Hans: "尝试阻止任何包含宏的文件吗？某些类型的文档和电子表格可能包含可执行宏，从而构成危险的潜在恶意软件向量。False（假） = 不阻止【默认】；True（真） = 阻止。"
+  zh-Hant: "嘗試阻止任何包含巨集的檔案嗎？某些類型的文件與試算表可能包含可執行巨集，從而構成危險的潛在惡意軟體向量。False（假） = 不阻止【預設】；True（真） = 阻止。"
  files_can_contain_php_file_extensions:
-  zh-Hans: "允许包含 PHP 代码的文件扩展名列表，以逗号分隔。 如果启用了 PHP 变色龙攻击检测，则包含 PHP 代码但其扩展名不在此列表中的文件，将被检测为 PHP 变色龙攻击。"
-  zh-Hant: "允許包含 PHP 程式碼的副檔名清單，以逗號分隔。 如果啟用了 PHP 變色龍攻擊偵測，則包含 PHP 程式碼但其副檔名不在此清單中的檔案，將被偵測為 PHP 變色龍攻擊。"
+  zh-Hans: "允许包含 PHP 代码的文件扩展名列表，以逗号分隔。如果启用了 PHP 变色龙攻击检测，则包含 PHP 代码但其扩展名不在此列表中的文件，将被检测为 PHP 变色龙攻击。"
+  zh-Hant: "允許包含 PHP 程式碼的副檔名清單，以逗號分隔。如果啟用了 PHP 變色龍攻擊偵測，則包含 PHP 程式碼但其副檔名不在此清單中的檔案，將被偵測為 PHP 變色龍攻擊。"
  files_chameleon_from_exe:
-  zh-Hans: "在既不是可执行文件也不是可识别压缩包的文件中搜索可执行文件头，并搜索文件头不正确的可执行文件。 False（假） = 关闭； True（真） = 开启。"
-  zh-Hant: "在既不是可執行檔也不是可識別壓縮檔的檔案中搜尋可執行檔標頭，並搜尋標頭不正確的可執行檔。 False（假） = 關閉； True（真） = 開啟。"
+  zh-Hans: "在既不是可执行文件也不是可识别压缩包的文件中搜索可执行文件头，并搜索文件头不正确的可执行文件。False（假） = 关闭；True（真） = 开启。"
+  zh-Hant: "在既不是可執行檔也不是可識別壓縮檔的檔案中搜尋可執行檔標頭，並搜尋標頭不正確的可執行檔。False（假） = 關閉；True（真） = 開啟。"
  files_chameleon_from_php:
-  zh-Hans: "在既不是 PHP 文件也不是可识别压缩包的文件中搜索 PHP 头。 False（假） = 关闭； True（真） = 开启。"
-  zh-Hant: "在既不是 PHP 檔案也不是可識別壓縮檔的檔案中搜尋 PHP 標頭。 False（假） = 關閉； True（真） = 開啟。"
+  zh-Hans: "在既不是 PHP 文件也不是可识别压缩包的文件中搜索 PHP 头。False（假） = 关闭；True（真） = 开启。"
+  zh-Hant: "在既不是 PHP 檔案也不是可識別壓縮檔的檔案中搜尋 PHP 標頭。False（假） = 關閉；True（真） = 開啟。"
  files_chameleon_to_archive:
-  zh-Hans: "检测压缩包和压缩文件中不正确的文件头。 支持：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、JAR、LHA/LZH、LZ4、LZIP、RAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、ZIP、ZSTD。 False（假） = 关闭； True（真） = 开启。"
-  zh-Hant: "偵測壓縮檔和壓縮檔案中不正確的標頭。 支援：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、JAR、LHA/LZH、LZ4、LZIP、RAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、ZIP、ZSTD。 False（假） = 關閉； True（真） = 開啟。"
+  zh-Hans: "检测压缩包和压缩文件中不正确的文件头。支持：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、JAR、LHA/LZH、LZ4、LZIP、RAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、ZIP、ZSTD。False（假） = 关闭；True（真） = 开启。"
+  zh-Hant: "偵測壓縮檔和壓縮檔案中不正確的標頭。支援：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、JAR、LHA/LZH、LZ4、LZIP、RAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、ZIP、ZSTD。False（假） = 關閉；True（真） = 開啟。"
  files_chameleon_to_doc:
-  zh-Hans: "搜索文件头不正确的办公文档。 支持：DOC、DOCM、DOCX、DOT、DOTM、DOTX、ODF、ODG、ODP、ODS、ODT、OTG、OTP、OTS、OTT、POT、POTM、POTX、PPA、PPAM、PPS、PPSM、PPSX、PPT、PPTM、PPTX、SLDM、SLDX、WIZ、XLA、XLAM、XLM、XLS、XLSB、XLSM、XLSX、XLT、XLTM、XLTX、XLW。 False（假） = 关闭； True（真） = 开启。"
-  zh-Hant: "搜尋標頭不正確的辦公文檔。 支援：DOC、DOCM、DOCX、DOT、DOTM、DOTX、ODF、ODG、ODP、ODS、ODT、OTG、OTP、OTS、OTT、POT、POTM、POTX、PPA、PPAM、PPS、PPSM、PPSX、PPT、PPTM、PPTX、SLDM、SLDX、WIZ、XLA、XLAM、XLM、XLS、XLSB、XLSM、XLSX、XLT、XLTM、XLTX、XLW。 False（假） = 關閉； True（真） = 開啟。"
+  zh-Hans: "搜索文件头不正确的办公文档。支持：DOC、DOCM、DOCX、DOT、DOTM、DOTX、ODF、ODG、ODP、ODS、ODT、OTG、OTP、OTS、OTT、POT、POTM、POTX、PPA、PPAM、PPS、PPSM、PPSX、PPT、PPTM、PPTX、SLDM、SLDX、WIZ、XLA、XLAM、XLM、XLS、XLSB、XLSM、XLSX、XLT、XLTM、XLTX、XLW。False（假） = 关闭；True（真） = 开启。"
+  zh-Hant: "搜尋標頭不正確的辦公文件。支援：DOC、DOCM、DOCX、DOT、DOTM、DOTX、ODF、ODG、ODP、ODS、ODT、OTG、OTP、OTS、OTT、POT、POTM、POTX、PPA、PPAM、PPS、PPSM、PPSX、PPT、PPTM、PPTX、SLDM、SLDX、WIZ、XLA、XLAM、XLM、XLS、XLSB、XLSM、XLSX、XLT、XLTM、XLTX、XLW。False（假） = 關閉；True（真） = 開啟。"
  files_chameleon_to_img:
-  zh-Hans: "搜索文件头不正确的图像。 支持：BMP、DIB、PNG、GIF、JPEG、JPG、XCF、PSD、PDD、WEBP。 False（假） = 关闭； True（真） = 开启。"
-  zh-Hant: "搜尋標頭不正確的圖片。 支援：BMP、DIB、PNG、GIF、JPEG、JPG、XCF、PSD、PDD、WEBP。 False（假） = 關閉； True（真） = 開啟。"
+  zh-Hans: "搜索文件头不正确的图像。支持：BMP、DIB、PNG、GIF、JPEG、JPG、XCF、PSD、PDD、WEBP。False（假） = 关闭；True（真） = 开启。"
+  zh-Hant: "搜尋標頭不正確的圖片。支援：BMP、DIB、PNG、GIF、JPEG、JPG、XCF、PSD、PDD、WEBP。False（假） = 關閉；True（真） = 開啟。"
  files_chameleon_to_pdf:
-  zh-Hans: "搜索文件头不正确的 PDF 文件。 False（假） = 关闭； True（真） = 开启。"
-  zh-Hant: "搜尋標頭不正確的 PDF 檔案。 False（假） = 關閉； True（真） = 開啟。"
+  zh-Hans: "搜索文件头不正确的 PDF 文件。False（假） = 关闭；True（真） = 开启。"
+  zh-Hant: "搜尋標頭不正確的 PDF 檔案。False（假） = 關閉；True（真） = 開啟。"
  files_check_archives:
-  zh-Hans: "尝试检查压缩包的内容吗？ False（假） = 不检查； True（真） = 检查【默认】。 支持：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、ISO、JAR、LHA/LZH、LZF、LZMA、PHAR、RAR、TAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、Z、ZIP、ZSTD。"
-  zh-Hant: "嘗試檢查壓縮檔的內容嗎？ False（假） = 不檢查； True（真） = 檢查【預設】。 支援：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、ISO、JAR、LHA/LZH、LZF、LZMA、PHAR、RAR、TAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、Z、ZIP、ZSTD。"
+  zh-Hans: "尝试检查压缩包的内容吗？False（假） = 不检查；True（真） = 检查【默认】。支持：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、ISO、JAR、LHA/LZH、LZF、LZMA、PHAR、RAR、TAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、Z、ZIP、ZSTD。"
+  zh-Hant: "嘗試檢查壓縮檔的內容嗎？False（假） = 不檢查；True（真） = 檢查【預設】。支援：7Z/7ZIP、AAR、APK、AR/DEB、BZ/BZIP2、CAB、EAR、GZ/GZIP、ISO、JAR、LHA/LZH、LZF、LZMA、PHAR、RAR、TAR、TBZ、TGZ、TXZ、TZST、WAR、XZ、Z、ZIP、ZSTD。"
  files_corrupted_exe:
-  zh-Hans: "损坏的文件和解析错误。 False（假） = 忽略； True（真） = 阻止【默认】。 检测并阻止可能已损坏的 PE（可移植可执行文件）吗？ 通常（但并非总是），当 PE 文件的某些部分损坏或无法正确解析时，这可能表明存在病毒感染。 大多数防病毒程序用于检测 PE 文件中病毒的处理过程需要以特定方式解析这些文件，如果病毒作者意识到这一点，就会特意设法阻止，以便让他们的病毒保持不被检测到。"
-  zh-Hant: "損壞的檔案與剖析錯誤。 False（假） = 忽略； True（真） = 阻止【預設】。 偵測並阻止可能已損壞的 PE（可攜式執行檔）嗎？ 通常（但並非總是），當 PE 檔案的某些部分損壞或無法正確剖析時，這可能表示存在病毒感染。 大多數防毒程式用於偵測 PE 檔案中病毒的處理程序需要以特定方式剖析這些檔案，如果病毒作者意識到這一點，就會特意設法阻止，以便讓他們的病毒保持不被偵測到。"
+  zh-Hans: "损坏的文件和解析错误。False（假） = 忽略；True（真） = 阻止【默认】。检测并阻止可能已损坏的 PE（可移植可执行文件）吗？通常（但并非总是），当 PE 文件的某些部分损坏或无法正确解析时，这可能表明存在病毒感染。大多数防病毒程序用于检测 PE 文件中病毒的处理过程需要以特定方式解析这些文件，如果病毒作者意识到这一点，就会特意设法阻止，以便让他们的病毒保持不被检测到。"
+  zh-Hant: "損壞的檔案與剖析錯誤。False（假） = 忽略；True（真） = 阻止【預設】。偵測並阻止可能已損壞的 PE（可攜式執行檔）嗎？通常（但並非總是），當 PE 檔案的某些部分損壞或無法正確剖析時，這可能表示存在病毒感染。大多數防毒程式用於偵測 PE 檔案中病毒的處理程序需要以特定方式剖析這些檔案，如果病毒作者意識到這一點，就會特意設法阻止，以便讓他們的病毒保持不被偵測到。"
  files_decode_threshold:
-  zh-Hans: "检测解码命令所依据的原始数据长度阈值（以防扫描时出现任何明显的性能问题）。 默认 = 512KB。 值为零或空将禁用该阈值（移除基于文件大小的此类限制）。"
-  zh-Hant: "偵測解碼命令所依據的原始資料長度閾值（以防掃描時出現任何明顯的效能問題）。 預設 = 512KB。 值為零或空將停用該閾值（移除基於檔案大小的此類限制）。"
+  zh-Hans: "检测解码命令时应检查的原始数据长度阈值（以防扫描时出现任何明显的性能问题）。默认 = 512KB。值为零或空将禁用该阈值（移除基于文件大小的此类限制）。"
+  zh-Hant: "偵測解碼命令時應檢查的原始資料長度閾值（以防掃描時出現任何明顯的效能問題）。預設 = 512KB。值為零或空將停用該閾值（移除基於檔案大小的此類限制）。"
  files_entropy_filesize_limit:
-  zh-Hans: "使用规范化数据的特征码的熵文件大小限制（默认为 256KB）。 当熵限制和熵文件大小限制均被超出时，为降低误报风险，部分使用规范化数据的特征码将被忽略。"
-  zh-Hant: "使用正規化資料的特徵碼的熵檔案大小限制（預設為 256KB）。 當熵限制和熵檔案大小限制均被超出時，為降低誤報風險，部分使用正規化資料的特徵碼將被忽略。"
+  zh-Hans: "使用规范化数据的特征码的熵文件大小限制（默认为 256KB）。当熵限制和熵文件大小限制均被超出时，为降低误报风险，部分使用规范化数据的特征码将被忽略。"
+  zh-Hant: "使用正規化資料的特徵碼的熵檔案大小限制（預設為 256KB）。當熵限制和熵檔案大小限制均被超出時，為降低誤報風險，部分使用正規化資料的特徵碼將被忽略。"
  files_entropy_limit:
-  zh-Hans: "使用规范化数据的特征码的熵限制（默认为 7.7）。 在此上下文中，熵定义为被扫描文件内容的香农熵。 当熵限制和熵文件大小限制均被超出时，为降低误报风险，部分使用规范化数据的特征码将被忽略。"
-  zh-Hant: "使用正規化資料的特徵碼的熵限制（預設為 7.7）。 在此上下文中，熵定義為被掃描檔案內容的夏農熵。 當熵限制和熵檔案大小限制均被超出時，為降低誤報風險，部分使用正規化資料的特徵碼將被忽略。"
+  zh-Hans: "使用规范化数据的特征码的熵限制（默认为 7.7）。在此上下文中，熵定义为被扫描文件内容的香农熵。当熵限制和熵文件大小限制均被超出时，为降低误报风险，部分使用规范化数据的特征码将被忽略。"
+  zh-Hant: "使用正規化資料的特徵碼的熵限制（預設為 7.7）。在此上下文中，熵定義為被掃描檔案內容的夏農熵。當熵限制和熵檔案大小限制均被超出時，為降低誤報風險，部分使用正規化資料的特徵碼將被忽略。"
  files_filesize_archives:
-  zh-Hans: "将文件大小黑名单/白名单沿用到压缩包内容吗？ False（假） = 否（仅将所有内容列入灰名单）； True（真） = 是【默认】。"
-  zh-Hant: "將檔案大小黑名單/白名單沿用到壓縮檔內容嗎？ False（假） = 否（僅將所有內容列入灰名單）； True（真） = 是【預設】。"
+  zh-Hans: "将文件大小黑名单/白名单沿用到压缩包内容吗？False（假） = 否（仅将所有内容列入灰名单）；True（真） = 是【默认】。"
+  zh-Hant: "將檔案大小黑名單/白名單沿用到壓縮檔內容嗎？False（假） = 否（僅將所有內容列入灰名單）；True（真） = 是【預設】。"
  files_filesize_limit:
-  zh-Hans: "文件大小限制，单位为 KB。 65536 = 64MB【默认】；0 = 无限制（始终列入灰名单）。 可接受任何（正）数值。 当您的 PHP 配置限制了一个进程可占用的内存量，或您的 PHP 配置限制了上传文件的大小时，此设置可能会很有用。"
-  zh-Hant: "檔案大小限制，單位為 KB。 65536 = 64MB【預設】；0 = 無限制（始終列入灰名單）。 可接受任何（正）數值。 當您的 PHP 設定限制了一個處理程序可佔用的記憶體量，或您的 PHP 設定限制了上傳檔案的大小時，此設定可能會很有用。"
+  zh-Hans: "文件大小限制，单位为 KB。65536 = 64MB【默认】；0 = 无限制（始终列入灰名单）。可接受任何（正）数值。当您的 PHP 配置限制了一个进程可占用的内存量，或您的 PHP 配置限制了上传文件的大小时，此设置可能会很有用。"
+  zh-Hant: "檔案大小限制，單位為 KB。65536 = 64MB【預設】；0 = 無限制（始終列入灰名單）。可接受任何（正）數值。當您的 PHP 設定限制了一個處理程序可佔用的記憶體量，或您的 PHP 設定限制了上傳檔案的大小時，此設定可能會很有用。"
  files_filesize_response:
-  zh-Hans: "如何处理超过文件大小限制的文件（如果存在限制）。 False（假） = 白名单； True（真） = 黑名单【默认】。"
-  zh-Hant: "如何處理超過檔案大小限制的檔案（如果存在限制）。 False（假） = 白名單； True（真） = 黑名單【預設】。"
+  zh-Hans: "如何处理超过文件大小限制的文件（如果存在限制）。False（假） = 白名单；True（真） = 黑名单【默认】。"
+  zh-Hant: "如何處理超過檔案大小限制的檔案（如果存在限制）。False（假） = 白名單；True（真） = 黑名單【預設】。"
  files_filetype_archives:
-  zh-Hans: "将文件类型黑名单/白名单沿用到压缩包内容吗？ False（假） = 否（仅将所有内容列入灰名单）【默认】； True（真） = 是。"
-  zh-Hant: "將檔案類型黑名單/白名單沿用到壓縮檔內容嗎？ False（假） = 否（僅將所有內容列入灰名單）【預設】； True（真） = 是。"
+  zh-Hans: "将文件类型黑名单/白名单沿用到压缩包内容吗？False（假） = 否（仅将所有内容列入灰名单）【默认】；True（真） = 是。"
+  zh-Hant: "將檔案類型黑名單/白名單沿用到壓縮檔內容嗎？False（假） = 否（僅將所有內容列入灰名單）【預設】；True（真） = 是。"
  files_filetype_blacklist: {"zh-Hans": "黑名单：", "zh-Hant": "黑名單："}
  files_filetype_greylist: {"zh-Hans": "灰名单：", "zh-Hant": "灰名單："}
  files_filetype_whitelist: {"zh-Hans": "白名单：", "zh-Hant": "白名單："}
  files_max_decompressed_entry_size:
-  zh-Hans: "当 phpMussel 扫描压缩文件（例如 GZ、BZ、XZ、Zstandard、LZMA、Z 和 LZF）、归档文件（如 ZIP、RAR、7Z、CAB、ISO、LHA、PHAR 和 AR）中的文件以及 PDF 文档或 OLE 复合文件（例如旧版 Microsoft Office 文档）的内容时，其中任何单个内容项在解压或解码后所允许达到的最大尺寸。 TAR 归档文件不受影响，因为其中的内容并未经过压缩。 超出此尺寸的内容会被截断。 默认值 = 32MB。 设置为零或更小的值将恢复为默认值（之所以刻意不提供“无限制”的选项，是因为那样会使 phpMussel 容易受到“解压缩炸弹”攻击）。 扫描过程所需的内存约为待扫描数据量的数倍；因此，与 scannable_threshold 指令类似，该值不应超过分配给 PHP 的内存总量的五分之一左右（若 PHP 可用内存较少，phpMussel 会自动调低此限制）。 此数值不应超过总大小限制。"
-  zh-Hant: "當 phpMussel 掃描壓縮檔案（例如 GZ、BZ、XZ、Zstandard、LZMA、Z 和 LZF）、壓縮檔（例如 ZIP、RAR、7Z、CAB、ISO、LHA、PHAR 和 AR）內的檔案以及 PDF 文件或 OLE 複合檔案（例如舊版 Microsoft Office 文件）時，單一內容項目經解壓縮或解碼後所能達到的最大大小。 TAR 封存檔不受影響，因為其中的內容並未經過壓縮。 超過此大小的內容將在此處被截斷。 預設值 = 32MB。 設定為 0 或更小的值將恢復為預設值（刻意不提供「無限制」選項，是因為這會讓 phpMussel 暴露於「解壓縮炸彈」攻擊之中）。 由於掃描過程所需的記憶體量約為待掃描資料量的數倍，因此——如同 scannable_threshold 設定——此數值不應超過分配給 PHP 記憶體總量的五分之一左右（若 PHP 可用的記憶體不足，phpMussel 會自動調降此限制）。 此數值不應超過總大小上限。"
+  zh-Hans: "当 phpMussel 扫描压缩文件（例如 GZ、BZ、XZ、Zstandard、LZMA、Z 和 LZF）、压缩包（如 ZIP、RAR、7Z、CAB、ISO、LHA、PHAR 和 AR）中的文件以及 PDF 文档或 OLE 复合文件（例如旧版 Microsoft Office 文档）的内容时，其中任何单个内容项在解压或解码后所允许达到的最大尺寸。TAR 压缩包不受影响，因为其中的内容并未经过压缩。超出此尺寸的内容会被截断。默认值 = 32MB。设置为零或更小的值将恢复为默认值（之所以刻意不提供“无限制”的选项，是因为那样会使 phpMussel 容易受到“解压缩炸弹”攻击）。扫描过程所需的内存约为待扫描数据量的数倍；因此，与 scannable_threshold 指令类似，该值不应超过分配给 PHP 的内存总量的五分之一左右（若 PHP 可用内存较少，phpMussel 会自动调低此限制）。此数值不应超过总大小限制。"
+  zh-Hant: "當 phpMussel 掃描壓縮檔案（例如 GZ、BZ、XZ、Zstandard、LZMA、Z 和 LZF）、壓縮檔（例如 ZIP、RAR、7Z、CAB、ISO、LHA、PHAR 和 AR）內的檔案以及 PDF 文件或 OLE 複合檔案（例如舊版 Microsoft Office 文件）時，單一內容項目經解壓縮或解碼後所能達到的最大大小。TAR 封存檔不受影響，因為其中的內容並未經過壓縮。超過此大小的內容將在此處被截斷。預設值 = 32MB。設定為 0 或更小的值將恢復為預設值（刻意不提供「無限制」選項，是因為這會讓 phpMussel 暴露於「解壓縮炸彈」攻擊之中）。由於掃描過程所需的記憶體量約為待掃描資料量的數倍，因此——如同 scannable_threshold 設定——此數值不應超過分配給 PHP 記憶體總量的五分之一左右（若 PHP 可用的記憶體不足，phpMussel 會自動調降此限制）。此數值不應超過總大小上限。"
  files_max_decompressed_total_size:
-  zh-Hans: "当 phpMussel 扫描单个归档文件（例如 ZIP、RAR、7Z、CAB、ISO、LHA、PHAR 或 AR）、PDF 文档或 OLE 复合文件（例如旧版 Microsoft Office 文档）时，从该文件中提取出的所有内容在解压或解码后，其总大小所允许达到的最大值。 达到此大小后，后续内容将不再被提取。 默认值 = 128MB。 值为零或更小将恢复为默认值。 此指令旨在防止小型文件在解码时占用过多内存。 与条目大小限制类似，当 PHP 可用内存不足时，该限制会自动降低。"
-  zh-Hant: "當 phpMussel 掃描單一壓縮檔（例如 ZIP、RAR、7Z、CAB、ISO、LHA、PHAR 或 AR）、PDF 文件或 OLE 複合檔案（例如舊版 Microsoft Office 文件）時，從該檔案中提取出的所有內容，在解壓縮或解碼後，其合計大小的上限。 一旦達到此大小，後續內容將不再被擷取。 預設值 = 128MB。 數值為零或更小，將會還原為預設值。 此指令旨在防止小型檔案在解碼時耗用過多記憶體。 就像項目大小限制一樣，當 PHP 可用記憶體不足時，它會自動縮減。"
- files_max_files_in_archives: {"zh-Hans": "在中断扫描之前，从压缩包内扫描的最大文件数。 默认 = 0（无上限）。", "zh-Hant": "在中斷掃描之前，從壓縮檔內掃描的最大檔案數。 預設 = 0（無上限）。"}
- files_max_recursion: {"zh-Hans": "压缩包的最大递归深度限制。 默认 = 3。", "zh-Hant": "壓縮檔的最大遞迴深度限制。 預設 = 3。"}
+  zh-Hans: "当 phpMussel 扫描单个压缩包（例如 ZIP、RAR、7Z、CAB、ISO、LHA、PHAR 或 AR）、PDF 文档或 OLE 复合文件（例如旧版 Microsoft Office 文档）时，从该文件中提取出的所有内容在解压或解码后，其总大小所允许达到的最大值。达到此大小后，后续内容将不再被提取。默认值 = 128MB。值为零或更小将恢复为默认值。此指令旨在防止小型文件在解码时占用过多内存。与条目大小限制类似，当 PHP 可用内存不足时，该限制会自动降低。"
+  zh-Hant: "當 phpMussel 掃描單一壓縮檔（例如 ZIP、RAR、7Z、CAB、ISO、LHA、PHAR 或 AR）、PDF 文件或 OLE 複合檔案（例如舊版 Microsoft Office 文件）時，從該檔案中提取出的所有內容，在解壓縮或解碼後，其合計大小的上限。一旦達到此大小，後續內容將不再被擷取。預設值 = 128MB。數值為零或更小，將會還原為預設值。此指令旨在防止小型檔案在解碼時耗用過多記憶體。就像項目大小限制一樣，當 PHP 可用記憶體不足時，它會自動縮減。"
+ files_max_files_in_archives: {"zh-Hans": "在中断扫描之前，从压缩包内扫描的最大文件数。默认 = 0（无上限）。", "zh-Hant": "在中斷掃描之前，從壓縮檔內掃描的最大檔案數。預設 = 0（無上限）。"}
+ files_max_recursion: {"zh-Hans": "压缩包的最大递归深度限制。默认 = 3。", "zh-Hant": "壓縮檔的最大遞迴深度限制。預設 = 3。"}
  files_only_allow_images:
-  zh-Hans: "设为 true 时，扫描程序遇到的任何非图像文件都将被立即标记，而不会被扫描。 在某些情况下，这有助于缩短完成扫描所需的时间。 默认设置为 false。"
-  zh-Hant: "設為 true 時，掃描程式遇到的任何非圖片檔案都將被立即標記，而不會被掃描。 在某些情況下，這有助於縮短完成掃描所需的時間。 預設設為 false。"
+  zh-Hans: "设为 true 时，扫描程序遇到的任何非图像文件都将被立即标记，而不会被扫描。在某些情况下，这有助于缩短完成扫描所需的时间。默认设置为 false。"
+  zh-Hant: "設為 true 時，掃描程式遇到的任何非圖片檔案都將被立即標記，而不會被掃描。在某些情況下，這有助於縮短完成掃描所需的時間。預設設為 false。"
  files_scannable_threshold:
-  zh-Hans: "phpMussel 被允许读取和扫描的原始数据长度阈值（以防扫描时出现任何明显的性能问题）。 默认 = 32MB。 值为零或空将禁用该阈值。 通常，此值不应小于您希望并预期服务器或网站接收的上传文件的平均大小，不应大于 <code>filesize_limit</code> 指令，也不应大于通过“php.ini”配置文件授予 PHP 的总可用内存分配的大约五分之一。 此指令旨在防止 phpMussel 占用过多内存（否则会导致其无法成功扫描超过某一大小的文件）。"
-  zh-Hant: "phpMussel 被允許讀取和掃描的原始資料長度閾值（以防掃描時出現任何明顯的效能問題）。 預設 = 32MB。 值為零或空將停用該閾值。 通常，此值不應小於您希望並預期伺服器或網站接收的上傳檔案的平均大小，不應大於 <code>filesize_limit</code> 指令，也不應大於透過「php.ini」設定檔授予 PHP 的總可用記憶體分配的大約五分之一。 此指令旨在防止 phpMussel 佔用過多記憶體（否則會導致其無法成功掃描超過某一大小的檔案）。"
- frontend: "前端配置。"
+  zh-Hans: "phpMussel 被允许读取和扫描的原始数据长度阈值（以防扫描时出现任何明显的性能问题）。默认 = 32MB。值为零或空将禁用该阈值。通常，此值不应小于您希望并预期服务器或网站接收的上传文件的平均大小，不应大于 <code>filesize_limit</code> 指令，也不应大于通过“php.ini”配置文件授予 PHP 的总可用内存分配的大约五分之一。此指令旨在防止 phpMussel 占用过多内存（否则会导致其无法成功扫描超过某一大小的文件）。"
+  zh-Hant: "phpMussel 被允許讀取和掃描的原始資料長度閾值（以防掃描時出現任何明顯的效能問題）。預設 = 32MB。值為零或空將停用該閾值。通常，此值不應小於您希望並預期伺服器或網站接收的上傳檔案的平均大小，不應大於 <code>filesize_limit</code> 指令，也不應大於透過「php.ini」設定檔授予 PHP 的總可用記憶體分配的大約五分之一。此指令旨在防止 phpMussel 佔用過多記憶體（否則會導致其無法成功掃描超過某一大小的檔案）。"
+ frontend: {"zh-Hans": "前端配置。", "zh-Hant": "前端設定。"}
  frontend_custom_footer:
-  zh-Hans: "在所有前端页面的最底部以 HTML 形式插入。 如果您想在所有此类页面中包含法律声明、联系链接、业务信息或类似内容，这会很有用。"
-  zh-Hant: "在所有前端頁面的最底部以 HTML 形式插入。 如果您想在所有此類頁面中包含法律聲明、聯絡連結、業務資訊或類似內容，這會很有用。"
+  zh-Hans: "在所有前端页面的最底部以 HTML 形式插入。如果您想在所有此类页面中包含法律声明、联系链接、业务信息或类似内容，这会很有用。"
+  zh-Hant: "在所有前端頁面的最底部以 HTML 形式插入。如果您想在所有此類頁面中包含法律聲明、聯絡連結、業務資訊或類似內容，這會很有用。"
  frontend_custom_header:
-  zh-Hans: "在所有前端页面的最开头以 HTML 形式插入。 如果您想在所有此类页面中包含网站徽标、个性化页头、脚本或类似内容，这会很有用。"
-  zh-Hant: "在所有前端頁面的最開頭以 HTML 形式插入。 如果您想在所有此類頁面中包含網站標誌、個人化頁首、指令碼或類似內容，這會很有用。"
+  zh-Hans: "在所有前端页面的最开头以 HTML 形式插入。如果您想在所有此类页面中包含网站徽标、个性化页头、脚本或类似内容，这会很有用。"
+  zh-Hant: "在所有前端頁面的最開頭以 HTML 形式插入。如果您想在所有此類頁面中包含網站標誌、個人化頁首、指令碼或類似內容，這會很有用。"
  frontend_default_algo: {"zh-Hans": "定义今后所有密码和会话要使用的算法。", "zh-Hant": "定義今後所有密碼和會話要使用的演算法。"}
  frontend_frontend_log: {"zh-Hans": "用于记录前端登录尝试的文件。请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄前端登入嘗試的檔案。請指定一個檔案名稱，或留空以停用。"}
  frontend_magnification: {"zh-Hans": "字体放大。默认值 = 1。", "zh-Hant": "字型放大。預設值 = 1。"}
@@ -205,84 +205,84 @@ config:
  frontend_numbers: {"zh-Hans": "您希望如何显示数字？请选择在您看来最正确的示例。", "zh-Hant": "您希望如何顯示數字？請選擇在您看來最正確的範例。"}
  frontend_theme: {"zh-Hans": "用于前端的主题。", "zh-Hant": "用於前端的主題。"}
  frontend_theme_mode: {"zh-Hans": "用于前端主题的模式。", "zh-Hant": "用於前端主題的模式。"}
- legal: "法律要求的配置。"
+ legal: {"zh-Hans": "法律要求的配置。", "zh-Hant": "法律要求的設定。"}
  legal_privacy_policy: {"zh-Hans": "要在任何生成的页面的页脚中显示的相关隐私政策的地址。请指定一个 URL，或留空以禁用。", "zh-Hant": "要在任何生成的頁面頁尾中顯示的相關隱私權政策的網址。請指定一個 URL，或留空以停用。"}
- legal_pseudonymise_ip_addresses: {"zh-Hans": "记录日志时是否对 IP 地址进行假名化处理？True（真） = 是【默认】； False（假） = 否。", "zh-Hant": "記錄日誌時是否對 IP 位址進行假名化處理？True（真） = 是【預設】； False（假） = 否。"}
+ legal_pseudonymise_ip_addresses: {"zh-Hans": "记录日志时是否对 IP 地址进行假名化处理？True（真） = 是【默认】；False（假） = 否。", "zh-Hant": "記錄日誌時是否對 IP 位址進行假名化處理？True（真） = 是【預設】；False（假） = 否。"}
  quarantine: {"zh-Hans": "隔离区的配置。", "zh-Hant": "隔離區的設定。"}
  quarantine_quarantine_key:
-  zh-Hans: "如果您希望phpMussel 隔离被阻止的文件上传，它是可以做到的。 只是希望保护自己的网站或主机环境、对深入分析被标记的可疑上传文件并不感兴趣的普通用户，应保持此功能处于禁用状态；而任何希望进一步分析被标记的可疑上传文件（用于恶意软件研究或类似目的）的用户，则应启用此功能。 对被标记的可疑上传文件进行隔离，有时还能帮助调试误报——如果误报对您来说经常发生的话。 要禁用隔离功能，只需将 <code>quarantine_key</code> 指令留空，或在其内容尚不为空时清除其内容即可。 要启用隔离功能，请在该指令中输入某个值。 <code>quarantine_key</code> 是隔离功能的一项重要安全特性，其作用是防止隔离功能被潜在攻击者利用，并防止隔离区中存储的数据被意外执行。 <code>quarantine_key</code> 应像对待密码一样对待：越长越好，并严加保管。 为获得最佳效果，请与 <code>delete_on_sight</code> 配合使用。"
-  zh-Hant: "如果您希望phpMussel 隔離被阻止的檔案上傳，它是可以做到的。 只是希望保護自己的網站或主機環境、對深入分析被標記的可疑上傳檔案並不感興趣的一般使用者，應保持此功能處於停用狀態；而任何希望進一步分析被標記的可疑上傳檔案（用於惡意軟體研究或類似目的）的使用者，則應啟用此功能。 對被標記的可疑上傳檔案進行隔離，有時還能協助偵錯誤報——如果誤報對您來說經常發生的話。 要停用隔離功能，只需將 <code>quarantine_key</code> 指令留空，或在其內容尚不為空時清除其內容即可。 要啟用隔離功能，請在該指令中輸入某個值。 <code>quarantine_key</code> 是隔離功能的一項重要安全特性，其作用是防止隔離功能被潛在攻擊者利用，並防止隔離區中儲存的資料被意外執行。 <code>quarantine_key</code> 應像對待密碼一樣對待：越長越好，並嚴加保管。 為獲得最佳效果，請與 <code>delete_on_sight</code> 配合使用。"
- quarantine_quarantine_max_files: {"zh-Hans": "隔离区中允许存在的最大文件数。 当向隔离区添加新文件时，如果超过此数量，旧文件将被删除，直到剩余文件数不再超过此数量。 默认值 = 100。", "zh-Hant": "隔離區中允許存在的最大檔案數。 當向隔離區新增檔案時，如果超過此數量，舊檔案將被刪除，直到剩餘檔案數不再超過此數量。 預設值 = 100。"}
+  zh-Hans: "如果希望 phpMussel 隔离被阻止的文件上传，这是可以做到的。只是希望保护自己的网站或主机环境、对深入分析被标记的可疑上传文件并不感兴趣的普通用户，应保持此功能处于禁用状态；而任何希望进一步分析被标记的可疑上传文件（用于恶意软件研究或类似目的）的用户，则应启用此功能。对被标记的可疑上传文件进行隔离，有时还能帮助调试误报——如果误报对您来说经常发生的话。要禁用隔离功能，只需将 <code>quarantine_key</code> 指令留空，或在其内容尚不为空时清除其内容即可。要启用隔离功能，请在该指令中输入某个值。<code>quarantine_key</code> 是隔离功能的一项重要安全特性，其作用是防止隔离功能被潜在攻击者利用，并防止隔离区中存储的数据被意外执行。<code>quarantine_key</code> 应像对待密码一样对待：越长越好，并严加保管。为获得最佳效果，请与 <code>delete_on_sight</code> 配合使用。"
+  zh-Hant: "如果希望 phpMussel 隔離被阻止的檔案上傳，這是可以做到的。只是希望保護自己的網站或主機環境、對深入分析被標記的可疑上傳檔案並不感興趣的一般使用者，應保持此功能處於停用狀態；而任何希望進一步分析被標記的可疑上傳檔案（用於惡意軟體研究或類似目的）的使用者，則應啟用此功能。對被標記的可疑上傳檔案進行隔離，有時還能協助偵錯誤報——如果誤報對您來說經常發生的話。要停用隔離功能，只需將 <code>quarantine_key</code> 指令留空，或在其內容尚不為空時清除其內容即可。要啟用隔離功能，請在該指令中輸入某個值。<code>quarantine_key</code> 是隔離功能的一項重要安全特性，其作用是防止隔離功能被潛在攻擊者利用，並防止隔離區中儲存的資料被意外執行。<code>quarantine_key</code> 應像對待密碼一樣對待：越長越好，並嚴加保管。為獲得最佳效果，請與 <code>delete_on_sight</code> 配合使用。"
+ quarantine_quarantine_max_files: {"zh-Hans": "隔离区中允许存在的最大文件数。当向隔离区添加新文件时，如果超过此数量，旧文件将被删除，直到剩余文件数不再超过此数量。默认值 = 100。", "zh-Hant": "隔離區中允許存在的最大檔案數。當向隔離區新增檔案時，如果超過此數量，舊檔案將被刪除，直到剩餘檔案數不再超過此數量。預設值 = 100。"}
  quarantine_quarantine_max_filesize:
-  zh-Hans: "允许隔离的文件的最大大小。 大于所指定值的文件将不会被隔离。 此指令很重要，因为它可以加大潜在攻击者向您的隔离区灌入不需要的数据的难度，而这类灌入可能会在您的托管服务上造成数据用量失控。 默认值 = 2MB。"
-  zh-Hant: "允許隔離的檔案的最大大小。 大於所指定值的檔案將不會被隔離。 此指令很重要，因為它可以加大潛在攻擊者向您的隔離區灌入不需要的資料的難度，而這類灌入可能會在您的託管服務上造成資料用量失控。 預設值 = 2MB。"
+  zh-Hans: "允许隔离的文件的最大大小。大于所指定值的文件将不会被隔离。此指令很重要，因为它可以加大潜在攻击者向您的隔离区灌入不需要的数据的难度，而这类灌入可能会在您的托管服务上造成数据用量失控。默认值 = 2MB。"
+  zh-Hant: "允許隔離的檔案的最大大小。大於所指定值的檔案將不會被隔離。此指令很重要，因為它可以加大潛在攻擊者向您的隔離區灌入不需要的資料的難度，而這類灌入可能會在您的託管服務上造成資料用量失控。預設值 = 2MB。"
  quarantine_quarantine_max_usage:
-  zh-Hans: "允许隔离区使用的最大内存量。 如果隔离区使用的总内存达到此值，将删除最旧的隔离文件，直到已用总内存不再达到此值。 此指令很重要，因为它可以加大潜在攻击者向您的隔离区灌入不需要的数据的难度，而这类灌入可能会在您的托管服务上造成数据用量失控。 默认值 = 64MB。"
-  zh-Hant: "允許隔離區使用的最大記憶體量。 如果隔離區使用的總記憶體達到此值，將刪除最舊的隔離檔案，直到已用總記憶體不再達到此值。 此指令很重要，因為它可以加大潛在攻擊者向您的隔離區灌入不需要的資料的難度，而這類灌入可能會在您的託管服務上造成資料用量失控。 預設值 = 64MB。"
+  zh-Hans: "允许隔离区使用的最大内存量。如果隔离区使用的总内存达到此值，将删除最旧的隔离文件，直到已用总内存不再达到此值。此指令很重要，因为它可以加大潜在攻击者向您的隔离区灌入不需要的数据的难度，而这类灌入可能会在您的托管服务上造成数据用量失控。默认值 = 64MB。"
+  zh-Hant: "允許隔離區使用的最大記憶體量。如果隔離區使用的總記憶體達到此值，將刪除最舊的隔離檔案，直到已用總記憶體不再達到此值。此指令很重要，因為它可以加大潛在攻擊者向您的隔離區灌入不需要的資料的難度，而這類灌入可能會在您的託管服務上造成資料用量失控。預設值 = 64MB。"
  signatures: {"zh-Hans": "特征码、特征码文件等的配置。", "zh-Hant": "特徵碼、特徵碼檔案等的設定。"}
- signatures_active: {"zh-Hans": "活动特征码文件的列表，以逗号分隔。 注意：必须先安装特征码文件，然后才能启用它们。 为使测试文件正常工作，必须安装并启用特征码文件。", "zh-Hant": "作用中特徵碼檔案的清單，以逗號分隔。 注意：必須先安裝特徵碼檔案，才能啟用它們。 為使測試檔案正常運作，必須安裝並啟用特徵碼檔案。"}
- signatures_detect_adware: {"zh-Hans": "phpMussel 是否应解析特征码来检测广告软件？ False（假） = 否； True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應解析特徵碼來偵測廣告軟體？ False（假） = 否； True（真） = 是【預設】。"}
- signatures_detect_deface: {"zh-Hans": "phpMussel 是否应解析特征码来检测网页篡改和篡改者？ False（假） = 否； True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應解析特徵碼來偵測網頁竄改和竄改者？ False（假） = 否； True（真） = 是【預設】。"}
- signatures_detect_encryption: {"zh-Hans": "phpMussel 是否应检测并阻止加密文件？ False（假） = 否； True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應偵測並阻止加密檔案？ False（假） = 否； True（真） = 是【預設】。"}
- signatures_detect_joke_hoax: {"zh-Hans": "phpMussel 是否应解析特征码来检测玩笑/恶作剧类恶意软件/病毒？ False（假） = 否； True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應解析特徵碼來偵測玩笑/惡作劇類惡意軟體/病毒？ False（假） = 否； True（真） = 是【預設】。"}
- signatures_detect_packer_packed: {"zh-Hans": "phpMussel 是否应解析特征码来检测加壳程序和已加壳数据？ False（假） = 否； True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應解析特徵碼來偵測加殼程式和已加殼資料？ False（假） = 否； True（真） = 是【預設】。"}
- signatures_detect_pua_pup: {"zh-Hans": "phpMussel 是否应解析特征码来检测 PUA/PUP？ False（假） = 否； True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應解析特徵碼來偵測 PUA/PUP？ False（假） = 否； True（真） = 是【預設】。"}
- signatures_detect_shell: {"zh-Hans": "phpMussel 是否应解析特征码来检测 shell 脚本？ False（假） = 否； True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應解析特徵碼來偵測 Shell 指令碼？ False（假） = 否； True（真） = 是【預設】。"}
+ signatures_active: {"zh-Hans": "活动特征码文件的列表，以逗号分隔。注意：必须先安装特征码文件，然后才能启用它们。为使测试文件正常工作，必须安装并启用特征码文件。", "zh-Hant": "作用中特徵碼檔案的清單，以逗號分隔。注意：必須先安裝特徵碼檔案，才能啟用它們。為使測試檔案正常運作，必須安裝並啟用特徵碼檔案。"}
+ signatures_detect_adware: {"zh-Hans": "phpMussel 是否应解析特征码来检测广告软件？False（假） = 否；True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應解析特徵碼來偵測廣告軟體？False（假） = 否；True（真） = 是【預設】。"}
+ signatures_detect_deface: {"zh-Hans": "phpMussel 是否应解析特征码来检测网页篡改和篡改者？False（假） = 否；True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應解析特徵碼來偵測網頁竄改和竄改者？False（假） = 否；True（真） = 是【預設】。"}
+ signatures_detect_encryption: {"zh-Hans": "phpMussel 是否应检测并阻止加密文件？False（假） = 否；True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應偵測並阻止加密檔案？False（假） = 否；True（真） = 是【預設】。"}
+ signatures_detect_joke_hoax: {"zh-Hans": "phpMussel 是否应解析特征码来检测玩笑/恶作剧类恶意软件/病毒？False（假） = 否；True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應解析特徵碼來偵測玩笑/惡作劇類惡意軟體/病毒？False（假） = 否；True（真） = 是【預設】。"}
+ signatures_detect_packer_packed: {"zh-Hans": "phpMussel 是否应解析特征码来检测加壳程序和已加壳数据？False（假） = 否；True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應解析特徵碼來偵測加殼程式和已加殼資料？False（假） = 否；True（真） = 是【預設】。"}
+ signatures_detect_pua_pup: {"zh-Hans": "phpMussel 是否应解析特征码来检测 PUA/PUP？False（假） = 否；True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應解析特徵碼來偵測 PUA/PUP？False（假） = 否；True（真） = 是【預設】。"}
+ signatures_detect_shell: {"zh-Hans": "phpMussel 是否应解析特征码来检测 shell 脚本？False（假） = 否；True（真） = 是【默认】。", "zh-Hant": "phpMussel 是否應解析特徵碼來偵測 Shell 指令碼？False（假） = 否；True（真） = 是【預設】。"}
  signatures_fail_extensions_silently:
-  zh-Hans: "phpMussel 是否应在扩展缺失时报告？ 如果禁用 <code>fail_extensions_silently</code>，缺失的扩展将在扫描时报告；如果启用 <code>fail_extensions_silently</code>，缺失的扩展将被忽略，扫描会将这些文件报告为没有问题。 禁用此指令可能会提高安全性，但也可能导致误报增加。 False（假） = 禁用； True（真） = 启用【默认】。"
-  zh-Hant: "phpMussel 是否應在擴充功能缺失時回報？ 如果停用 <code>fail_extensions_silently</code>，缺失的擴充功能將在掃描時回報；如果啟用 <code>fail_extensions_silently</code>，缺失的擴充功能將被忽略，掃描會將這些檔案回報為沒有問題。 停用此指令可能會提高安全性，但也可能導致誤報增加。 False（假） = 停用； True（真） = 啟用【預設】。"
+  zh-Hans: "phpMussel 是否应在扩展缺失时报告？如果禁用 <code>fail_extensions_silently</code>，缺失的扩展将在扫描时报告；如果启用 <code>fail_extensions_silently</code>，缺失的扩展将被忽略，扫描会将这些文件报告为没有问题。禁用此指令可能会提高安全性，但也可能导致误报增加。False（假） = 禁用；True（真） = 启用【默认】。"
+  zh-Hant: "phpMussel 是否應在擴充功能缺失時回報？如果停用 <code>fail_extensions_silently</code>，缺失的擴充功能將在掃描時回報；如果啟用 <code>fail_extensions_silently</code>，缺失的擴充功能將被忽略，掃描會將這些檔案回報為沒有問題。停用此指令可能會提高安全性，但也可能導致誤報增加。False（假） = 停用；True（真） = 啟用【預設】。"
  signatures_fail_silently:
-  zh-Hans: "phpMussel 是否应在特征码文件缺失或损坏时报告？ 如果禁用 <code>fail_silently</code>，缺失和损坏的文件将在扫描时报告；如果启用 <code>fail_silently</code>，缺失和损坏的文件将被忽略，扫描会将这些文件报告为没有问题。 通常应保持此项不变，除非您遇到崩溃或类似问题。 False（假） = 禁用； True（真） = 启用【默认】。"
-  zh-Hant: "phpMussel 是否應在特徵碼檔案缺失或損壞時回報？ 如果停用 <code>fail_silently</code>，缺失和損壞的檔案將在掃描時回報；如果啟用 <code>fail_silently</code>，缺失和損壞的檔案將被忽略，掃描會將這些檔案回報為沒有問題。 通常應保持此項不變，除非您遇到當機或類似問題。 False（假） = 停用； True（真） = 啟用【預設】。"
+  zh-Hans: "phpMussel 是否应在特征码文件缺失或损坏时报告？如果禁用 <code>fail_silently</code>，缺失和损坏的文件将在扫描时报告；如果启用 <code>fail_silently</code>，缺失和损坏的文件将被忽略，扫描会将这些文件报告为没有问题。通常应保持此项不变，除非您遇到崩溃或类似问题。False（假） = 禁用；True（真） = 启用【默认】。"
+  zh-Hant: "phpMussel 是否應在特徵碼檔案缺失或損壞時回報？如果停用 <code>fail_silently</code>，缺失和損壞的檔案將在掃描時回報；如果啟用 <code>fail_silently</code>，缺失和損壞的檔案將被忽略，掃描會將這些檔案回報為沒有問題。通常應保持此項不變，除非您遇到當機或類似問題。False（假） = 停用；True（真） = 啟用【預設】。"
  signatures_heuristic_threshold:
-  zh-Hans: "有些 phpMussel 特征码旨在识别文件中可疑且可能恶意的指标，其本身并不直接将这些文件判定为恶意。 这个“阈值”值告诉 phpMussel 在将这些文件标记为恶意之前所允许的最大权重。 在此上下文中，权重的定义是所识别出的可疑且可能恶意指标的总数。 默认情况下，此值将设为 3。 较低的值通常会导致误报出现得更频繁，但能标记出更多恶意文件；较高的值通常会使误报更少，但标记出的恶意文件也更少。 通常最好将此值保持为默认值，除非您遇到与之相关的问题。"
-  zh-Hant: "有些 phpMussel 特徵碼旨在識別檔案中可疑且可能惡意的指標，其本身並不直接將這些檔案判定為惡意。 這個「閾值」值告訴 phpMussel 在將這些檔案標記為惡意之前所允許的最大權重。 在此上下文中，權重的定義是所識別出的可疑且可能惡意指標的總數。 預設情況下，此值將設為 3。 較低的值通常會導致誤報出現得更頻繁，但能標記出更多惡意檔案；較高的值通常會使誤報更少，但標記出的惡意檔案也更少。 通常最好將此值保持為預設值，除非您遇到與之相關的問題。"
- supplementary_cache_options: {"zh-Hans": "补充缓存选项。 注意：更改这些值可能会使您登出。", "zh-Hant": "補充快取選項。 注意：變更這些值可能會使您登出。"}
- supplementary_cache_options_enable_apcu: {"zh-Hans": "指定是否尝试使用 APCu 进行缓存。 默认值 = True。", "zh-Hant": "指定是否嘗試使用 APCu 進行快取。 預設值 = True。"}
- supplementary_cache_options_enable_memcached: {"zh-Hans": "指定是否尝试使用 Memcached 进行缓存。 默认值 = False。", "zh-Hant": "指定是否嘗試使用 Memcached 進行快取。 預設值 = False。"}
- supplementary_cache_options_enable_pdo: {"zh-Hans": "指定是否尝试使用 PDO 进行缓存。 默认值 = False。", "zh-Hant": "指定是否嘗試使用 PDO 進行快取。 預設值 = False。"}
- supplementary_cache_options_enable_redis: {"zh-Hans": "指定是否尝试使用 Redis 进行缓存。 默认值 = False。", "zh-Hant": "指定是否嘗試使用 Redis 進行快取。 預設值 = False。"}
- supplementary_cache_options_memcached_host: {"zh-Hans": "Memcached 主机值。 默认值 = localhost。", "zh-Hant": "Memcached 主機值。 預設值 = localhost。"}
- supplementary_cache_options_memcached_port: {"zh-Hans": "Memcached 端口值。 默认值 = “11211”。", "zh-Hant": "Memcached 連接埠值。 預設值 = 「11211」。"}
- supplementary_cache_options_pdo_dsn: {"zh-Hans": "PDO DSN 值。 默认值 = “mysql:dbname=phpmussel;host=localhost;port=3306”。", "zh-Hant": "PDO DSN 值。 預設值 = 「mysql:dbname=phpmussel;host=localhost;port=3306」。"}
+  zh-Hans: "有些 phpMussel 特征码旨在识别文件中可疑且可能恶意的指标，其本身并不直接将这些文件判定为恶意。这个“阈值”值告诉 phpMussel 在将这些文件标记为恶意之前所允许的最大权重。在此上下文中，权重的定义是所识别出的可疑且可能恶意指标的总数。默认情况下，此值将设为 3。较低的值通常会导致误报出现得更频繁，但能标记出更多恶意文件；较高的值通常会使误报更少，但标记出的恶意文件也更少。通常最好将此值保持为默认值，除非您遇到与之相关的问题。"
+  zh-Hant: "有些 phpMussel 特徵碼旨在識別檔案中可疑且可能惡意的指標，其本身並不直接將這些檔案判定為惡意。這個「閾值」值告訴 phpMussel 在將這些檔案標記為惡意之前所允許的最大權重。在此上下文中，權重的定義是所識別出的可疑且可能惡意指標的總數。預設情況下，此值將設為 3。較低的值通常會導致誤報出現得更頻繁，但能標記出更多惡意檔案；較高的值通常會使誤報更少，但標記出的惡意檔案也更少。通常最好將此值保持為預設值，除非您遇到與之相關的問題。"
+ supplementary_cache_options: {"zh-Hans": "补充缓存选项。注意：更改这些值可能会使您登出。", "zh-Hant": "補充快取選項。注意：變更這些值可能會使您登出。"}
+ supplementary_cache_options_enable_apcu: {"zh-Hans": "指定是否尝试使用 APCu 进行缓存。默认值 = True。", "zh-Hant": "指定是否嘗試使用 APCu 進行快取。預設值 = True。"}
+ supplementary_cache_options_enable_memcached: {"zh-Hans": "指定是否尝试使用 Memcached 进行缓存。默认值 = False。", "zh-Hant": "指定是否嘗試使用 Memcached 進行快取。預設值 = False。"}
+ supplementary_cache_options_enable_pdo: {"zh-Hans": "指定是否尝试使用 PDO 进行缓存。默认值 = False。", "zh-Hant": "指定是否嘗試使用 PDO 進行快取。預設值 = False。"}
+ supplementary_cache_options_enable_redis: {"zh-Hans": "指定是否尝试使用 Redis 进行缓存。默认值 = False。", "zh-Hant": "指定是否嘗試使用 Redis 進行快取。預設值 = False。"}
+ supplementary_cache_options_memcached_host: {"zh-Hans": "Memcached 主机值。默认值 = localhost。", "zh-Hant": "Memcached 主機值。預設值 = localhost。"}
+ supplementary_cache_options_memcached_port: {"zh-Hans": "Memcached 端口值。默认值 = “11211”。", "zh-Hant": "Memcached 連接埠值。預設值 = 「11211」。"}
+ supplementary_cache_options_pdo_dsn: {"zh-Hans": "PDO DSN 值。默认值 = “mysql:dbname=phpmussel;host=localhost;port=3306”。", "zh-Hant": "PDO DSN 值。預設值 = 「mysql:dbname=phpmussel;host=localhost;port=3306」。"}
  supplementary_cache_options_pdo_password: {"zh-Hans": "PDO 密码。", "zh-Hant": "PDO 密碼。"}
  supplementary_cache_options_pdo_username: {"zh-Hans": "PDO 用户名。", "zh-Hant": "PDO 使用者名稱。"}
  supplementary_cache_options_prefix:
-  zh-Hans: "此处指定的值将被前置到所有缓存条目的键上。 默认值 = “phpMussel_”。 当同一台服务器上存在多个安装时，这对于使它们的缓存彼此隔离会很有用。"
-  zh-Hant: "此處指定的值將被前置到所有快取項目的鍵上。 預設值 = 「phpMussel_」。 當同一台伺服器上存在多個安裝時，這對於使它們的快取彼此隔離會很有用。"
- supplementary_cache_options_redis_database_number: {"zh-Hans": "Redis 数据库编号。 默认值 = 0。 注意：在 Redis Cluster 中不能使用 0 以外的值。", "zh-Hant": "Redis 資料庫編號。 預設值 = 0。 注意：在 Redis Cluster 中不能使用 0 以外的值。"}
- supplementary_cache_options_redis_host: {"zh-Hans": "Redis 主机值。 默认值 = localhost。", "zh-Hant": "Redis 主機值。 預設值 = localhost。"}
- supplementary_cache_options_redis_port: {"zh-Hans": "Redis 端口值。 默认值 = “6379”。", "zh-Hant": "Redis 連接埠值。 預設值 = 「6379」。"}
- supplementary_cache_options_redis_timeout: {"zh-Hans": "Redis 超时值。 默认值 = “2.5”。", "zh-Hant": "Redis 逾時值。 預設值 = 「2.5」。"}
- urlscanner: {"zh-Hans": "URL 扫描器的配置。", "zh-Hant": "URL 掃描器的設定。"}
- urlscanner_cache_time: {"zh-Hans": "API 查询的结果应缓存多长时间（以秒为单位）？ 默认值为 3600 秒（1 小时）。", "zh-Hant": "API 查詢的結果應快取多長時間（以秒為單位）？ 預設值為 3600 秒（1 小時）。"}
+  zh-Hans: "此处指定的值将被前置到所有缓存条目的键上。默认值 = “phpMussel_”。当同一台服务器上存在多个安装时，这对于使它们的缓存彼此隔离会很有用。"
+  zh-Hant: "此處指定的值將被前置到所有快取項目的鍵上。預設值 = 「phpMussel_」。當同一台伺服器上存在多個安裝時，這對於使它們的快取彼此隔離會很有用。"
+ supplementary_cache_options_redis_database_number: {"zh-Hans": "Redis 数据库编号。默认值 = 0。注意：在 Redis Cluster 中不能使用 0 以外的值。", "zh-Hant": "Redis 資料庫編號。預設值 = 0。注意：在 Redis Cluster 中不能使用 0 以外的值。"}
+ supplementary_cache_options_redis_host: {"zh-Hans": "Redis 主机值。默认值 = localhost。", "zh-Hant": "Redis 主機值。預設值 = localhost。"}
+ supplementary_cache_options_redis_port: {"zh-Hans": "Redis 端口值。默认值 = “6379”。", "zh-Hant": "Redis 連接埠值。預設值 = 「6379」。"}
+ supplementary_cache_options_redis_timeout: {"zh-Hans": "Redis 超时值。默认值 = “2.5”。", "zh-Hant": "Redis 逾時值。預設值 = 「2.5」。"}
+ urlscanner: {"zh-Hans": "URL 扫描程序的配置。", "zh-Hant": "URL 掃描器的設定。"}
+ urlscanner_cache_time: {"zh-Hans": "API 查询的结果应缓存多长时间（以秒为单位）？默认值为 3600 秒（1 小时）。", "zh-Hant": "API 查詢的結果應快取多長時間（以秒為單位）？預設值為 3600 秒（1 小時）。"}
  urlscanner_google_api_key: {"zh-Hans": "当定义了必要的 API 密钥时，启用对 Google Safe Browsing API 的查询。", "zh-Hant": "當定義了必要的 API 金鑰時，啟用對 Google Safe Browsing API 的查詢。"}
  urlscanner_maximum_api_lookups:
-  zh-Hans: "每次单独扫描迭代中所允许执行的最大 API 查询数。 由于每次额外的 API 查询都会增加完成每次扫描迭代所需的总时间，您可能希望设置一个限制以加快整体扫描过程。 当设为 0 时，将不应用此类最大允许数量。 默认设为 10。"
-  zh-Hant: "每次個別掃描迭代中所允許執行的最大 API 查詢數。 由於每次額外的 API 查詢都會增加完成每次掃描迭代所需的總時間，您可能希望設定一個限制以加快整體掃描流程。 當設為 0 時，將不套用此類最大允許數量。 預設設為 10。"
- urlscanner_maximum_api_lookups_response: {"zh-Hans": "如果超出所允许的最大 API 查询数，该怎么办？ False（假） = 不做任何事（继续处理）【默认】； True（真） = 标记/阻止该文件。", "zh-Hant": "如果超出所允許的最大 API 查詢數，該怎麼辦？ False（假） = 不做任何事（繼續處理）【預設】； True（真） = 標記/阻止該檔案。"}
- virustotal: "VirusTotal 整合的配置。"
+  zh-Hans: "每次单独扫描迭代中所允许执行的最大 API 查询数。由于每次额外的 API 查询都会增加完成每次扫描迭代所需的总时间，您可能希望设置一个限制以加快整体扫描过程。当设为 0 时，将不应用此类最大允许数量。默认设为 10。"
+  zh-Hant: "每次個別掃描迭代中所允許執行的最大 API 查詢數。由於每次額外的 API 查詢都會增加完成每次掃描迭代所需的總時間，您可能希望設定一個限制以加快整體掃描流程。當設為 0 時，將不套用此類最大允許數量。預設設為 10。"
+ urlscanner_maximum_api_lookups_response: {"zh-Hans": "如果超出所允许的最大 API 查询数，该怎么办？False（假） = 不做任何事（继续处理）【默认】；True（真） = 标记/阻止该文件。", "zh-Hant": "如果超出所允許的最大 API 查詢數，該怎麼辦？False（假） = 不做任何事（繼續處理）【預設】；True（真） = 標記/阻止該檔案。"}
+ virustotal: {"zh-Hans": "VirusTotal 整合的配置。", "zh-Hant": "VirusTotal 整合的設定。"}
  virustotal_vt_public_api_key:
-  zh-Hans: "可选地，phpMussel 可以使用 VirusTotal API 扫描文件，以此大幅提高针对病毒、木马、恶意软件及其他威胁的防护水平。 默认情况下，使用 VirusTotal API 扫描文件的功能处于禁用状态。 要启用它，需要来自 VirusTotal 的 API 密钥。 鉴于这可以为您带来显著的好处，我强烈建议您启用它。 但请注意，要使用 VirusTotal API，您<strong><em>必须</em></strong>同意其服务条款，并且<strong><em>必须</em></strong>遵守 VirusTotal 文档所述的所有准则！ 您<strong><em>不得</em></strong>使用此集成功能，除非：您已阅读并同意 VirusTotal 及其 API 的服务条款。 您已阅读并至少理解 VirusTotal 公开 API 文档的前言（即“VirusTotal Public API v2.0”之后、“Contents”之前的所有内容）。"
-  zh-Hant: "可選地，phpMussel 可以使用 VirusTotal API 掃描檔案，以此大幅提高針對病毒、木馬、惡意軟體及其他威脅的防護水準。 預設情況下，使用 VirusTotal API 掃描檔案的功能處於停用狀態。 要啟用它，需要來自 VirusTotal 的 API 金鑰。 鑑於這可以為您帶來顯著的好處，我強烈建議您啟用它。 但請注意，要使用 VirusTotal API，您<strong><em>必須</em></strong>同意其服務條款，並且<strong><em>必須</em></strong>遵守 VirusTotal 文件所述的所有準則！ 您<strong><em>不得</em></strong>使用此整合功能，除非：您已閱讀並同意 VirusTotal 及其 API 的服務條款。 您已閱讀並至少理解 VirusTotal 公開 API 文件的前言（即「VirusTotal Public API v2.0」之後、「Contents」之前的所有內容）。"
+  zh-Hans: "可选地，phpMussel 可以使用 VirusTotal API 扫描文件，以此大幅提高针对病毒、木马、恶意软件及其他威胁的防护水平。默认情况下，使用 VirusTotal API 扫描文件的功能处于禁用状态。要启用它，需要来自 VirusTotal 的 API 密钥。鉴于这可以为您带来显著的好处，我强烈建议您启用它。但请注意，要使用 VirusTotal API，您<strong><em>必须</em></strong>同意其服务条款，并且<strong><em>必须</em></strong>遵守 VirusTotal 文档所述的所有准则！您<strong><em>不得</em></strong>使用此集成功能，除非：您已阅读并同意 VirusTotal 及其 API 的服务条款。您已阅读并至少理解 VirusTotal 公开 API 文档的前言（即“VirusTotal Public API v2.0”之后、“Contents”之前的所有内容）。"
+  zh-Hant: "可選地，phpMussel 可以使用 VirusTotal API 掃描檔案，以此大幅提高針對病毒、木馬、惡意軟體及其他威脅的防護水準。預設情況下，使用 VirusTotal API 掃描檔案的功能處於停用狀態。要啟用它，需要來自 VirusTotal 的 API 金鑰。鑑於這可以為您帶來顯著的好處，我強烈建議您啟用它。但請注意，要使用 VirusTotal API，您<strong><em>必須</em></strong>同意其服務條款，並且<strong><em>必須</em></strong>遵守 VirusTotal 文件所述的所有準則！您<strong><em>不得</em></strong>使用此整合功能，除非：您已閱讀並同意 VirusTotal 及其 API 的服務條款。您已閱讀並至少理解 VirusTotal 公開 API 文件的前言（即「VirusTotal Public API v2.0」之後、「Contents」之前的所有內容）。"
  virustotal_vt_quota_rate:
-  zh-Hans: "根据 VirusTotal API 文档所述，“在任何给定的 1 分钟时间范围内，它最多只能发起任意性质的 4 次请求。 如果您运行 honeyclient、蜜罐或任何其他自动化程序，向 VirusTotal 提供资源而不仅仅是获取报告，则您有权获得更高的请求速率配额”。 默认情况下，phpMussel 会严格遵守这些限制；但由于这些速率配额可能会被提高，因此提供了这两条指令，供您指示 phpMussel 应遵守何种限制。 除非您已收到相关指示，否则不建议您提高这些值；但是，如果您遇到与达到速率配额相关的问题，降低这些值<strong><em>可能</em></strong>有时会有助于您处理这些问题。 您的速率限制按<code>vt_quota_rate</code> 次任意性质的请求（在任何给定的 <code>vt_quota_time</code> 分钟时间范围内）来确定。"
-  zh-Hant: "根據 VirusTotal API 文件所述，「在任何給定的 1 分鐘時間範圍內，它最多只能發起任意性質的 4 次請求。 如果您執行 honeyclient、蜜罐或任何其他自動化程式，向 VirusTotal 提供資源而不僅僅是取得報告，則您有權獲得更高的請求速率配額」。 預設情況下，phpMussel 會嚴格遵守這些限制；但由於這些速率配額可能會被提高，因此提供了這兩條指令，供您指示 phpMussel 應遵守何種限制。 除非您已收到相關指示，否則不建議您提高這些值；但是，如果您遇到與達到速率配額相關的問題，降低這些值<strong><em>可能</em></strong>有時會有助於您處理這些問題。 您的速率限制按<code>vt_quota_rate</code> 次任意性質的請求（在任何給定的 <code>vt_quota_time</code> 分鐘時間範圍內）來確定。"
+  zh-Hans: "根据 VirusTotal API 文档所述，“在任何给定的 1 分钟时间范围内，它最多只能发起任意性质的 4 次请求。如果您运行 honeyclient、蜜罐或任何其他自动化程序，向 VirusTotal 提供资源而不仅仅是获取报告，则您有权获得更高的请求速率配额”。默认情况下，phpMussel 会严格遵守这些限制；但由于这些速率配额可能会被提高，因此提供了这两条指令，供您指示 phpMussel 应遵守何种限制。除非您已收到相关指示，否则不建议您提高这些值；但是，如果您遇到与达到速率配额相关的问题，降低这些值<strong><em>可能</em></strong>有时会有助于您处理这些问题。您的速率限制按 <code>vt_quota_rate</code> 次任意性质的请求（在任何给定的 <code>vt_quota_time</code> 分钟时间范围内）来确定。"
+  zh-Hant: "根據 VirusTotal API 文件所述，「在任何給定的 1 分鐘時間範圍內，它最多只能發起任意性質的 4 次請求。如果您執行 honeyclient、蜜罐或任何其他自動化程式，向 VirusTotal 提供資源而不僅僅是取得報告，則您有權獲得更高的請求速率配額」。預設情況下，phpMussel 會嚴格遵守這些限制；但由於這些速率配額可能會被提高，因此提供了這兩條指令，供您指示 phpMussel 應遵守何種限制。除非您已收到相關指示，否則不建議您提高這些值；但是，如果您遇到與達到速率配額相關的問題，降低這些值<strong><em>可能</em></strong>有時會有助於您處理這些問題。您的速率限制按 <code>vt_quota_rate</code> 次任意性質的請求（在任何給定的 <code>vt_quota_time</code> 分鐘時間範圍內）來確定。"
  virustotal_vt_quota_time: {"zh-Hans": "（参见上方的说明）。", "zh-Hant": "（參見上方的說明）。"}
  virustotal_vt_suspicion_level:
-  zh-Hans: "默认情况下，phpMussel 会将使用 VirusTotal API 扫描的文件限制为它认为“可疑”的文件。 您可以通过更改 <code>vt_suspicion_level</code> 指令的值，选择性地调整这一限制。"
-  zh-Hant: "預設情況下，phpMussel 會將使用 VirusTotal API 掃描的檔案限制為它認為「可疑」的檔案。 您可以透過變更 <code>vt_suspicion_level</code> 指令的值，選擇性地調整這項限制。"
+  zh-Hans: "默认情况下，phpMussel 会将使用 VirusTotal API 扫描的文件限制为它认为“可疑”的文件。您可以通过更改 <code>vt_suspicion_level</code> 指令的值，选择性地调整这一限制。"
+  zh-Hant: "預設情況下，phpMussel 會將使用 VirusTotal API 掃描的檔案限制為它認為「可疑」的檔案。您可以透過變更 <code>vt_suspicion_level</code> 指令的值，選擇性地調整這項限制。"
  virustotal_vt_weighting:
-  zh-Hans: "phpMussel 应将使用 VirusTotal API 得到的扫描结果作为检测结果还是作为检测权重来应用？ 存在此指令的原因是：尽管使用多个引擎（如 VirusTotal 所做的那样）扫描文件应能提高检测率（从而捕获更多恶意文件），但同时也可能导致更多误报；因此，在某些情况下，将扫描结果用作置信度分数、而非用作确定性结论，可能更好。 如果使用值 0，则使用 VirusTotal API 得到的扫描结果将作为检测结果来应用，因此，如果 VirusTotal 使用的任何引擎将正在扫描的文件标记为恶意，phpMussel 就会将该文件视为恶意。 如果使用任何其他值，则使用 VirusTotal API 得到的扫描结果将作为检测权重来应用，因此，VirusTotal 使用的引擎中，将正在扫描的文件标记为恶意的引擎数量，将作为 phpMussel 是否应将正在扫描的文件视为恶意的置信度分数（或检测权重）（所使用的值将代表被视为恶意所需的最低置信度分数或权重）。 默认使用值 0。"
-  zh-Hant: "phpMussel 應將使用 VirusTotal API 得到的掃描結果作為偵測結果還是作為偵測權重來套用？ 存在此指令的原因是：儘管使用多個引擎（如 VirusTotal 所做的那樣）掃描檔案應能提高偵測率（從而捕獲更多惡意檔案），但同時也可能導致更多誤報；因此，在某些情況下，將掃描結果用作信賴分數、而非用作確定性結論，可能更好。 如果使用值 0，則使用 VirusTotal API 得到的掃描結果將作為偵測結果來套用，因此，如果 VirusTotal 使用的任何引擎將正在掃描的檔案標記為惡意，phpMussel 就會將該檔案視為惡意。 如果使用任何其他值，則使用 VirusTotal API 得到的掃描結果將作為偵測權重來套用，因此，VirusTotal 使用的引擎中，將正在掃描的檔案標記為惡意的引擎數量，將作為 phpMussel 是否應將正在掃描的檔案視為惡意的信賴分數（或偵測權重）（所使用的值將代表被視為惡意所需的最低信賴分數或權重）。 預設使用值 0。"
+  zh-Hans: "phpMussel 应将使用 VirusTotal API 得到的扫描结果作为检测结果还是作为检测权重来应用？存在此指令的原因是：尽管使用多个引擎（如 VirusTotal 所做的那样）扫描文件应能提高检测率（从而捕获更多恶意文件），但同时也可能导致更多误报；因此，在某些情况下，将扫描结果用作置信度分数、而非用作确定性结论，可能更好。如果使用值 0，则使用 VirusTotal API 得到的扫描结果将作为检测结果来应用，因此，如果 VirusTotal 使用的任何引擎将正在扫描的文件标记为恶意，phpMussel 就会将该文件视为恶意。如果使用任何其他值，则使用 VirusTotal API 得到的扫描结果将作为检测权重来应用，因此，VirusTotal 使用的引擎中，将正在扫描的文件标记为恶意的引擎数量，将作为 phpMussel 是否应将正在扫描的文件视为恶意的置信度分数（或检测权重）（所使用的值将代表被视为恶意所需的最低置信度分数或权重）。默认使用值 0。"
+  zh-Hant: "phpMussel 應將使用 VirusTotal API 得到的掃描結果作為偵測結果還是作為偵測權重來套用？存在此指令的原因是：儘管使用多個引擎（如 VirusTotal 所做的那樣）掃描檔案應能提高偵測率（從而捕獲更多惡意檔案），但同時也可能導致更多誤報；因此，在某些情況下，將掃描結果用作信賴分數、而非用作確定性結論，可能更好。如果使用值 0，則使用 VirusTotal API 得到的掃描結果將作為偵測結果來套用，因此，如果 VirusTotal 使用的任何引擎將正在掃描的檔案標記為惡意，phpMussel 就會將該檔案視為惡意。如果使用任何其他值，則使用 VirusTotal API 得到的掃描結果將作為偵測權重來套用，因此，VirusTotal 使用的引擎中，將正在掃描的檔案標記為惡意的引擎數量，將作為 phpMussel 是否應將正在掃描的檔案視為惡意的信賴分數（或偵測權重）（所使用的值將代表被視為惡意所需的最低信賴分數或權重）。預設使用值 0。"
 confirm:
  Action: {"zh-Hans": "您确定要“%s”吗？", "zh-Hant": "您確定要「%s」嗎？"}
 field:
  2FA code: {"zh-Hans": "2FA 代码", "zh-Hant": "2FA 代碼"}
  Clear all: {"zh-Hans": "清除全部", "zh-Hant": "清除全部"}
  Confirm: {"zh-Hans": "确认", "zh-Hant": "確認"}
- Create new account: {"zh-Hans": "创建新帐户", "zh-Hant": "建立新帳戶"}
- Delete account: {"zh-Hans": "删除帐户", "zh-Hant": "刪除帳戶"}
+ Create new account: {"zh-Hans": "创建新账户", "zh-Hant": "建立新帳戶"}
+ Delete account: {"zh-Hans": "删除账户", "zh-Hant": "刪除帳戶"}
  Delete all: {"zh-Hans": "删除所有", "zh-Hant": "刪除所有"}
  Delete: {"zh-Hans": "删除", "zh-Hant": "刪除"}
  Download: {"zh-Hans": "下载", "zh-Hant": "下載"}
@@ -310,14 +310,14 @@ field:
  log_rotation_delete: {"zh-Hans": "删除最旧的日志文件，直到不再超出限制。", "zh-Hant": "刪除最舊的日誌檔案，直到不再超出限制。"}
  vt_suspicion_level_all: {"zh-Hans": "扫描所有文件。", "zh-Hant": "掃描所有檔案。"}
  vt_suspicion_level_executable:
-  zh-Hans: "扫描具有启发式权重的文件、可执行文件，以及可能包含可执行数据的文件。\n可执行文件以及可能包含可执行数据的文件的示例包括 Windows PE 文件、Linux ELF 文件、Mach-O 文件、DOCX 文件、ZIP 文件等。"
-  zh-Hant: "掃描具有啟發式權重的檔案、可執行檔，以及可能包含可執行資料的檔案。\n可執行檔以及可能包含可執行資料的檔案的範例包括 Windows PE 檔案、Linux ELF 檔案、Mach-O 檔案、DOCX 檔案、ZIP 檔案等。"
+  zh-Hans: "扫描具有启发式权重的文件、可执行文件，以及可能包含可执行数据的文件。\n 可执行文件以及可能包含可执行数据的文件的示例包括 Windows PE 文件、Linux ELF 文件、Mach-O 文件、DOCX 文件、ZIP 文件等。"
+  zh-Hant: "掃描具有啟發式權重的檔案、可執行檔，以及可能包含可執行資料的檔案。\n 可執行檔以及可能包含可執行資料的檔案的範例包括 Windows PE 檔案、Linux ELF 檔案、Mach-O 檔案、DOCX 檔案、ZIP 檔案等。"
  vt_suspicion_level_heuristic_only:
-  zh-Hans: "仅扫描具有启发式权重的文件。\n只有当文件产生启发式权重时才会被扫描。 启发式权重可能来自旨在捕获与潜在感染相关的常见指纹的特征码——尽管这些指纹并不一定意味着感染。 在这种情况下，查询可以为值得怀疑但无法提供任何确定性的结果提供第二意见。"
-  zh-Hant: "僅掃描具有啟發式權重的檔案。\n只有當檔案產生啟發式權重時才會被掃描。 啟發式權重可能來自旨在擷取與潛在感染相關的常見指紋的特徵碼——儘管這些指紋並不一定代表感染。 在這種情況下，查詢可以為值得懷疑但無法提供任何確定性的結果提供第二意見。"
+  zh-Hans: "仅扫描具有启发式权重的文件。\n 只有当文件产生启发式权重时才会被扫描。启发式权重可能来自旨在捕获与潜在感染相关的常见指纹的特征码——尽管这些指纹并不一定意味着感染。在这种情况下，查询可以为值得怀疑但无法提供任何确定性的结果提供第二意见。"
+  zh-Hant: "僅掃描具有啟發式權重的檔案。\n 只有當檔案產生啟發式權重時才會被掃描。啟發式權重可能來自旨在擷取與潛在感染相關的常見指紋的特徵碼——儘管這些指紋並不一定代表感染。在這種情況下，查詢可以為值得懷疑但無法提供任何確定性的結果提供第二意見。"
 hints_logging_datetime:
- zh-Hans: "有用提示：您可以使用时间格式占位符，将日期/时间信息附加到日志文件名中。 可用的时间格式占位符显示在{{Links.ConfigRef.time_format}}处。"
- zh-Hant: "有用提示：您可以使用時間格式佔位符，將日期/時間資訊附加到日誌檔案名稱中。 可用的時間格式佔位符顯示在{{Links.ConfigRef.time_format}}處。"
+ zh-Hans: "有用提示：您可以使用时间格式占位符，将日期/时间信息附加到日志文件名中。可用的时间格式占位符显示在{{Links.ConfigRef.time_format}}处。"
+ zh-Hant: "有用提示：您可以使用時間格式佔位符，將日期/時間資訊附加到日誌檔案名稱中。可用的時間格式佔位符顯示在{{Links.ConfigRef.time_format}}處。"
 hints_pdo_dsn:
  zh-Hans: "<strong>常见问题。</strong> <em><a href="{{Links.phpMussel.Docs Base Path}}readme.zh-Hans.md\#user-content-HOW_TO_USE_PDO" hreflang="zh-Hans">“PDO DSN”是什么？如何将 PDO 与 phpMussel 一起使用？</a></em>"
  zh-Hant: "<strong>常見問題。</strong> <em><a href="{{Links.phpMussel.Docs Base Path}}readme.zh-Hant.md\#user-content-HOW_TO_USE_PDO" hreflang="zh-Hant">「PDO DSN」是什麼？如何將 PDO 與 phpMussel 一起使用？</a></em>"
@@ -332,8 +332,8 @@ hints_time_format:
   <code class="s">{Day}</code> – 星期几的缩写名称（英文） – 例如，Tue。<br />
   <code class="s">{dd}</code> – 带前导零的日 – 例如，30。<br />
   <code class="s">{d}</code> – 日 – 例如，30。<br />
-  <code class="s">{hh}</code> – 带前导零的小时（使用24小时制） – 例如，18。<br />
-  <code class="s">{h}</code> – 小时（使用24小时制） – 例如，18。<br />
+  <code class="s">{hh}</code> – 带前导零的小时（使用 24 小时制） – 例如，18。<br />
+  <code class="s">{h}</code> – 小时（使用 24 小时制） – 例如，18。<br />
   <code class="s">{ii}</code> – 带前导零的分钟 – 例如，27。<br />
   <code class="s">{i}</code> – 分钟 – 例如，27。<br />
   <code class="s">{ss}</code> – 带前导零的秒 – 例如，49。<br />
@@ -350,8 +350,8 @@ hints_time_format:
   <code class="s">{Day}</code> – 星期幾的縮寫名稱（英文） – 例如，Tue。<br />
   <code class="s">{dd}</code> – 帶前導零的日 – 例如，30。<br />
   <code class="s">{d}</code> – 日 – 例如，30。<br />
-  <code class="s">{hh}</code> – 帶前導零的小時（使用24小時制） – 例如，18。<br />
-  <code class="s">{h}</code> – 小時（使用24小時制） – 例如，18。<br />
+  <code class="s">{hh}</code> – 帶前導零的小時（使用 24 小時制） – 例如，18。<br />
+  <code class="s">{h}</code> – 小時（使用 24 小時制） – 例如，18。<br />
   <code class="s">{ii}</code> – 帶前導零的分鐘 – 例如，27。<br />
   <code class="s">{i}</code> – 分鐘 – 例如，27。<br />
   <code class="s">{ss}</code> – 帶前導零的秒 – 例如，49。<br />
@@ -359,8 +359,8 @@ hints_time_format:
   <code class="s">{tz}</code> – 時區（不含冒號） – 例如，+0800。<br />
   <code class="s">{t:z}</code> – 時區（附冒號） – 例如，+08:00。
 hints_xlists:
- zh-Hans: "<strong>运作方式。</strong> 如果您的系统只允许上传特定类型的文件，或者明确拒绝某些类型的文件，那么在白名单、黑名单和灰名单中指定这些文件类型，可以让脚本跳过某些文件类型，从而提高扫描速度。 格式为 CSV（逗号分隔值）。<br /><br /><strong>处理逻辑顺序。</strong> 如果文件类型在白名单中，则不扫描也不阻止该文件，并且不将该文件与黑名单或灰名单进行比对。 如果文件类型在黑名单中，则不扫描该文件，但仍然阻止它，并且不将该文件与灰名单进行比对。 如果灰名单为空，或者灰名单不为空且该文件类型在灰名单中，则照常扫描该文件，并根据扫描结果决定是否阻止它；但如果灰名单不为空且该文件类型不在灰名单中，则将该文件视为在黑名单中，因此不扫描它，但仍然阻止它。"
- zh-Hant: "<strong>運作方式。</strong> 如果您的系統只允許上傳特定類型的檔案，或者明確拒絕某些類型的檔案，那麼在白名單、黑名單和灰名單中指定這些檔案類型，可以讓指令碼跳過某些檔案類型，從而提高掃描速度。 格式為 CSV（逗號分隔值）。<br /><br /><strong>處理邏輯順序。</strong> 如果檔案類型在白名單中，則不掃描也不阻止該檔案，並且不將該檔案與黑名單或灰名單進行比對。 如果檔案類型在黑名單中，則不掃描該檔案，但仍然阻止它，並且不將該檔案與灰名單進行比對。 如果灰名單為空，或者灰名單不為空且該檔案類型在灰名單中，則照常掃描該檔案，並根據掃描結果決定是否阻止它；但如果灰名單不為空且該檔案類型不在灰名單中，則將該檔案視為在黑名單中，因此不掃描它，但仍然阻止它。"
+ zh-Hans: "<strong>运作方式。</strong> 如果您的系统只允许上传特定类型的文件，或者明确拒绝某些类型的文件，那么在白名单、黑名单和灰名单中指定这些文件类型，可以让脚本跳过某些文件类型，从而提高扫描速度。格式为 CSV（逗号分隔值）。<br /><br /><strong>处理逻辑顺序。</strong> 如果文件类型在白名单中，则不扫描也不阻止该文件，并且不将该文件与黑名单或灰名单进行比对。如果文件类型在黑名单中，则不扫描该文件，但仍然阻止它，并且不将该文件与灰名单进行比对。如果灰名单为空，或者灰名单不为空且该文件类型在灰名单中，则照常扫描该文件，并根据扫描结果决定是否阻止它；但如果灰名单不为空且该文件类型不在灰名单中，则将该文件视为在黑名单中，因此不扫描它，但仍然阻止它。"
+ zh-Hant: "<strong>運作方式。</strong> 如果您的系統只允許上傳特定類型的檔案，或者明確拒絕某些類型的檔案，那麼在白名單、黑名單和灰名單中指定這些檔案類型，可以讓指令碼跳過某些檔案類型，從而提高掃描速度。格式為 CSV（逗號分隔值）。<br /><br /><strong>處理邏輯順序。</strong> 如果檔案類型在白名單中，則不掃描也不阻止該檔案，並且不將該檔案與黑名單或灰名單進行比對。如果檔案類型在黑名單中，則不掃描該檔案，但仍然阻止它，並且不將該檔案與灰名單進行比對。如果灰名單為空，或者灰名單不為空且該檔案類型在灰名單中，則照常掃描該檔案，並根據掃描結果決定是否阻止它；但如果灰名單不為空且該檔案類型不在灰名單中，則將該檔案視為在黑名單中，因此不掃描它，但仍然阻止它。"
 Some useful links:
  zh-Hans: |+
   一些有用的链接：<br />
@@ -389,7 +389,7 @@ Some useful links:
         </li>
         <li><span class="comCat" role="region" aria-controls="menuOUTRS" aria-expanded="false">其他有用的工具、资源、服务等。</span>
           <ul class="comSub" id="menuOUTRS">
-            <li>{{Links.PhishTank}} – phpMussel URL 扫描器所使用的网络钓鱼数据库。</li>
+            <li>{{Links.PhishTank}} – phpMussel URL 扫描程序所使用的网络钓鱼数据库。</li>
             <li>{{Links.VirusTotal}} – VirusTotal 是一项用于分析可疑文件和 URL 的免费服务。</li>
             <li>{{Links.Hybrid Analysis}} – Hybrid Analysis 是由{{Links.Payload Security}}提供的免费恶意软件分析服务。</li>
             <li>{{Links.Malwarebytes}} – 计算机反恶意软件专家。</li>
@@ -398,7 +398,7 @@ Some useful links:
         <li><span class="comCat" role="region" aria-controls="menuILR" aria-expanded="false">信息和学习资源。</span>
           <ul class="comSub" id="menuILR">
             <li>{{Links.PHP.Earth.Website}} – PHP 学习资源和讨论。</li>
-            <li>{{Links.MDN.Homepage}} – 由开发人员为开发人员提供的资源。 这是学习 HTML、CSS、JavaScript、无障碍等内容的绝佳资源。</li>
+            <li>{{Links.MDN.Homepage}} – 由开发人员为开发人员提供的资源。这是学习 HTML、CSS、JavaScript、无障碍等内容的绝佳资源。</li>
             <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">漏洞图表</a> – 列出各种软件包的安全/不安全版本（HHVM、PHP、phpMyAdmin、Python 等）。</li>
             <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">兼容性图表</a> – 列出各种软件包的兼容性信息（CIDRAM、phpMussel 等）。</li>
           </ul>
@@ -440,7 +440,7 @@ Some useful links:
         <li><span class="comCat" role="region" aria-controls="menuILR" aria-expanded="false">資訊與學習資源。</span>
           <ul class="comSub" id="menuILR">
             <li>{{Links.PHP.Earth.Website}} – PHP 學習資源和討論。</li>
-            <li>{{Links.MDN.Homepage}} – 由開發人員為開發人員提供的資源。 這是學習 HTML、CSS、JavaScript、無障礙等內容的絕佳資源。</li>
+            <li>{{Links.MDN.Homepage}} – 由開發人員為開發人員提供的資源。這是學習 HTML、CSS、JavaScript、無障礙等內容的絕佳資源。</li>
             <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">漏洞圖表</a> – 列出各種套件的安全/不安全版本（HHVM、PHP、phpMyAdmin、Python 等）。</li>
             <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">相容性圖表</a> – 列出各種套件的相容性資訊（CIDRAM、phpMussel 等）。</li>
           </ul>
@@ -507,9 +507,9 @@ label:
   Low: "低"
   Medium: "中等"
 link:
- Accounts: {"zh-Hans": "帐户", "zh-Hant": "帳戶"}
+ Accounts: {"zh-Hans": "账户", "zh-Hant": "帳戶"}
  Cache Data: {"zh-Hans": "缓存数据", "zh-Hant": "快取資料"}
- Configuration: "配置"
+ Configuration: {"zh-Hans": "配置", "zh-Hant": "設定"}
  Discussions: {"zh-Hans": "讨论", "zh-Hant": "討論"}
  Documentation: {"zh-Hans": "文档", "zh-Hant": "文件"}
  Glossary: {"zh-Hans": "词汇表", "zh-Hant": "詞彙表"}
@@ -519,7 +519,7 @@ link:
  Quarantine: {"zh-Hans": "隔离", "zh-Hant": "隔離"}
  Signature Information: {"zh-Hans": "特征码信息", "zh-Hant": "特徵碼資訊"}
  Statistics: {"zh-Hans": "统计", "zh-Hant": "統計"}
- Text formatting: {"zh-Hans": "文字格式： <a href="%1$sfalse">简单</a> – <a href="%1$strue">精美</a>", "zh-Hant": "文字格式： <a href="%1$sfalse">簡單</a> – <a href="%1$strue">精美</a>"}
+ Text formatting: {"zh-Hans": "文字格式：<a href="%1$sfalse">简单</a> – <a href="%1$strue">精美</a>", "zh-Hant": "文字格式：<a href="%1$sfalse">簡單</a> – <a href="%1$strue">精美</a>"}
  Upload Testing: {"zh-Hans": "上传测试", "zh-Hant": "上傳測試"}
 msg_subject_2fa: {"zh-Hans": "2FA（双因素认证）", "zh-Hant": "2FA（雙因素驗證）"}
 msg_template_2fa:
@@ -542,9 +542,9 @@ previewer:
  Weeks: {"zh-Hans": "周", "zh-Hant": "週"}
  Years: "年"
 response:
- Account successfully created: {"zh-Hans": "帐户创建成功！", "zh-Hant": "帳戶建立成功！"}
- Account successfully deleted: {"zh-Hans": "帐户删除成功！", "zh-Hant": "帳戶刪除成功！"}
- An account with that username already exists: {"zh-Hans": "已存在使用该用户名的帐户！", "zh-Hant": "已存在使用該使用者名稱的帳戶！"}
+ Account successfully created: {"zh-Hans": "账户创建成功！", "zh-Hant": "帳戶建立成功！"}
+ Account successfully deleted: {"zh-Hans": "账户删除成功！", "zh-Hant": "帳戶刪除成功！"}
+ An account with that username already exists: {"zh-Hans": "已存在使用该用户名的账户！", "zh-Hant": "已存在使用該使用者名稱的帳戶！"}
  Configuration successfully updated: "配置更新成功。"
  Corrupted file: {"zh-Hans": "文件已损坏！", "zh-Hant": "檔案已損壞！"}
  Failed to create: {"zh-Hans": "创建失败！", "zh-Hant": "建立失敗！"}
@@ -565,7 +565,7 @@ response:
  Please enter a valid quarantine key: {"zh-Hans": "请输入有效的隔离密钥。", "zh-Hant": "請輸入有效的隔離金鑰。"}
  Statistics cleared: {"zh-Hans": "统计已清除。", "zh-Hant": "統計已清除。"}
  Successfully authenticated: {"zh-Hans": "身份验证成功。", "zh-Hant": "驗證成功。"}
- That account doesn_t exist: {"zh-Hans": "该帐户不存在。", "zh-Hant": "該帳戶不存在。"}
+ That account doesn_t exist: {"zh-Hans": "该账户不存在。", "zh-Hant": "該帳戶不存在。"}
  Unable to send two-factor authentication code because an email event handler isn_t available:
   zh-Hans: "由于电子邮件事件处理程序不可用，无法发送双因素认证代码！"
   zh-Hant: "由於電子郵件事件處理常式無法使用，無法傳送雙因素驗證碼！"
@@ -597,16 +597,16 @@ Signature information: !lazy
 state_quarantine: {"zh-Hans": "隔离区中目前有 %s 个文件。", "zh-Hant": "隔離區中目前有 %s 個檔案。"}
 tip:
  2FA Sent:
-  zh-Hans: "包含 2FA 验证码的电子邮件已发送到您的电子邮件地址。 请在下方确认此验证码以访问前端。 如果您未收到此电子邮件，请尝试登出等待 10 分钟，然后再次登录以接收包含新验证码的新电子邮件。"
-  zh-Hant: "包含 2FA 驗證碼的電子郵件已寄送到您的電子郵件地址。 請在下方確認此驗證碼以存取前端。 如果您未收到此電子郵件，請嘗試登出等待 10 分鐘，然後再次登入以接收包含新驗證碼的新電子郵件。"
- Accounts: {"zh-Hans": "帐户页面允许您控制谁可以访问 phpMussel 前端。", "zh-Hant": "帳戶頁面可讓您控制誰能存取 phpMussel 前端。"}
+  zh-Hans: "包含 2FA 验证码的电子邮件已发送到您的电子邮件地址。请在下方确认此验证码以访问前端。如果您未收到此电子邮件，请尝试登出等待 10 分钟，然后再次登录以接收包含新验证码的新电子邮件。"
+  zh-Hant: "包含 2FA 驗證碼的電子郵件已寄送到您的電子郵件地址。請在下方確認此驗證碼以存取前端。如果您未收到此電子郵件，請嘗試登出等待 10 分鐘，然後再次登入以接收包含新驗證碼的新電子郵件。"
+ Accounts: {"zh-Hans": "账户页面允许您控制谁可以访问 phpMussel 前端。", "zh-Hant": "帳戶頁面可讓您控制誰能存取 phpMussel 前端。"}
  Cache Data: {"zh-Hans": "您可以在此查看缓存内容。", "zh-Hant": "您可以在此檢視快取內容。"}
  Configuration: {"zh-Hans": "配置页面允许您从前端修改 phpMussel 的配置。", "zh-Hant": "設定頁面可讓您從前端修改 phpMussel 的設定。"}
  Glossary:
   zh-Hans: "该词汇表描述了 phpMussel 使用的一些术语，以帮助澄清其在上下文中的预期含义。"
   zh-Hant: "該詞彙表描述了 phpMussel 使用的一些術語，以協助釐清其在上下文中的預期含義。"
  Greeting: "您好，%s。"
- Home: {"zh-Hans": "这是 phpMussel 前端的主页。 从左侧的导航菜单中选择一个链接以继续。", "zh-Hant": "這是 phpMussel 前端的主頁。 從左側的導覽選單中選擇一個連結以繼續。"}
+ Home: {"zh-Hans": "这是 phpMussel 前端的主页。从左侧的导航菜单中选择一个链接以继续。", "zh-Hant": "這是 phpMussel 前端的主頁。從左側的導覽選單中選擇一個連結以繼續。"}
  Logs: {"zh-Hans": "从下面的列表中选择一个日志文件以查看其内容。", "zh-Hant": "從下方的清單中選擇一個日誌檔案以檢視其內容。"}
  Quarantine is currently disabled: {"zh-Hans": "注意：隔离区目前已禁用，但可通过配置页面启用。", "zh-Hant": "注意：隔離區目前已停用，但可透過設定頁面啟用。"}
  Quarantine: {"zh-Hans": "此页面列出当前所有被隔离的文件，并可用于管理这些文件。", "zh-Hant": "此頁面列出目前所有被隔離的檔案，並可用於管理這些檔案。"}
@@ -619,16 +619,16 @@ tip:
  Upload Testing: {"zh-Hans": "上传测试页面包含一个标准的文件上传表单，让您可以测试文件在尝试上传时是否通常会被 phpMussel 阻止。", "zh-Hant": "上傳測試頁面包含一個標準的檔案上傳表單，讓您可以測試檔案在嘗試上傳時是否通常會被 phpMussel 阻止。"}
 warning: !lazy
  Cookies:
-  zh-Hans: "注意：phpMussel 使用 cookie 来验证登录。 登录即表示您同意浏览器创建并存储 cookie。"
-  zh-Hant: "注意：phpMussel 使用 cookie 來驗證登入。 登入即表示您同意瀏覽器建立並儲存 cookie。"
+  zh-Hans: "注意：phpMussel 使用 cookie 来验证登录。登录即表示您同意浏览器创建并存储 cookie。"
+  zh-Hant: "注意：phpMussel 使用 cookie 來驗證登入。登入即表示您同意瀏覽器建立並儲存 cookie。"
  Extremely common passwords should be avoided:
   zh-Hans: "警告：应避免使用极其常见的密码。"
   zh-Hant: "警告：應避免使用極為常見的密碼。"
  JavaScript required:
-  zh-Hans: "警告：部分前端功能需要 JavaScript。 为确保整个前端按预期运行，建议启用 JavaScript。"
-  zh-Hant: "警告：部分前端功能需要 JavaScript。 為確保整個前端按預期運作，建議啟用 JavaScript。"
+  zh-Hans: "警告：部分前端功能需要 JavaScript。为确保整个前端按预期运行，建议启用 JavaScript。"
+  zh-Hant: "警告：部分前端功能需要 JavaScript。為確保整個前端按預期運作，建議啟用 JavaScript。"
  Maintenance mode is enabled: {"zh-Hans": "警告：维护模式已启用！", "zh-Hant": "警告：維護模式已啟用！"}
  No signature files are active: {"zh-Hans": "警告：没有处于活动状态的特征码文件！", "zh-Hant": "警告：沒有作用中的特徵碼檔案！"}
  Proceeding will log out all users: {"zh-Hans": "警告：继续操作将登出所有用户。", "zh-Hant": "警告：繼續操作將登出所有使用者。"}
- This account is not using a valid password: {"zh-Hans": "警告：此帐户未使用有效的密码！", "zh-Hant": "警告：此帳戶未使用有效的密碼！"}
+ This account is not using a valid password: {"zh-Hans": "警告：此账户未使用有效的密码！", "zh-Hant": "警告：此帳戶未使用有效的密碼！"}
  Using the default password: {"zh-Hans": "警告：正在使用默认密码！", "zh-Hant": "警告：正在使用預設密碼！"}
