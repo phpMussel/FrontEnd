@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Bangla language data (last modified: 2026.12.28).
+# This file: Bangla language data (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -282,9 +282,9 @@ label:
  Latest stable: "সর্বশেষ স্থিতিশীল:"
  Latest unstable: "সর্বশেষ অস্থিতিশীল:"
  Loading_: "লোড হচ্ছে ..."
- Logged in, 2FA pending: "লগ ইন হয়, 2FA মুলতুবি।"
- Logged in: "লগ ইন হয়।"
- Logged out: "লগ আউট হয়।"
+ Logged in, 2FA pending: "লগ ইন করা হয়েছে, 2FA বাকি।"
+ Logged in: "লগ ইন করা হয়েছে।"
+ Logged out: "লগ আউট করা হয়েছে।"
  Login: "লগ ইন"
  No log file selected: "কোনও লগ ফাইল নির্বাচিত নেই।"
  No log files available: "কোন লগ ফাইল উপলব্ধ।"
@@ -366,20 +366,20 @@ response:
  File successfully restored: "ফাইল সফলভাবে পুনরুদ্ধার!"
  Incorrect 2FA code entered: "ভুল 2FA কোড প্রবেশ করানো হয়েছে। প্রমাণীকরণ ব্যর্থ হয়েছে।"
  Incorrect quarantine key: "ভুল সঙ্গরোধ চাবি!"
- Invalid password: "লগইন ব্যর্থতা! অবৈধ পাসওয়ার্ড!"
- Maximum number of login attempts exceeded: "লগইন প্রচেষ্টা সর্বাধিক সংখ্যা অতিক্রম করেছে; অ্যাক্সেস অস্বীকার।"
- Password field empty: "পাসওয়ার্ড ক্ষেত্র খালি!"
+ Invalid password: "লগইন ব্যর্থ! অবৈধ পাসওয়ার্ড!"
+ Maximum number of login attempts exceeded: "সর্বাধিক লগইন প্রচেষ্টা অতিক্রম হয়েছে; অ্যাক্সেস অস্বীকার করা হয়েছে।"
+ Password field empty: "পাসওয়ার্ড ক্ষেত্রটি খালি!"
  Password successfully updated: "পাসওয়ার্ড সফলভাবে আপডেট করা হয়েছে!"
  Permissions not adequate to perform asynchronous requests: "অনুমতিগুলি অ্যাসিঙ্ক্রোনাস অনুরোধগুলি সঞ্চালনের পর্যাপ্ত নয়। আবার চেষ্টা করুন লগ ইন।"
  Please enter a valid quarantine key: "অনুগ্রহ করে একটি বৈধ কোয়ারেন্টাইন কী লিখুন।"
- Statistics cleared: "পরিসংখ্যান পরিস্কার।"
- Successfully authenticated: "সফলভাবে প্রমাণিত।"
+ Statistics cleared: "পরিসংখ্যান মুছে ফেলা হয়েছে।"
+ Successfully authenticated: "সফলভাবে প্রমাণীকরণ হয়েছে।"
  That account doesn_t exist: "সেই অ্যাকাউন্টটি বিদ্যমান নেই।"
  Unable to send two-factor authentication code because an email event handler isn_t available: "দুই-ফ্যাক্টর প্রমাণীকরণ কোড পাঠানো সম্ভব হচ্ছে না কারণ একটি ইমেইল ইভেন্ট হ্যান্ডলার উপলব্ধ নেই!"
- Username doesn_t exist: "লগইন ব্যর্থতা! ব্যবহারকারীর নাম অস্তিত্বহীন!"
- Username field empty: "ব্যবহারকারীর নাম ক্ষেত্র খালি!"
+ Username doesn_t exist: "লগইন ব্যর্থ! ব্যবহারকারীর নাম বিদ্যমান নেই!"
+ Username field empty: "ব্যবহারকারীর নাম ক্ষেত্রটি খালি!"
  _No: "না"
- _Yes: "হাঁ"
+ _Yes: "হ্যাঁ"
 Signature information: !lazy
  key_CVE: "স্বাক্ষর যে CVEগুলি (প্রচলিত দুর্বলতা এবং এক্সপোজারস) সঙ্গে মোকাবিলা।"
  key_Chameleon: "স্বাক্ষরগুলি "chameleon হামলার" মোকাবেলা করে।"
@@ -406,10 +406,10 @@ tip:
  2FA Sent: "একটি দুই-ফ্যাক্টর প্রমাণীকরণ কোড ধারণকারী একটি ইমেইল আপনার ইমেইল ঠিকানা পাঠানো হয়েছে। ফ্রন্ট-এন্ড পৌঁছানোর জন্য দয়া করে নীচের এই কোডটি নিশ্চিত করুন। যদি আপনি এই ইমেইলটি না পান, তবে 10 মিনিটের জন্য অপেক্ষা করে লগ আউট করে চেষ্টা করুন এবং নতুন কোড সহ একটি নতুন ইমেইল পাওয়ার জন্য আবার লগ ইন করুন।"
  Accounts: "আপনি এই পৃষ্ঠাতে অ্যাকাউন্টগুলি তৈরি করতে, মুছে ফেলতে এবং সংশোধন করতে পারেন (phpMussel ফ্রন্ট-এন্ড কে অ্যাক্সেস করতে পারে তা নির্ধারণ করে)।"
  Cache Data: "এখানে আপনি ক্যাশের বিষয়বস্তু পর্যালোচনা করতে পারেন।"
- Configuration: "আপনি এই পৃষ্ঠা থেকে phpMussel কনফিগারেশন পরিবর্তন করতে।"
+ Configuration: "আপনি এই পৃষ্ঠা থেকে phpMussel কনফিগারেশন পরিবর্তন করতে পারেন।"
  Glossary: "এই শব্দকোষে phpMussel কর্তৃক ব্যবহৃত কিছু পরিভাষা বর্ণনা করা হয়েছে, যা ব্যবহৃত প্রেক্ষাপটে সেগুলোর উদ্দিষ্ট অর্থ স্পষ্ট করতে সাহায্য করে।"
  Greeting: "হ্যালো, %s।"
- Home: "এটা phpMussel ফ্রন্ট-এন্ড হোম পেজ হয়। চালিয়ে যেতে বাম দিকে নেভিগেশন মেনু থেকে একটি লিঙ্ক নির্বাচন করুন।"
+ Home: "এটি phpMussel ফ্রন্ট-এন্ডের হোম পেজ। চালিয়ে যেতে বাম দিকে নেভিগেশন মেনু থেকে একটি লিঙ্ক নির্বাচন করুন।"
  Logs: "যে লগ ফাইল এর বিষয়বস্তু দেখতে নীচের তালিকা থেকে একটি লগ ফাইল নির্বাচন করুন।"
  Quarantine is currently disabled: "নোট: সঙ্গরোধ বর্তমানে নিষ্ক্রিয়, কিন্তু কনফিগারেশন পৃষ্ঠার মাধ্যমে সক্ষম করা যেতে পারে।"
  Quarantine: "এই পৃষ্ঠাটি বর্তমানে সঙ্গরোধ মধ্যে সব ফাইল তালিকাভুক্ত এবং যারা ফাইল পরিচালনার সুবিধা।"
