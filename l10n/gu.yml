@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Gujarati language data (last modified: 2026.12.28).
+# This file: Gujarati language data (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -136,7 +136,7 @@ config:
  supplementary_cache_options: "પૂરક કેશ વિકલ્પો. નૉૅધ: આ મૂલ્યો બદલવાથી તમે સંભવિતપણે લૉગ આઉટ થઈ શકો છો."
  supplementary_cache_options_enable_apcu: "કેશીંગ માટે APCu નો ઉપયોગ કરવાનો પ્રયાસ કરવો કે કેમ. ડિફૉલ્ટ = True."
  supplementary_cache_options_enable_memcached: "કેશીંગ માટે Memcached નો ઉપયોગ કરવાનો પ્રયાસ કરવો કે કેમ. ડિફૉલ્ટ = False."
- supplementary_cache_options_enable_pdo: "કેશીંગ માટે APCu નો ઉપયોગ કરવાનો પ્રયાસ કરવો કે કેમ. ડિફૉલ્ટ = False."
+ supplementary_cache_options_enable_pdo: "કેશીંગ માટે PDO નો ઉપયોગ કરવાનો પ્રયાસ કરવો કે કેમ. ડિફૉલ્ટ = False."
  supplementary_cache_options_enable_redis: "કેશીંગ માટે Redis નો ઉપયોગ કરવાનો પ્રયાસ કરવો કે કેમ. ડિફૉલ્ટ = False."
  supplementary_cache_options_memcached_host: "Memcached હોસ્ટ મૂલ્ય. ડિફૉલ્ટ = localhost."
  supplementary_cache_options_memcached_port: "Memcached પોર્ટ મૂલ્ય. ડિફૉલ્ટ = \"11211\"."
@@ -287,7 +287,7 @@ label:
  Login: "લૉગિન"
  No log file selected: "કોઈ લૉગ ફાઇલ પસંદ કરેલ નથી."
  No log files available: "કોઈ લૉગ ફાઇલો ઉપલબ્ધ નથી."
- Normal: "કુદરતી"
+ Normal: "સામાન્ય"
  Objects flagged: "ધ્વજાંકિત વસ્તુઓની સંખ્યા"
  Objects scanned: "સ્કેન કરેલી વસ્તુઓની સંખ્યા"
  Operating system used: "વપરાયેલ ઓપરેટિંગ સિસ્ટમ:"

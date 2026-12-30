@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Marathi language data (last modified: 2026.12.28).
+# This file: Marathi language data (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -287,7 +287,7 @@ label:
  Login: "लॉगिन"
  No log file selected: "कोणतीही नोंदी फाईल निवडलेली नाही."
  No log files available: "कोणत्याही नोंदी फायली उपलब्ध नाहीत."
- Normal: "नैसर्गिक"
+ Normal: "सामान्य"
  Objects flagged: "ध्वजांकित ऑब्जेक्ट्स"
  Objects scanned: "स्कॅन केलेल्या ऑब्जेक्ट्स"
  Operating system used: "वापरलेली ऑपरेटिंग सिस्टम:"
@@ -356,7 +356,7 @@ response:
  Configuration successfully updated: "कॉन्फिगरेशन यशस्वीरित्या अपडेट केले."
  Corrupted file: "खराब झालेली फाईल!"
  Failed to create: "तयार करण्यात अयशस्वी!"
- Failed to delete: "हटवता करण्यात अयशस्वी!"
+ Failed to delete: "हटवण्यात अयशस्वी!"
  Failed to restore: "पुनर्संचयित करण्यात अयशस्वी"
  Failed to update configuration: "कॉन्फिगरेशन अपडेट करण्यात अयशस्वी!"
  Failed to update: "अपडेट करण्यात अयशस्वी!"

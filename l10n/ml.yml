@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malayalam language data (last modified: 2026.12.28).
+# This file: Malayalam language data (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -111,8 +111,8 @@ config:
  frontend_magnification: "ഫോണ്ട് മാഗ്നിഫിക്കേഷൻ. സ്ഥിരസ്ഥിതി = 1."
  frontend_max_login_attempts: "ഫ്രണ്ട്-എൻഡ് ലോഗിൻ ശ്രമങ്ങളുടെ പരമാവധി എണ്ണം. സ്ഥിരസ്ഥിതി = 5."
  frontend_numbers: "അക്കങ്ങൾ എങ്ങനെ പ്രദർശിപ്പിക്കാനാണ് നിങ്ങൾ ഇഷ്ടപ്പെടുന്നത്? നിങ്ങൾക്ക് ഏറ്റവും ശരിയായി തോന്നുന്ന ഉദാഹരണം തിരഞ്ഞെടുക്കുക."
- frontend_theme: "ഫ്രണ്ട്-എന്റിന് ഉപയോഗിക്കേണ്ട തീം."
- frontend_theme_mode: "ഫ്രണ്ട്-എന്റിന് ഉപയോഗിക്കേണ്ട തീമിനുള്ള മോഡ്."
+ frontend_theme: "ഫ്രണ്ട്-എൻഡിന് ഉപയോഗിക്കേണ്ട തീം."
+ frontend_theme_mode: "ഫ്രണ്ട്-എൻഡിന് ഉപയോഗിക്കേണ്ട തീമിനുള്ള മോഡ്."
  legal: "നിയമപരമായ ആവശ്യകതകൾക്കായുള്ള കോൺഫിഗറേഷൻ."
  legal_privacy_policy: "ജനറേറ്റ് ചെയ്യുന്ന ഏതൊരു പേജിന്റെയും ഫൂട്ടറിൽ പ്രദർശിപ്പിക്കേണ്ട പ്രസക്തമായ സ്വകാര്യതാ നയത്തിന്റെ വിലാസം. ഒരു URL വ്യക്തമാക്കുക, അല്ലെങ്കിൽ പ്രവർത്തനരഹിതമാക്കാൻ ശൂന്യമായി വിടുക."
  legal_pseudonymise_ip_addresses: "രേഖപ്പെടുത്തിയിരിക്കുന്ന IP വിലാസങ്ങൾ വ്യാജനാമമാക്കണോ? True = അതെ [സ്ഥിരസ്ഥിതി]; False = ഇല്ല."
@@ -284,7 +284,7 @@ label:
  Logged in, 2FA pending: "ലോഗ് ഇൻ ചെയ്തു, 2FA ശേഷിക്കുന്നു."
  Logged in: "ലോഗ് ഇൻ ചെയ്തു."
  Logged out: "ലോഗ് ഔട്ട് ചെയ്തു."
- Login: "ലോഗിൻ"
+ Login: "ലോഗിൻ"
  No log file selected: "ഒരു ലോഗ് ഫയലും തിരഞ്ഞെടുത്തിട്ടില്ല."
  No log files available: "ലോഗ് ഫയലുകളൊന്നും ലഭ്യമല്ല."
  Normal: "സാധാരണ"
