@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Russian language data (last modified: 2026.12.29).
+# This file: Russian language data (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -54,7 +54,7 @@ config:
  core_disabled_channels: "Это можно использовать для предотвращения использования phpMussel определенных каналов при отправке запросов."
  core_error_log: "Файл для регистрации обнаруженных нефатальных ошибок. Задайте имя файлу, или оставьте пустым чтобы деактивировать опцию."
  core_hide_version: "Скрыть информацию о версии из журналов и вывода на страницу? True = Да; False = Нет [Стандарт]."
- core_ipaddr: "Место IP-адреса актуального соединения в общем потоке данных (полезно для таких сервисов как Cloudflare). Стандарт = REMOTE_ADDR. Внимание! Изменяйте это значение только в том случае, если вы уверены в своих действиях!"
+ core_ipaddr: "Место IP-адреса актуального соединения в общем потоке данных (полезно для таких сервисов как Cloudflare). Стандарт = REMOTE_ADDR. ВНИМАНИЕ: Изменяйте это значение только в том случае, если вы понимаете последствия."
  core_lang: "Задаёт phpMussel стандарт языка."
  core_lang_override: "Локализовать в соответствии с HTTP_ACCEPT_LANGUAGE, когда это возможно? True = Да [Стандарт]; False = Нет."
  core_log_rotation_action: "Вращение журналов ограничивает количество лог-файлов, которые должны существовать в любой момент времени. Когда создаются новые лог-файлы, если общее количество лог-файлов превышает указанный предел, указанное действие будет выполнено. Здесь вы можете указать желаемое действие."

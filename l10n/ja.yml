@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Japanese language data (last modified: 2026.12.28).
+# This file: Japanese language data (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -54,7 +54,7 @@ config:
  core_disabled_channels: "これは、リクエストを送信するときにphpMusselが特定のチャネルを使用しないようにするために使用できます。"
  core_error_log: "検出された致命的でないエラーを記録するためのファイル。 ファイル名を指定するか、無効にしたい場合は空白のままにして下さい。"
  core_hide_version: "ログとページ出力からバージョン情報を隠すか？ True = はい。 False = いいえ（Default/デフォルト）。"
- core_ipaddr: "接続リクエストのＩＰアドレスをどこで見つけるべきかについて（Cloudflareなどのサービスに役立ちます）。 Default/デフォルト = REMOTE_ADDR。 注意：あなたが何をしているのか、分からない限り、これを変更しないでください。"
+ core_ipaddr: "接続リクエストのＩＰアドレスをどこで見つけるべきかについて（Cloudflareなどのサービスに役立ちます）。 Default/デフォルト = REMOTE_ADDR。 注意：結果を理解していない限り、これを変更しないでください。"
  core_lang: "phpMusselのデフォルト言語を設定。"
  core_lang_override: "可能な限り「HTTP_ACCEPT_LANGUAGE」に従ってローカライズしますか？ True = はい（Default/デフォルト）。 False = いいえ。"
  core_log_rotation_action: "ログ・ローテーションは、一度に存在する必要があるログ・ファイルの数を制限します。 新しいログ・ファイルが作成されると、ログ・ファイルの総数が指定された制限を超えると、指定されたアクションが実行されます。 ここで希望のアクションを指定できます。"

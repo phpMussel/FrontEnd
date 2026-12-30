@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Ukrainian language data (last modified: 2026.12.28).
+# This file: Ukrainian language data (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -55,7 +55,7 @@ config:
  core_disabled_channels: "Це можна використовувати, щоб запобігти phpMussel використовувати певні канали під час надсилання запитів."
  core_error_log: "Файл для журналізації будь-яких виявлених нефатальних помилок. Вкажіть назву файлу, або залиште поле порожнім щоб вимкнути його."
  core_hide_version: "Приховати інформацію про версію з журналів і виведення сторінки? True = Так; False = Ні [Стандарт]."
- core_ipaddr: "Де знайти IP-адресу вхідних запитів? (Корисно для таких служб як Cloudflare). Стандарт = REMOTE_ADDR. УВАГА: Не змінюйте це, якщо ви не знаєте що робите!"
+ core_ipaddr: "Де знайти IP-адресу вхідних запитів? (Корисно для таких служб як Cloudflare). Стандарт = REMOTE_ADDR. УВАГА: УВАГА: Не змінюйте це, якщо ви не розумієте наслідків."
  core_lang: "Укажіть мову для phpMussel."
  core_lang_override: "За можливості локалізувати відповідно до HTTP_ACCEPT_LANGUAGE? True = Так [Стандарт]; False = Ні."
  core_log_rotation_action: "Ротація журналу обмежує кількість файлів журналу, які мають існувати одночасно. Під час створення нових файлів журналу, якщо загальна кількість файлів журналу перевищує вказаний ліміт, буде виконано вказану дію. Тут можна вказати бажану дію."

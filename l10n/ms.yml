@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malay language data (last modified: 2026.12.28).
+# This file: Malay language data (last modified: 2026.12.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -54,7 +54,7 @@ config:
  core_disabled_channels: "Ini boleh digunakan untuk menghalang phpMussel daripada menggunakan saluran tertentu semasa menghantar permintaan."
  core_error_log: "Fail untuk mengelog sebarang ralat bukan maut yang dikesan. Nyatakan nama fail, atau biarkan kosong untuk nyahaktifkannya."
  core_hide_version: "Sembunyikan maklumat versi daripada log dan keluaran halaman? True = Ya; False = Tidak [Lalai]."
- core_ipaddr: "Di manakah boleh ditemui alamat IP bagi permintaan penyambungan? Berguna untuk perkhidmatan seperti Cloudflare. Lalai = REMOTE_ADDR. AMARAN: Jangan ganti ini melainkan anda tahu apa yang anda lakukan!"
+ core_ipaddr: "Di manakah boleh ditemui alamat IP bagi permintaan penyambungan? Berguna untuk perkhidmatan seperti Cloudflare. Lalai = REMOTE_ADDR. AMARAN: Jangan ganti ini melainkan anda memahami akibatnya."
  core_lang: "Tentukan bahasa lalai untuk phpMussel."
  core_lang_override: "Setempatkan mengikut HTTP_ACCEPT_LANGUAGE apabila boleh? True = Ya [Lalai]; False = Tidak."
  core_log_rotation_action: "Putaran log mengehadkan bilangan fail log yang sepatutnya wujud pada satu-satu masa. Apabila fail log baharu dicipta, jika jumlah bilangan fail log melebihi had yang ditentukan, tindakan yang ditentukan akan dilakukan. Anda boleh menentukan tindakan yang diingini di sini."
