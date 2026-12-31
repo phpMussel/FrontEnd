@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Korean language data (last modified: 2026.12.30).
+# This file: Korean language data (last modified: 2027.01.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -198,7 +198,7 @@ field:
  vt_suspicion_level_heuristic_only: "휴리스틱 가중치가 있는 파일만 검사합니다.\n휴리스틱 가중치가 발생하는 경우에만 파일이 검색됩니다. 감염을 암시하지만 감염을 보장하지는 않는 지문을 포착하기 위한 서명에서 휴리스틱 가중치가 발생할 수 있습니다. 의심을 정당화하지만 확실성을 제공하지 않는 결과의 경우 검색을 통해 두 번째 의견을 제공할 수 있습니다."
 hints_logging_datetime: "유용한 팁: 시간 형식 자리 표시자를 사용하여 로그 파일 이름에 날짜/시간 정보를 붙일 수 있습니다. 사용할 수 있는 시간 형식 자리 표시자는 {{Links.ConfigRef.time_format}}에 표시되어 있습니다."
 hints_pdo_dsn:
- 자주하는 질문.: "<em><a href="{{Links.phpMussel.Docs Base Path}}readme.ko.md\#user-content-HOW_TO_USE_PDO" hreflang="ko-KR">"PDO DSN"은 무엇입니까? phpMussel과 함께 PDO를 사용하려면 어떻게해야 합니까?</a></em>"
+ 자주하는 질문.: "<em><a href="{{Links.phpMussel.Docs Base Path}}readme.ko.md\#user-content-HOW_TO_USE_PDO" hreflang="ko-KR">"PDO DSN"은 무엇입니까? phpMussel과 함께 PDO를 사용하려면 어떻게 해야 합니까?</a></em>"
 hints_time_format: |
  <strong><em>Placeholder – 설명 – 2024-04-30T18:27:49+08:00 기준 예시.</em></strong><br />
  <code class="s">{yyyy}</code> – 연도 – 예: 2024.<br />
