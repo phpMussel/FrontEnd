@@ -166,7 +166,7 @@ config:
  supplementary_cache_options_pdo_dsn: "Valeur de DSN de PDO. Défaut = «\_mysql:dbname=phpmussel;host=localhost;port=3306\_»."
  supplementary_cache_options_pdo_password: "Mot de passe PDO."
  supplementary_cache_options_pdo_username: "Nom d'utilisateur PDO."
- supplementary_cache_options_prefix: "La valeur spécifiée ici sera ajoutée au début de toutes les clés d'entrée du cache. Défaut = «\_phpMussel\_». Lorsque plusieurs installations existent sur le même serveur, cela peut être utile pour séparer leurs caches les uns des autres."
+ supplementary_cache_options_prefix: "La valeur spécifiée ici sera ajoutée au début de toutes les clés d'entrée du cache. Défaut = «\_phpMussel_\_». Lorsque plusieurs installations existent sur le même serveur, cela peut être utile pour séparer leurs caches les uns des autres."
  supplementary_cache_options_redis_database_number: "Numéro de base de données Redis. Défaut = 0. Remarque\_: Impossible d'utiliser des valeurs autres que 0 avec Redis Cluster."
  supplementary_cache_options_redis_host: "Valeur de l'hôte Redis. Défaut = localhost."
  supplementary_cache_options_redis_port: "Valeur du port Redis. Défaut = «\_6379\_»."
@@ -213,8 +213,8 @@ field:
  Use system default timezone: "Utilisez le fuseau horaire par défaut du système."
  Username: "Nom d'utilisateur"
  Your version: "Votre version"
- log_rotation_archive: "Archivez d'abord, puis supprimez les fichiers journaux les plus anciens jusqu'à ce que la limite ne soit plus dépassée."
- log_rotation_delete: "Supprimez les fichiers journaux les plus anciens jusqu'à ce que la limite ne soit plus dépassée."
+ log_rotation_archive: "Archiver d'abord, puis supprimer les fichiers journaux les plus anciens, jusqu'à ce que la limite ne soit plus dépassée."
+ log_rotation_delete: "Supprimez les fichiers journaux les plus anciens, jusqu'à ce que la limite ne soit plus dépassée."
  vt_suspicion_level_all: "Analyser tous les fichiers."
  vt_suspicion_level_executable: "Analyser les fichiers avec un poids heuristique, les fichiers exécutables et les fichiers contenant potentiellement des données exécutables.\nLes fichiers exécutables et les fichiers contenant potentiellement des données exécutables comprennent par exemple les fichiers Windows PE, les fichiers Linux ELF, les fichiers Mach-O, les fichiers DOCX, les fichiers ZIP, etc."
  vt_suspicion_level_heuristic_only: "Analyser uniquement les fichiers avec un poids heuristique.\nLes fichiers ne sont analysés que s'ils présentent un poids heuristique\_; dans le cas contraire, ils ne le sont pas. Le poids heuristique peut provenir de signatures destinées à détecter des empreintes courantes associées à une infection potentielle, sans que celle-ci soit nécessairement garantie. Dans de tels cas, la consultation de l'API peut servir à obtenir un second avis pour des résultats qui justifient un doute sans pour autant apporter de certitude."
@@ -362,16 +362,10 @@ link:
  Upload Testing: {"fr-FR": "Test de téléchargement", "fr-CA": "Test de téléversement"}
 msg_subject_2fa: "Authentification à deux facteurs"
 msg_template_2fa:
- fr-FR: |
-  <center><p>Bonjour, %s.<br /><br />
-  Votre code d'authentification à deux facteurs pour vous connecter au front-end de phpMussel :</p>
-  <h1>%s</h1>
-  <p>Ce code expire dans 10 minutes.</p></center>
- fr-CA: |
-  <center><p>Bonjour, %s.<br /><br />
-  Votre code d'authentification à deux facteurs pour vous connecter au front-end de phpMussel :</p>
-  <h1>%s</h1>
-  <p>Ce code expire dans 10 minutes.</p></center>
+ <center><p>Bonjour, %s.<br /><br />
+ Votre code d'authentification à deux facteurs pour vous connecter au front-end de phpMussel :</p>
+ <h1>%s</h1>
+ <p>Ce code expire dans 10 minutes.</p></center>
 previewer:
  Days: "Jours"
  Hours: "Heures"
