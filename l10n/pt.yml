@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data (last modified: 2026.12.28).
+# This file: Portuguese language data (last modified: 2027.01.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -698,8 +698,8 @@ tip:
   pt-BR: "Esta página lista todos os arquivos atualmente em quarentena e facilita o gerenciamento desses arquivos."
   pt-PT: "Esta página lista todos os ficheiros atualmente em quarentena e facilita a gestão destes ficheiros."
  See the documentation:
-  pt-BR: "Consulte a <a href="{{Links.phpMussel.Docs Base Path}}readme.pt.md\#user-content-SECTION5" hreflang="pt" rel="noopener external"><span class="navicon documentation"></span>documentação</a> para obter informações sobre as várias diretivas de configuração e seus objetivos."
-  pt-PT: "Consulte a <a href="{{Links.phpMussel.Docs Base Path}}readme.pt.md\#user-content-SECTION5" hreflang="pt" rel="noopener external"><span class="navicon documentation"></span>documentação</a> para obter informações sobre as várias diretivas de configuração e os seus objetivos."
+  pt-BR: "Consulte a <a href="{{Links.phpMussel.Docs Base Path}}readme.pt.md\#user-content-SECTION5" hreflang="pt" rel="noopener external"><span class=\"navicon documentation\"></span>documentação</a> para obter informações sobre as várias diretivas de configuração e seus objetivos."
+  pt-PT: "Consulte a <a href="{{Links.phpMussel.Docs Base Path}}readme.pt.md\#user-content-SECTION5" hreflang="pt" rel="noopener external"><span class=\"navicon documentation\"></span>documentação</a> para obter informações sobre as várias diretivas de configuração e os seus objetivos."
  Signature Information: "A página de informações de assinaturas fornece algumas informações básicas sobre as origens e os tipos das assinaturas atualmente ativas."
  Statistics tracking is currently disabled: "Nota: O monitoramento de estatísticas está desativado atualmente, mas pode ser ativado através da página de configuração."
  Statistics: "Esta página mostra algumas estatísticas de uso básicas relativas à instalação do phpMussel."

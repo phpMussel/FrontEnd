@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data (last modified: 2026.12.30).
+# This file: Chinese language data (last modified: 2027.01.01).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -611,8 +611,8 @@ tip:
  Quarantine is currently disabled: {"zh-Hans": "注意：隔离区目前已禁用，但可通过配置页面启用。", "zh-Hant": "注意：隔離區目前已停用，但可透過設定頁面啟用。"}
  Quarantine: {"zh-Hans": "此页面列出当前所有被隔离的文件，并可用于管理这些文件。", "zh-Hant": "此頁面列出目前所有被隔離的檔案，並可用於管理這些檔案。"}
  See the documentation:
-  zh-Hans: "请参阅<a href="{{Links.phpMussel.Docs Base Path}}readme.zh-Hans.md\#user-content-SECTION5" hreflang="zh-Hans" rel="noopener external"><span class="navicon documentation"></span>文档</a>，以了解各种配置指令及其用途。"
-  zh-Hant: "請參閱<a href="{{Links.phpMussel.Docs Base Path}}readme.zh-Hant.md\#user-content-SECTION5" hreflang="zh-Hant" rel="noopener external"><span class="navicon documentation"></span>文件</a>，以了解各種設定指令及其用途。"
+  zh-Hans: "请参阅<a href="{{Links.phpMussel.Docs Base Path}}readme.zh-Hans.md\#user-content-SECTION5" hreflang="zh-Hans" rel="noopener external"><span class=\"navicon documentation\"></span>文档</a>，以了解各种配置指令及其用途。"
+  zh-Hant: "請參閱<a href="{{Links.phpMussel.Docs Base Path}}readme.zh-Hant.md\#user-content-SECTION5" hreflang="zh-Hant" rel="noopener external"><span class=\"navicon documentation\"></span>文件</a>，以了解各種設定指令及其用途。"
  Signature Information: {"zh-Hans": "特征码信息页面提供了有关当前活动特征码的来源和类型的一些基本信息。", "zh-Hant": "特徵碼資訊頁面提供了一些關於目前作用中特徵碼的來源與類型的基本資訊。"}
  Statistics tracking is currently disabled: {"zh-Hans": "注意：统计跟踪目前已禁用，但可通过配置页面启用。", "zh-Hant": "注意：統計追蹤目前已停用，但可透過設定頁面啟用。"}
  Statistics: {"zh-Hans": "此页面显示了有关 phpMussel 安装的一些基本使用统计信息。", "zh-Hant": "此頁面顯示了有關 phpMussel 安裝的一些基本使用統計資訊。"}
