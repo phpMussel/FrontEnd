@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data (last modified: 2027.01.01).
+# This file: Portuguese language data (last modified: 2027.01.02).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -28,32 +28,32 @@ Glossary: !lazy
  Entries:
   Falso positivo:
    pt-BR: |
-    Em geral, ao realizar um teste, quando os resultados são "positivos" (ou seja, as condições do teste são verdadeiras), mas o esperado (ou deveria ter sido) "negativo" (ou seja, os resultados do teste são errôneos), isso é chamado de "falso positivo". <em>Inglês: "false positive". Ou, em alternativa: "erro falso positivo"; "falso alarme".</em>
-    Alguns termos relacionados são "verdadeiro positivo", "verdadeiro negativo", e "falso negativo". <em>Inglês: "true positive", "true negative", "false negative".</em> Um "verdadeiro positivo" ocorre quando os resultados do teste e o estado real da condição são ambos verdadeiros (ou "positivos"), e um "verdadeiro negativo" ocorre quando os resultados do teste e o estado real da condição são ambos falsos (ou "negativos"). Um "verdadeiro positivo" ou um "verdadeiro negativo" é considerado uma "inferência correta".
-    O inverso de um "falso positivo" é um "falso negativo". Quando o resultado do teste é "negativo", mas o esperado (ou deveria ter sido) "positivo", o resultado é chamado de "falso negativo".
-    No contexto do phpMussel, esses termos normalmente se referem à capacidade do phpMussel de identificar corretamente se um arquivo é seguro ou prejudicial. Por exemplo, um arquivo completamente inofensivo ser identificado como uma ameaça seria um "falso positivo" e, inversamente, um arquivo perigoso (perigoso devido a malware, ransomware, infecção por vírus, etc.) ser identificado como seguro seria um "falso negativo". Ao analisar um arquivo, o phpMussel emite um parecer com base em sua configuração e nos arquivos de assinatura disponíveis. A implicação de um resultado "positivo" para o gestor de carregamentos é normalmente o bloqueio do carregamento.
+    Em geral, ao realizar um teste, quando os resultados são "positivos" (ou seja, as condições do teste são verdadeiras), mas o esperado (ou o que deveria ter sido) é "negativo" (ou seja, os resultados do teste são errôneos), isso é chamado de "falso positivo". <em>Inglês: "false positive". Ou, em alternativa: "erro falso positivo"; "falso alarme".</em>
+    Alguns termos relacionados são "verdadeiro positivo", "verdadeiro negativo" e "falso negativo". <em>Inglês: "true positive", "true negative", "false negative".</em> Um "verdadeiro positivo" ocorre quando os resultados do teste e o estado real da condição são ambos verdadeiros (ou "positivos"), e um "verdadeiro negativo" ocorre quando os resultados do teste e o estado real da condição são ambos falsos (ou "negativos"). Um "verdadeiro positivo" ou um "verdadeiro negativo" é considerado uma "inferência correta".
+    O inverso de um "falso positivo" é um "falso negativo". Quando o resultado do teste é "negativo", mas o esperado (ou o que deveria ter sido) é "positivo", o resultado é chamado de "falso negativo".
+    No contexto do phpMussel, estes termos referem-se normalmente à capacidade do phpMussel de identificar corretamente se um arquivo é seguro ou prejudicial. Por exemplo, um arquivo completamente inofensivo ser identificado como uma ameaça seria um "falso positivo" e, inversamente, um arquivo perigoso (perigoso devido a malware, ransomware, infecção por vírus, etc.) ser identificado como seguro seria um "falso negativo". Ao analisar um arquivo, o phpMussel emite um parecer com base na sua configuração e nos arquivos de assinatura disponíveis. A implicação de um resultado "positivo" para o manipulador de carregamentos é normalmente o bloqueio do carregamento.
     | | O arquivo é seguro (o carregamento NÃO deve ser bloqueado) | O arquivo é perigoso (o carregamento DEVE ser bloqueado) |
     | O arquivo foi identificado como seguro (o carregamento NÃO está bloqueado) | Verdadeiro negativo (inferência correta) | Detecção perdida (ou falso negativo) |
     | O arquivo foi identificado como perigoso (o carregamento ESTÁ bloqueado) | Falso positivo | Verdadeiro positivo (inferência correta) |
-    Se você encontrar falsos positivos, você poderá relatá-lo no sistema de rastreamento de problemas do phpMussel.
+    Se você encontrar falsos positivos, poderá relatá-los no sistema de rastreamento de problemas do phpMussel.
    pt-PT: |
-    Em geral, ao realizar um teste, quando os resultados são "positivos" (ou seja, as condições do teste são verdadeiras), mas o esperado (ou deveria ter sido) "negativo" (ou seja, os resultados do teste são erróneos), isto é designado por "falso positivo". <em>Inglês: "false positive". Ou, em alternativa: "erro falso positivo"; "falso alarme".</em>
-    Alguns termos relacionados são "verdadeiro positivo", "verdadeiro negativo", e "falso negativo". <em>Inglês: "true positive", "true negative", "false negative".</em> Um "verdadeiro positivo" ocorre quando os resultados do teste e o estado real da condição são ambos verdadeiros (ou "positivos"), e um "verdadeiro negativo" ocorre quando os resultados do teste e o estado real da condição são ambos falsos (ou "negativos"). Um "verdadeiro positivo" ou um "verdadeiro negativo" é considerado uma "inferência correta".
-    O inverso de um "falso positivo" é um "falso negativo". Quando o resultado do teste é "negativo", mas o esperado (ou deveria ter sido) "positivo", o resultado é designado por "falso negativo".
-    No contexto do phpMussel, estes termos referem-se normalmente à capacidade do phpMussel de identificar corretamente se um ficheiro é seguro ou prejudicial. Por exemplo, um ficheiro completamente inofensivo ser identificado como uma ameaça seria um "falso positivo" e, inversamente, um ficheiro perigoso (perigoso devido a malware, ransomware, infeção por vírus, etc.) ser identificado como seguro seria um "falso negativo". Ao analisar um ficheiro, o phpMussel emite um parecer com base na sua configuração e nos ficheiros de assinatura disponíveis. A implicação de um resultado "positivo" para o gestor de carregamentos é normalmente o bloqueio do carregamento.
+    Em geral, ao realizar um teste, quando os resultados são "positivos" (ou seja, as condições do teste são verdadeiras), mas o esperado (ou o que deveria ter sido) é "negativo" (ou seja, os resultados do teste são erróneos), isso é designado por "falso positivo". <em>Inglês: "false positive". Ou, em alternativa: "erro falso positivo"; "falso alarme".</em>
+    Alguns termos relacionados são "verdadeiro positivo", "verdadeiro negativo" e "falso negativo". <em>Inglês: "true positive", "true negative", "false negative".</em> Um "verdadeiro positivo" ocorre quando os resultados do teste e o estado real da condição são ambos verdadeiros (ou "positivos"), e um "verdadeiro negativo" ocorre quando os resultados do teste e o estado real da condição são ambos falsos (ou "negativos"). Um "verdadeiro positivo" ou um "verdadeiro negativo" é considerado uma "inferência correta".
+    O inverso de um "falso positivo" é um "falso negativo". Quando o resultado do teste é "negativo", mas o esperado (ou o que deveria ter sido) é "positivo", o resultado é designado por "falso negativo".
+    No contexto do phpMussel, estes termos referem-se normalmente à capacidade do phpMussel de identificar corretamente se um ficheiro é seguro ou prejudicial. Por exemplo, um ficheiro completamente inofensivo ser identificado como uma ameaça seria um "falso positivo" e, inversamente, um ficheiro perigoso (perigoso devido a malware, ransomware, infeção por vírus, etc.) ser identificado como seguro seria um "falso negativo". Ao analisar um ficheiro, o phpMussel emite um parecer com base na sua configuração e nos ficheiros de assinatura disponíveis. A implicação de um resultado "positivo" para o manipulador de carregamentos é normalmente o bloqueio do carregamento.
     | | O ficheiro é seguro (o carregamento NÃO deve ser bloqueado) | O ficheiro é perigoso (o carregamento DEVE ser bloqueado) |
     | O ficheiro foi identificado como seguro (o carregamento NÃO está bloqueado) | Verdadeiro negativo (inferência correta) | Deteção perdida (ou falso negativo) |
     | O ficheiro foi identificado como perigoso (o carregamento ESTÁ bloqueado) | Falso positivo | Verdadeiro positivo (inferência correta) |
-    Se encontrar falsos positivos, pode comunicá-lo no sistema de rastreio de problemas do phpMussel.
+    Se encontrar falsos positivos, poderá comunicá-los no sistema de rastreio de problemas do phpMussel.
   Assinatura:
    pt-BR: |
-    No contexto do phpMussel, uma assinatura ("signature" em inglês) refere-se a dados que servem para identificar arquivos maliciosos, vetores de ataque conhecidos, e outras ameaças semelhantes (como uma espécie de impressão digital).
-    Esses dados geralmente assumem a forma de um checksum, um hash, ou um segmento neutralizado e codificado em hexadecimal dos arquivos ou vetores de ataque a serem identificados, com um rótulo e, às vezes, outros metadados anexados para descrevê-los e contextualizá-los.
-    As assinaturas são geralmente armazenadas juntas em arquivos de assinatura. Esses arquivos de assinatura são necessários para que o phpMussel consiga detectar vírus, trojans, e várias outras ameaças.
+    No contexto do phpMussel, uma assinatura ("signature" em inglês) refere-se a dados que servem para identificar arquivos maliciosos, vetores de ataque conhecidos e outras ameaças semelhantes (como uma espécie de impressão digital).
+    Esses dados geralmente assumem a forma de um checksum, um hash ou um segmento neutralizado e codificado em hexadecimal dos arquivos ou vetores de ataque a serem identificados, com um rótulo e, às vezes, outros metadados anexados para os descrever e contextualizar.
+    As assinaturas são geralmente armazenadas juntas em arquivos de assinatura. Esses arquivos de assinatura são necessários para que o phpMussel consiga detectar vírus, trojans e várias outras ameaças.
    pt-PT: |
-    No contexto do phpMussel, uma assinatura ("signature" em inglês) refere-se a dados que servem para identificar ficheiros maliciosos, vetores de ataque conhecidos, e outras ameaças semelhantes (como uma espécie de impressão digital).
-    Estes dados assumem geralmente a forma de um checksum, um hash, ou um segmento neutralizado e codificado em hexadecimal dos ficheiros ou vetores de ataque a identificar, com um rótulo e, por vezes, outros metadados anexados para os descrever e contextualizar.
-    As assinaturas são geralmente armazenadas juntas em ficheiros de assinatura. Estes ficheiros de assinatura são necessários para que o phpMussel consiga detectar vírus, trojans, e várias outras ameaças.
+    No contexto do phpMussel, uma assinatura ("signature" em inglês) refere-se a dados que servem para identificar ficheiros maliciosos, vetores de ataque conhecidos e outras ameaças semelhantes (como uma espécie de impressão digital).
+    Estes dados assumem geralmente a forma de um checksum, um hash ou um segmento neutralizado e codificado em hexadecimal dos ficheiros ou vetores de ataque a identificar, com um rótulo e, por vezes, outros metadados anexados para os descrever e contextualizar.
+    As assinaturas são geralmente armazenadas juntas em ficheiros de assinatura. Estes ficheiros de assinatura são necessários para que o phpMussel consiga detetar vírus, trojans e várias outras ameaças.
  Indexes:
   [Falso negativo, Falso positivo, Verdadeiro negativo, Verdadeiro positivo]: "false_positive"
   Assinatura: "signature"
@@ -61,206 +61,206 @@ Glossary: !lazy
   Falso positivo:
    Issues · phpMussel/phpMussel: *IssuesURL
 checkbox:
- Delete orphaned values: "Deletar valores órfãos."
+ Delete orphaned values: "Excluir valores órfãos."
 config:
  core: "Configuração geral (quaisquer diretivas de configuração básicas que não pertençam a outras categorias)."
  core_default_timeout:
-  pt-BR: "Tempo limite padrão a ser usado para solicitações externas? Padrão = 12 segundos."
-  pt-PT: "Tempo limite predefinido a utilizar para pedidos externos? Predefinição = 12 segundos."
+  pt-BR: "Tempo limite padrão a usar para solicitações externas? Padrão = 12 segundos."
+  pt-PT: "Tempo limite padrão a utilizar para pedidos externos? Padrão = 12 segundos."
  core_delete_on_sight:
-  pt-BR: "Ativar esta opção instrui o script a tentar excluir imediatamente qualquer arquivo de carregamento sinalizado que corresponda a algum critério de detecção, seja por assinaturas ou de outra forma. Arquivos considerados "limpos" não serão tocados. No caso de arquivos compactados, todo o conteúdo será excluído (independentemente de o arquivo problemático ser apenas um entre vários contidos no compactado). Para o caso da análise de carregamentos de arquivos, normalmente não é necessário ativar essa opção, pois o PHP costuma purgar automaticamente os conteúdos de seu cache ao final da execução, ou seja, em geral ele já exclui todos os arquivos enviados ao servidor por meio dele, salvo se tiverem sido movidos, copiados ou excluídos antes. Esta diretiva foi adicionada como medida extra de segurança para quem tem cópias do PHP que nem sempre se comportam como esperado. False = Após a análise, deixar o arquivo em paz [Padrão]; True = Após a análise, se não estiver limpo, excluir imediatamente."
-  pt-PT: "Ativar esta opção instrui o script a tentar eliminar imediatamente qualquer ficheiro de carregamento sinalizado que corresponda a algum critério de deteção, seja através de assinaturas ou de outra forma. Ficheiros considerados "limpos" não serão tocados. No caso de ficheiros comprimidos, todo o conteúdo será eliminado (independentemente de o ficheiro problemático ser apenas um entre vários contidos na compressão). No caso da análise de carregamentos de ficheiros, normalmente não é necessário ativar esta opção, pois o PHP tende a expurgar automaticamente os conteúdos do seu cache quando termina a execução, ou seja, em regra já elimina todos os ficheiros enviados ao servidor por seu intermédio, a menos que tenham sido movidos, copiados ou eliminados entretanto. Esta directiva foi aqui adicionada como medida adicional de segurança para quem tem cópias do PHP que nem sempre se comportam como seria de esperar. False = Depois da análise, deixar o ficheiro em paz [Padrão]; True = Depois da análise, se não estiver limpo, eliminar imediatamente."
+  pt-BR: "Ativar esta diretiva instrui o script a tentar excluir imediatamente qualquer arquivo de carregamento analisado que corresponda a algum critério de detecção, seja por assinaturas ou de outra forma. Arquivos considerados \"limpos\" não serão tocados. No caso de arquivos compactados, todo o arquivo será excluído, independentemente de o arquivo problemático ser apenas um entre vários contidos no arquivo compactado. Para a análise de carregamentos de arquivos, normalmente não é necessário ativar esta diretiva, porque o PHP costuma limpar automaticamente o conteúdo do seu cache quando a execução termina, excluindo todos os arquivos carregados por meio dele para o servidor, salvo se já tiverem sido movidos, copiados ou excluídos. Esta diretiva é adicionada aqui como medida extra de segurança para quem tem cópias do PHP que nem sempre se comportam como esperado. False = Após a análise, deixar o arquivo em paz [Padrão]; True = Após a análise, se não estiver limpo, excluir imediatamente."
+  pt-PT: "Ativar esta diretiva instrui o script a tentar eliminar imediatamente qualquer ficheiro de carregamento analisado que corresponda a algum critério de deteção, seja através de assinaturas ou de outra forma. Ficheiros considerados \"limpos\" não serão tocados. No caso de arquivos, todo o arquivo será eliminado, independentemente de o ficheiro problemático ser apenas um entre vários contidos no arquivo. Para a análise de carregamentos de ficheiros, normalmente não é necessário ativar esta diretiva, porque o PHP costuma limpar automaticamente o conteúdo da sua cache quando a execução termina, eliminando todos os ficheiros carregados através dele para o servidor, a menos que já tenham sido movidos, copiados ou eliminados. Esta diretiva é adicionada aqui como medida adicional de segurança para quem tem cópias do PHP que nem sempre se comportam como esperado. False = Depois da análise, deixar o ficheiro em paz [Padrão]; True = Depois da análise, se não estiver limpo, eliminar imediatamente."
  core_disabled_channels:
   pt-BR: "Isso pode ser usado para impedir que o phpMussel use canais específicos ao enviar solicitações."
   pt-PT: "Isto pode ser utilizado para impedir que o phpMussel utilize canais específicos ao enviar pedidos."
  core_error_log:
-  pt-BR: "Um arquivo para registrar erros detectados que não são fatais. Especifique um nome de arquivo, ou deixe em branco para desativar."
-  pt-PT: "Um ficheiro para registar erros detetados que não são fatais. Especifique um nome de ficheiro, ou deixe em branco para desativar."
+  pt-BR: "Um arquivo para registrar erros detectados que não são fatais. Especifique um nome de arquivo ou deixe em branco para desativar."
+  pt-PT: "Um ficheiro para registar erros detetados que não são fatais. Especifique um nome de ficheiro ou deixe em branco para desativar."
  core_hide_version: "Ocultar informações de versão dos logs e da saída das páginas? True = Sim; False = Não [Padrão]."
  core_ipaddr:
-  pt-BR: "Onde encontrar o endereço IP das solicitações recebidas? Útil para serviços como o Cloudflare. Padrão = REMOTE_ADDR. ATENÇÃO: Não altere isso, a menos que compreenda as consequências."
-  pt-PT: "Onde encontrar o endereço IP dos pedidos recebidos? Útil para serviços como o Cloudflare. Predefinição = REMOTE_ADDR. ATENÇÃO: Não altere isto, a menos que compreenda as consequências."
+  pt-BR: "Onde encontrar o endereço IP das solicitações recebidas? Útil para serviços como o Cloudflare. Padrão = REMOTE_ADDR. ATENÇÃO: Não altere isto, a menos que compreenda as consequências."
+  pt-PT: "Onde encontrar o endereço IP dos pedidos recebidos? Útil para serviços como o Cloudflare. Padrão = REMOTE_ADDR. ATENÇÃO: Não altere isto, a menos que compreenda as consequências."
  core_lang: "Especificar o idioma padrão do phpMussel."
  core_lang_override:
   pt-BR: "Detectar automaticamente o idioma conforme HTTP_ACCEPT_LANGUAGE sempre que possível? True = Sim [Padrão]; False = Não."
-  pt-PT: "Detetar automaticamente o idioma conforme HTTP_ACCEPT_LANGUAGE sempre que possível? True = Sim [Predefinido]; False = Não."
+  pt-PT: "Detetar automaticamente o idioma conforme HTTP_ACCEPT_LANGUAGE sempre que possível? True = Sim [Padrão]; False = Não."
  core_log_rotation_action:
-  pt-BR: "A rotação de log limita o número de arquivos de log que devem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar a ação desejada aqui."
-  pt-PT: "A rotação de log limita o número de ficheiros de log que devem existir a qualquer momento. Quando novos ficheiros de log são criados, se o número total de ficheiros de log exceder o limite especificado, a ação especificada será executada. Pode especificar a ação desejada aqui."
+  pt-BR: "A rotação de log limita o número de arquivos de log que podem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar a ação desejada aqui."
+  pt-PT: "A rotação de log limita o número de ficheiros de log que podem existir a qualquer momento. Quando novos ficheiros de log são criados, se o número total de ficheiros de log exceder o limite especificado, a ação especificada será executada. Pode especificar a ação desejada aqui."
  core_log_rotation_limit:
-  pt-BR: "A rotação de log limita o número de arquivos de log que devem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar o limite desejado aqui. Um valor de 0 desativará a rotação de log."
-  pt-PT: "A rotação de log limita o número de ficheiros de log que devem existir a qualquer momento. Quando novos ficheiros de log são criados, se o número total de ficheiros de log exceder o limite especificado, a ação especificada será executada. Pode especificar o limite desejado aqui. Um valor de 0 desativará a rotação de log."
+  pt-BR: "A rotação de log limita o número de arquivos de log que podem existir a qualquer momento. Quando novos arquivos de log são criados, se o número total de arquivos de log exceder o limite especificado, a ação especificada será executada. Você pode especificar o limite desejado aqui. Um valor de 0 desativará a rotação de log."
+  pt-PT: "A rotação de log limita o número de ficheiros de log que podem existir a qualquer momento. Quando novos ficheiros de log são criados, se o número total de ficheiros de log exceder o limite especificado, a ação especificada será executada. Pode especificar o limite desejado aqui. Um valor de 0 desativará a rotação de log."
  core_maintenance_mode:
-  pt-BR: "Ativar o modo de manutenção? True = Sim; False = Não [Padrão]. Desativa tudo além do front-end. Às vezes útil para quando atualiza seu CMS, frameworks, etc."
-  pt-PT: "Ativar o modo de manutenção? True = Sim; False = Não [Padrão]. Desativa tudo além do front-end. Às vezes útil para quando atualiza o seu CMS, frameworks, etc."
+  pt-BR: "Ativar o modo de manutenção? True = Sim; False = Não [Padrão]. Desativa tudo além do front-end. Às vezes é útil quando você atualiza seu CMS, frameworks, etc."
+  pt-PT: "Ativar o modo de manutenção? True = Sim; False = Não [Padrão]. Desativa tudo além do front-end. Às vezes é útil quando atualiza o seu CMS, frameworks, etc."
  core_outbound_request_log:
-  pt-BR: "Um arquivo para registrar os resultados de quaisquer solicitações de saída. Especifique o nome de um arquivo, ou deixe em branco para desativar."
-  pt-PT: "Um ficheiro para registar os resultados de quaisquer pedidos de saída. Especifique o nome de um ficheiro, ou deixe em branco para desativar."
+  pt-BR: "Um arquivo para registrar os resultados de quaisquer solicitações de saída. Especifique um nome de arquivo ou deixe em branco para desativar."
+  pt-PT: "Um ficheiro para registar os resultados de quaisquer pedidos de saída. Especifique um nome de ficheiro ou deixe em branco para desativar."
  core_request_proxy:
   pt-BR: "Se você quiser que as solicitações de saída sejam enviadas por meio de um proxy, especifique esse proxy aqui. Caso contrário, deixe em branco."
-  pt-PT: "Se quiser que os pedidos de saída sejam enviadas através de um proxy, especifique esse proxy aqui. Caso contrário, deixe em branco."
+  pt-PT: "Se quiser que os pedidos de saída sejam enviados através de um proxy, especifique esse proxy aqui. Caso contrário, deixe em branco."
  core_request_proxyauth:
-  pt-BR: "Se estiver enviando solicitações de saída por meio de um proxy e se esse proxy exigir um nome de usuário e uma senha, especifique esse nome de usuário e senha aqui (por exemplo, <code>user:pass</code>). Caso contrário, deixe em branco."
-  pt-PT: "Se estiver a enviar pedidos de saída por meio de um proxy e se esse proxy exigir um nome de utilizador e uma senha, especifique esse nome de utilizador e senha aqui (por exemplo, <code>user:pass</code>). Caso contrário, deixe em branco."
- core_scan_cache_expiry: "Por quanto tempo deve phpMussel cache os resultados do escaneamento? O valor é o número de segundos para armazenar em cache os resultados do escaneamento para. O padrão é 21600 segundo (6 horas); Um valor de 0 irá desativar o cache os resultados do escaneamento."
+  pt-BR: "Se estiver enviando solicitações de saída por meio de um proxy e esse proxy exigir um nome de usuário e uma senha, especifique esse nome de usuário e senha aqui (por exemplo, <code>user:pass</code>). Caso contrário, deixe em branco."
+  pt-PT: "Se estiver a enviar pedidos de saída através de um proxy e esse proxy exigir um nome de utilizador e uma palavra-passe, especifique esse nome de utilizador e palavra-passe aqui (por exemplo, <code>user:pass</code>). Caso contrário, deixe em branco."
+ core_scan_cache_expiry: "Por quanto tempo o phpMussel deve armazenar em cache os resultados da análise? O valor é o número de segundos durante os quais os resultados da análise ficam em cache. O padrão é 21600 segundos (6 horas); um valor de 0 desativará o cache dos resultados da análise."
  core_scan_log:
-  pt-BR: "Nome do arquivo para registrar todos os resultados do escaneamentos. Especifique um nome de arquivo, ou deixe branco para desativar."
-  pt-PT: "Nome do ficheiro para registar todos os resultados do escaneamentos. Especifique um nome de ficheiro, ou deixe branco para desativar."
+  pt-BR: "O nome do arquivo para registrar todos os resultados das análises. Especifique um nome de arquivo ou deixe em branco para desativar."
+  pt-PT: "O nome do ficheiro para registar todos os resultados das análises. Especifique um nome de ficheiro ou deixe em branco para desativar."
  core_scan_log_serialized:
-  pt-BR: "Nome do arquivo para registrar todos os resultados do escaneamentos (formato é serializado). Especifique um nome de arquivo, ou deixe branco para desativar."
-  pt-PT: "Nome do ficheiro para registar todos os resultados do escaneamentos (formato é serializado). Especifique um nome de ficheiro, ou deixe branco para desativar."
- core_statistics: "Monitorar as estatísticas de uso do phpMussel? True = Sim; False = Não [Padrão]."
- core_time_format: "O formato de notação de data/tempo utilizado pelo phpMussel. Opções adicionais podem ser adicionadas mediante solicitação."
+  pt-BR: "O nome do arquivo para registrar todos os resultados das análises (em formato serializado). Especifique um nome de arquivo ou deixe em branco para desativar."
+  pt-PT: "O nome do ficheiro para registar todos os resultados das análises (em formato serializado). Especifique um nome de ficheiro ou deixe em branco para desativar."
+ core_statistics: "Acompanhar as estatísticas de uso do phpMussel? True = Sim; False = Não [Padrão]."
+ core_time_format: "O formato de notação de data/hora utilizado pelo phpMussel. Opções adicionais podem ser adicionadas mediante solicitação."
  core_time_offset: "Deslocamento do fuso horário em minutos."
  core_timezone:
-  pt-BR: "Isso serve para especificar o fuso horário a ser usado (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Especifique "SYSTEM" para permitir que o PHP lide com isso automaticamente."
-  pt-PT: "Isto é utilizado para especificar o fuso horário a utilizar (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Especifique "SYSTEM" para permitir que o PHP lide com isto automaticamente."
+  pt-BR: "Isso serve para especificar o fuso horário a ser usado (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Especifique \"SYSTEM\" para permitir que o PHP lide com isso automaticamente."
+  pt-PT: "Isto serve para especificar o fuso horário a utilizar (por exemplo, Africa/Cairo, America/New_York, Asia/Tokyo, Australia/Perth, Europe/Berlin, Pacific/Guam, etc.). Especifique \"SYSTEM\" para permitir que o PHP lide com isto automaticamente."
  core_truncate:
-  pt-BR: "Truncar arquivos de log quando atingem um determinado tamanho? Valor é o tamanho máximo em B/KB/MB/GB/TB que um arquivo de log pode crescer antes de ser truncado. O valor padrão de 0KB desativa o truncamento (arquivos de log podem crescer indefinidamente). Nota: Aplica-se a arquivos de log individuais! O tamanho dos arquivos de log não é considerado coletivamente."
-  pt-PT: "Truncar ficheiros de log quando atingem um determinado tamanho? Valor é o tamanho máximo em B/KB/MB/GB/TB que um ficheiro de log pode crescer antes de ser truncado. O valor predefinido de 0KB desativa o truncamento (ficheiros de log podem crescer indefinidamente). Nota: Aplica-se a ficheiros de log individuais! O tamanho dos ficheiros de log não é considerado coletivamente."
+  pt-BR: "Truncar arquivos de log quando atingirem um determinado tamanho? O valor é o tamanho máximo em B/KB/MB/GB/TB que um arquivo de log pode atingir antes de ser truncado. O valor padrão de 0KB desativa o truncamento (arquivos de log podem crescer indefinidamente). Nota: Aplica-se a arquivos de log individuais! O tamanho dos arquivos de log não é considerado coletivamente."
+  pt-PT: "Truncar ficheiros de log quando atingirem um determinado tamanho? O valor é o tamanho máximo em B/KB/MB/GB/TB que um ficheiro de log pode atingir antes de ser truncado. O valor padrão de 0KB desativa o truncamento (ficheiros de log podem crescer indefinidamente). Nota: Aplica-se a ficheiros de log individuais! O tamanho dos ficheiros de log não é considerado coletivamente."
  experimental: "Instável/Experimental!"
  files:
-  pt-BR: "Os detalhes de como lidar com arquivos durante o escaneamento."
-  pt-PT: "Os detalhes de como lidar com ficheiros durante o escaneamento."
+  pt-BR: "Os detalhes de como lidar com arquivos durante a análise."
+  pt-PT: "Os detalhes de como lidar com ficheiros durante a análise."
  files_allow_leading_trailing_dots:
-  pt-BR: "Permitir pontos iniciais e finais em nomes de arquivos? Às vezes, isso pode ser usado para ocultar arquivos, ou enganar alguns sistemas para permitir a passagem de diretórios. False = Não permitir [Padrão]. True = Permitir."
-  pt-PT: "Permitir pontos iniciais e finais nos nomes dos ficheiros? Por vezes, isto pode ser utilizado para ocultar ficheiros, ou enganar alguns sistemas para permitir a passagem de diretórios. False = Não permitir [Padrão]. True = Permitir."
+  pt-BR: "Permitir pontos no início e no final de nomes de arquivos? Às vezes, isso pode ser usado para ocultar arquivos ou enganar alguns sistemas para permitir a passagem de diretórios. False = Não permitir [Padrão]. True = Permitir."
+  pt-PT: "Permitir pontos no início e no final de nomes de ficheiros? Por vezes, isto pode ser utilizado para ocultar ficheiros ou enganar alguns sistemas para permitir a passagem de diretórios. False = Não permitir [Padrão]. True = Permitir."
  files_archive_file_extensions:
-  pt-BR: "Reconhecidos arquivos extensões (formato é CSV; só deve adicionar ou remover quando problemas ocorrem; desnecessariamente removendo pode causar falso-positivos para aparecer por compactados arquivos, enquanto desnecessariamente adicionando será essencialmente whitelist o que você está adicionando contra ataque específica detecção; modificar com cautela; Também notar que este não tem efeito em qual compactados arquivos podem e não podem ser analisados no escopo de conteúdo). A lista, como é padrão, é do formatos utilizados mais comumente através da maioria dos sistemas e CMS, mas intencionalmente não é necessariamente abrangente."
-  pt-PT: "Reconhecidos ficheiros extensões (formato é CSV; só deve adicionar ou remover quando problemas ocorrem; desnecessariamente removendo pode causar falso-positivos para aparecer por compactados ficheiros, enquanto desnecessariamente adicionando será essencialmente whitelist o que está adicionando contra ataque específica deteção; modificar com cautela; Também notar que este não tem efeito em qual compactados ficheiros podem e não podem ser analisados no escopo de conteúdo). A lista, como é padrão, é do formatos utilizados mais comumente através da maioria dos sistemas e CMS, mas intencionalmente não é necessariamente abrangente."
+  pt-BR: "Extensões de arquivos compactados reconhecidas (formato CSV; só deve adicionar ou remover quando ocorrerem problemas; remover desnecessariamente pode causar falsos positivos para arquivos compactados, ao passo que adicionar desnecessariamente colocará essencialmente na whitelist o que você está adicionando contra a detecção de ataques específicos; modifique com cautela; observe também que isso não tem efeito sobre quais arquivos compactados podem ou não ser analisados em termos de conteúdo). Por padrão, a lista contém os formatos usados mais comumente pela maioria dos sistemas e CMS, mas não pretende ser abrangente."
+  pt-PT: "Extensões de arquivos reconhecidas (formato CSV; só deve adicionar ou remover quando ocorrerem problemas; remover desnecessariamente pode causar falsos positivos para arquivos, ao passo que adicionar desnecessariamente colocará essencialmente na whitelist o que está a adicionar contra a deteção de ataques específicos; modifique com cautela; observe também que isto não tem efeito sobre quais arquivos podem ou não ser analisados em termos de conteúdo). Por padrão, a lista contém os formatos utilizados mais comummente pela maioria dos sistemas e CMS, mas não pretende ser abrangente."
  files_block_control_characters:
-  pt-BR: "Bloquear todos os arquivos que contenham quaisquer caracteres de controle, exceto linha quebras? Se você está <strong><em>APENAS</em></strong> carregando simple texto, então você pode ativar essa opção para fornecer alguma adicional proteção para seu sistema. Mas, se você carregar qualquer coisa que não seja de texto simples, ativando isso pode resultar em falso positivos. False = Não bloquear [Padrão]; True = Bloquear."
-  pt-PT: "Bloquear todos os ficheiros que contenham quaisquer caracteres de controle, exceto linha quebras? Se está <strong><em>APENAS</em></strong> carregando simple texto, então pode ativar esta opção para fornecer alguma proteção adicional para o seu sistema. Mas, se carregar qualquer coisa que não seja de texto simples, activando isso pode resultar em falsos positivos. False = Não bloquear [Padrão]; True = Bloquear."
+  pt-BR: "Bloquear todos os arquivos que contenham caracteres de controle (exceto quebras de linha)? Se você estiver carregando <strong><em>APENAS</em></strong> texto simples, poderá ativar esta opção para fornecer alguma proteção adicional ao seu sistema. Contudo, se você carregar qualquer coisa que não seja texto simples, ativar esta opção pode resultar em falsos positivos. False = Não bloquear [Padrão]; True = Bloquear."
+  pt-PT: "Bloquear todos os ficheiros que contenham caracteres de controlo (exceto quebras de linha)? Se estiver a carregar <strong><em>APENAS</em></strong> texto simples, pode ativar esta opção para fornecer alguma proteção adicional ao seu sistema. No entanto, se carregar qualquer coisa que não seja texto simples, ativar esta opção pode resultar em falsos positivos. False = Não bloquear [Padrão]; True = Bloquear."
  files_block_encrypted_archives:
-  pt-BR: "Detectar e bloquear arquivos compactados criptografados e outros contêineres criptografados (como documentos PDF e documentos do Microsoft Office protegidos por senha)? Porque phpMussel não é capaz de analisar o conteúdo de arquivos compactados e contêineres criptografados, é possível que a criptografia pode ser empregado por um atacante como meio de tentar contornar phpMussel, analisadores antivírus e outras dessas protecções. Bloqueá-los poderia ajudar a reduzir tais riscos. Quando não estão bloqueados, a escaneamento é registrada como apenas parcial. False = Não; True = Sim [Padrão]."
-  pt-PT: "Detetar e bloquear arquivos comprimidos cifrados e outros contentores cifrados (tais como documentos PDF e documentos do Microsoft Office protegidos por palavra-passe)? Porque phpMussel não é capaz de analisar o conteúdo de arquivos comprimidos e contentores cifrados, é possível que a cifragem pode ser empregado por um atacante como meio de tentar contornar phpMussel, analisadores antivírus e outras dessas protecções. Bloquear estes poderia ajudar a reduzir tais riscos. Quando não estão bloqueados, a escaneamento é registada como apenas parcial. False = Não; True = Sim [Padrão]."
+  pt-BR: "Detectar e bloquear arquivos compactados criptografados e outros contêineres criptografados (como documentos PDF e documentos do Microsoft Office protegidos por senha)? Como o phpMussel não consegue analisar o conteúdo de arquivos compactados e contêineres criptografados, é possível que a criptografia seja usada por um atacante como meio de tentar contornar o phpMussel, analisadores antivírus e outras proteções semelhantes. Bloqueá-los pode ajudar a reduzir esses riscos. Quando não são bloqueados, a análise é relatada como apenas parcial. False = Não; True = Sim [Padrão]."
+  pt-PT: "Detetar e bloquear arquivos criptografados e outros contentores criptografados (como documentos PDF e documentos do Microsoft Office protegidos por palavra-passe)? Como o phpMussel não consegue analisar o conteúdo de arquivos e contentores criptografados, é possível que a criptografia seja utilizada por um atacante como meio de tentar contornar o phpMussel, analisadores antivírus e outras proteções semelhantes. Bloqueá-los pode ajudar a reduzir esses riscos. Quando não são bloqueados, a análise é indicada como apenas parcial. False = Não; True = Sim [Padrão]."
  files_block_macros:
-  pt-BR: "Tente bloquear todos os arquivos que contenham macros? Alguns tipos de documentos e planilhas podem conter macros executáveis, fornecendo assim um perigoso vetor potencial de malware. False = Não bloquear [Padrão]; True = Bloquear."
-  pt-PT: "Tente bloquear todos os ficheiros que contenham macros? Alguns tipos de documentos e folhas de cálculo podem conter macros executáveis, fornecendo assim um perigoso potencial vetor de malware. False = Não bloquear [Padrão]; True = Bloquear."
+  pt-BR: "Tentar bloquear todos os arquivos que contenham macros? Alguns tipos de documentos e planilhas podem conter macros executáveis, fornecendo assim um vetor potencialmente perigoso de malware. False = Não bloquear [Padrão]; True = Bloquear."
+  pt-PT: "Tentar bloquear todos os ficheiros que contenham macros? Alguns tipos de documentos e folhas de cálculo podem conter macros executáveis, fornecendo assim um vetor potencialmente perigoso de malware. False = Não bloquear [Padrão]; True = Bloquear."
  files_can_contain_php_file_extensions:
-  pt-BR: "Uma lista de extensões de arquivos com permissão para conter código PHP, separadas por vírgulas. Se a detecção de ataques de camaleão PHP estiver ativada, os arquivos que contêm código PHP, que possuem extensões que não estão nesta lista, serão detectados como ataques de camaleão PHP."
-  pt-PT: "Uma lista de extensões de ficheiros com permissão para conter código PHP, separadas por vírgulas. Se a deteção de ataques de camaleão PHP estiver ativada, os ficheiros que contêm código PHP, que possuem extensões que não estão nesta lista, serão detetados como ataques de camaleão PHP."
+  pt-BR: "Uma lista de extensões de arquivos permitidas a conter código PHP, separadas por vírgulas. Se a detecção de ataques de camaleão PHP estiver ativada, os arquivos que contêm código PHP e possuem extensões que não estão nesta lista serão detectados como ataques de camaleão PHP."
+  pt-PT: "Uma lista de extensões de ficheiros permitidas a conter código PHP, separadas por vírgulas. Se a deteção de ataques de camaleão PHP estiver ativada, os ficheiros que contêm código PHP e possuem extensões que não estão nesta lista serão detetados como ataques de camaleão PHP."
  files_chameleon_from_exe:
-  pt-BR: "Olha por executável headers em arquivos que são não executáveis nem reconhecidos compactados arquivos e por executáveis cujos headers estão incorretas. False = Inativo; True = Ativo."
-  pt-PT: "Olha por executável headers em ficheiros que são não executáveis nem reconhecidos compactados ficheiros e por executáveis cujos headers estão incorretas. False = Inativo; True = Ativo."
+  pt-BR: "Procurar cabeçalhos de executáveis em arquivos que não são executáveis nem arquivos compactados reconhecidos, e em executáveis cujos cabeçalhos estão incorretos. False = Inativo; True = Ativo."
+  pt-PT: "Procurar cabeçalhos de executáveis em ficheiros que não são executáveis nem arquivos reconhecidos, e em executáveis cujos cabeçalhos estão incorretos. False = Inativo; True = Ativo."
  files_chameleon_from_php:
-  pt-BR: "Olha por PHP header em arquivos que são não PHP arquivos nem reconhecidos compactados arquivos. False = Inativo; True = Ativo."
-  pt-PT: "Olha por PHP header em ficheiros que são não PHP ficheiros nem reconhecidos compactados ficheiros. False = Inativo; True = Ativo."
+  pt-BR: "Procurar cabeçalhos PHP em arquivos que não são arquivos PHP nem arquivos compactados reconhecidos. False = Inativo; True = Ativo."
+  pt-PT: "Procurar cabeçalhos PHP em ficheiros que não são ficheiros PHP nem arquivos reconhecidos. False = Inativo; True = Ativo."
  files_chameleon_to_archive:
-  pt-BR: "Detectar headers incorretas em arquivos compactados. Suportados: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Inativo; True = Ativo."
-  pt-PT: "Detetar headers incorretas em ficheiros compactados. Suportados: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Inativo; True = Ativo."
- files_chameleon_to_doc: "Olha por office documentos cujos headers estão incorretas. Suportados: DOC, DOCM, DOCX, DOT, DOTM, DOTX, ODF, ODG, ODP, ODS, ODT, OTG, OTP, OTS, OTT, POT, POTM, POTX, PPA, PPAM, PPS, PPSM, PPSX, PPT, PPTM, PPTX, SLDM, SLDX, WIZ, XLA, XLAM, XLM, XLS, XLSB, XLSM, XLSX, XLT, XLTM, XLTX, XLW. False = Inativo; True = Ativo."
- files_chameleon_to_img: "Olha por imagens cujos headers estão incorretas. Suportados: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP. False = Inativo; True = Ativo."
+  pt-BR: "Detectar cabeçalhos incorretos em arquivos compactados. Suportados: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Inativo; True = Ativo."
+  pt-PT: "Detetar cabeçalhos incorretos em arquivos. Suportados: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, JAR, LHA/LZH, LZ4, LZIP, RAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, ZIP, ZSTD. False = Inativo; True = Ativo."
+ files_chameleon_to_doc: "Procurar documentos do Office cujos cabeçalhos estão incorretos. Suportados: DOC, DOCM, DOCX, DOT, DOTM, DOTX, ODF, ODG, ODP, ODS, ODT, OTG, OTP, OTS, OTT, POT, POTM, POTX, PPA, PPAM, PPS, PPSM, PPSX, PPT, PPTM, PPTX, SLDM, SLDX, WIZ, XLA, XLAM, XLM, XLS, XLSB, XLSM, XLSX, XLT, XLTM, XLTX, XLW. False = Inativo; True = Ativo."
+ files_chameleon_to_img: "Procurar imagens cujos cabeçalhos estão incorretos. Suportados: BMP, DIB, PNG, GIF, JPEG, JPG, XCF, PSD, PDD, WEBP. False = Inativo; True = Ativo."
  files_chameleon_to_pdf:
-  pt-BR: "Olha por PDF arquivos cujos headers estão incorretas. False = Inativo; True = Ativo."
-  pt-PT: "Olha por PDF ficheiros cujos headers estão incorretas. False = Inativo; True = Ativo."
+  pt-BR: "Procurar arquivos PDF cujos cabeçalhos estão incorretos. False = Inativo; True = Ativo."
+  pt-PT: "Procurar ficheiros PDF cujos cabeçalhos estão incorretos. False = Inativo; True = Ativo."
  files_check_archives:
-  pt-BR: "Tentativa de escanear os conteúdos dos compactados arquivos? False = Não (Não escanear); True = Sim (Escanear) [Padrão]. Suportados: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, ISO, JAR, LHA/LZH, LZF, LZMA, PHAR, RAR, TAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, Z, ZIP, ZSTD."
-  pt-PT: "Tentativa de escanear os conteúdos dos compactados ficheiros? False = Não (Não escanear); True = Sim (Escanear) [Padrão]. Suportados: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, ISO, JAR, LHA/LZH, LZF, LZMA, PHAR, RAR, TAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, Z, ZIP, ZSTD."
+  pt-BR: "Tentar analisar o conteúdo de arquivos compactados? False = Não analisar; True = Analisar [Padrão]. Suportados: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, ISO, JAR, LHA/LZH, LZF, LZMA, PHAR, RAR, TAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, Z, ZIP, ZSTD."
+  pt-PT: "Tentar analisar o conteúdo de arquivos? False = Não analisar; True = Analisar [Padrão]. Suportados: 7Z/7ZIP, AAR, APK, AR/DEB, BZ/BZIP2, CAB, EAR, GZ/GZIP, ISO, JAR, LHA/LZH, LZF, LZMA, PHAR, RAR, TAR, TBZ, TGZ, TXZ, TZST, WAR, XZ, Z, ZIP, ZSTD."
  files_corrupted_exe:
-  pt-BR: "Corrompidos arquivos e erros de análise. False = Ignorar; True = Bloquear [Padrão]. Detectar e bloquear potencialmente corrompidos PE (Portátil Executável) arquivos? Frequentemente (mas não sempre), quando certos aspectos de um PE arquivo é corrompido ou não pode ser analisado corretamente, essa pode ser indicativo de uma viral infecção. Os processos utilizados pela maioria dos antivírus programas para detectar vírus em PE arquivos requerem analisando os arquivos de certas maneiras, que, se o programador de um vírus é consciente de, especificamente irá tentar impedir, a fim de permitir seu vírus para permanecer não detectado."
-  pt-PT: "Corrompidos ficheiros e erros de análise. False = Ignorar; True = Bloquear [Padrão]. Detetar e bloquear potencialmente corrompidos PE (Portátil Executável) ficheiros? Frequentemente (mas não sempre), quando certos aspectos de um PE ficheiro é corrompido ou não pode ser analisado corretamente, essa pode ser indicativo de uma viral infeção. Os processos utilizados pela maioria dos antivírus programas para detetar vírus em PE ficheiros requerem analisando os ficheiros de certas maneiras, que, se o programador de um vírus é consciente de, especificamente irá tentar impedir, a fim de permitir o seu vírus para permanecer não detetado."
+  pt-BR: "Arquivos corrompidos e erros de análise. False = Ignorar; True = Bloquear [Padrão]. Detectar e bloquear arquivos PE (Portable Executable) potencialmente corrompidos? Muitas vezes (mas não sempre), quando certos aspectos de um arquivo PE estão corrompidos ou não podem ser analisados corretamente, isso pode indicar uma infecção viral. Os processos usados pela maioria dos programas antivírus para detectar vírus em arquivos PE exigem analisar esses arquivos de certas maneiras; o programador de um vírus pode estar ciente disso e tentar especificamente impedi-lo, para que o seu vírus permaneça não detectado."
+  pt-PT: "Ficheiros corrompidos e erros de análise. False = Ignorar; True = Bloquear [Padrão]. Detetar e bloquear ficheiros PE (Portable Executable) potencialmente corrompidos? Muitas vezes (mas não sempre), quando certos aspectos de um ficheiro PE estão corrompidos ou não podem ser analisados corretamente, isso pode indicar uma infeção viral. Os processos utilizados pela maioria dos programas antivírus para detetar vírus em ficheiros PE exigem analisar esses ficheiros de certas maneiras; o programador de um vírus pode estar ciente disso e tentar especificamente impedi-lo, para que o seu vírus permaneça não detetado."
  files_decode_threshold:
-  pt-BR: "Opcional limitação para o comprimento dos dados para que dentro de decodificar comandos devem ser detectados (em caso de existirem quaisquer notável problemas de desempenho enquanto analisando). Padrão = 512KB. Zero ou nulo valor desativa o limitação (removendo qualquer limitação baseado em tamanho do arquivo)."
-  pt-PT: "Opcional limitação para o comprimento dos dados para que dentro de decodificar comandos devem ser detetados (em caso de existirem quaisquer notável problemas de desempenho enquanto analisa). Padrão = 512KB. Zero ou nulo valor desativa o limitação (removendo qualquer limitação baseado em tamanho do ficheiro)."
+  pt-BR: "Limite para o comprimento de dados brutos dentro do qual comandos de decodificação devem ser detectados (caso existam problemas notáveis de desempenho durante a análise). Padrão = 512KB. Zero ou nulo desativa o limite (removendo qualquer limitação baseada no tamanho do arquivo)."
+  pt-PT: "Limite para o comprimento de dados brutos dentro do qual comandos de descodificação devem ser detetados (caso existam problemas notáveis de desempenho durante a análise). Padrão = 512KB. Zero ou nulo desativa o limite (removendo qualquer limitação baseada no tamanho do ficheiro)."
  files_entropy_filesize_limit:
-  pt-BR: "O limite de tamanho do arquivo de entropia para assinaturas que usam dados normalizados (o padrão é 256KB). Quando tanto o limite de entropia quanto o limite de tamanho do arquivo de entropia forem excedidos, para reduzir o risco de falsos positivos, algumas assinaturas que usam dados normalizados serão ignoradas."
-  pt-PT: "O limite de tamanho do ficheiro de entropia para assinaturas que usam dados normalizados (o padrão é 256KB). Quando tanto o limite de entropia quanto o limite de tamanho do ficheiro de entropia forem excedidos, para reduzir o risco de falsos positivos, algumas assinaturas que usam dados normalizados serão ignoradas."
+  pt-BR: "O limite de tamanho de arquivo para entropia de assinaturas que usam dados normalizados (o padrão é 256KB). Quando tanto o limite de entropia quanto o limite de tamanho de arquivo para entropia forem excedidos, para reduzir o risco de falsos positivos, algumas assinaturas que usam dados normalizados serão ignoradas."
+  pt-PT: "O limite de tamanho de ficheiro para entropia de assinaturas que usam dados normalizados (o padrão é 256KB). Quando tanto o limite de entropia como o limite de tamanho de ficheiro para entropia forem excedidos, para reduzir o risco de falsos positivos, algumas assinaturas que usam dados normalizados serão ignoradas."
  files_entropy_limit:
-  pt-BR: "O limite de entropia para assinaturas que usam dados normalizados (o padrão é 7.7). Neste contexto, entropia é definida como a entropia de Shannon do conteúdo do arquivo que está sendo escaneado. Quando tanto o limite de entropia quanto o limite de tamanho do arquivo de entropia forem excedidos, para reduzir o risco de falsos positivos, algumas assinaturas que usam dados normalizados serão ignoradas."
-  pt-PT: "O limite de entropia para assinaturas que usam dados normalizados (o padrão é 7.7). Neste contexto, entropia é definida como a entropia de Shannon do conteúdo do ficheiro que está a ser escaneado. Quando tanto o limite de entropia como o limite de tamanho do ficheiro de entropia forem ultrapassados, para reduzir o risco de falsos positivos, algumas assinaturas que utilizam dados normalizados serão ignoradas."
+  pt-BR: "O limite de entropia para assinaturas que usam dados normalizados (o padrão é 7.7). Neste contexto, a entropia é definida como a entropia de Shannon do conteúdo do arquivo que está sendo analisado. Quando tanto o limite de entropia quanto o limite de tamanho de arquivo para entropia forem excedidos, para reduzir o risco de falsos positivos, algumas assinaturas que usam dados normalizados serão ignoradas."
+  pt-PT: "O limite de entropia para assinaturas que usam dados normalizados (o padrão é 7.7). Neste contexto, a entropia é definida como a entropia de Shannon do conteúdo do ficheiro que está a ser analisado. Quando tanto o limite de entropia como o limite de tamanho de ficheiro para entropia forem excedidos, para reduzir o risco de falsos positivos, algumas assinaturas que usam dados normalizados serão ignoradas."
  files_filesize_archives:
-  pt-BR: "Herdar o arquivo tamanho blacklist/whitelist para o conteúdo de compactados arquivos? False = Não (greylist tudo); True = Sim [Padrão]."
-  pt-PT: "Herdar o ficheiro tamanho blacklist/whitelist para o conteúdo de compactados ficheiros? False = Não (greylist tudo); True = Sim [Padrão]."
+  pt-BR: "Herdar a blacklist/whitelist de tamanho de arquivo para o conteúdo de arquivos compactados? False = Não (colocar tudo na greylist); True = Sim [Padrão]."
+  pt-PT: "Herdar a blacklist/whitelist de tamanho de ficheiro para o conteúdo de arquivos? False = Não (colocar tudo na greylist); True = Sim [Padrão]."
  files_filesize_limit:
-  pt-BR: "Arquivo tamanho limit. Em KB. 65536 = 64MB [Padrão] 0 = Não limite (sempre greylisted), qualquer (positivo) numérico valor aceite. Isso pode ser útil quando sua PHP configuração limita a quantidade de memória que um processo pode ocupar ou se sua PHP configuração limita o arquivo tamanho de carregamentos."
-  pt-PT: "Ficheiro tamanho limit. Em KB. 65536 = 64MB [Padrão] 0 = Não limite (sempre greylisted), qualquer (positivo) numérico valor aceite. Isto pode ser útil quando a sua configuração PHP limita a quantidade de memória que um processo pode ocupar ou se a sua configuração PHP limita o tamanho dos carregamentos do ficheiro."
+  pt-BR: "Limite de tamanho de arquivo em KB. 65536 = 64MB [Padrão]; 0 = Sem limite (sempre na greylist). Qualquer valor numérico (positivo) é aceito. Isso pode ser útil quando sua configuração do PHP limita a quantidade de memória que um processo pode ocupar ou se sua configuração do PHP limita o tamanho dos arquivos carregados."
+  pt-PT: "Limite de tamanho de ficheiro em KB. 65536 = 64MB [Padrão]; 0 = Sem limite (sempre na greylist). Qualquer valor numérico (positivo) é aceite. Isto pode ser útil quando a sua configuração do PHP limita a quantidade de memória que um processo pode ocupar ou se a sua configuração do PHP limita o tamanho dos ficheiros carregados."
  files_filesize_response:
-  pt-BR: "Que fazer com arquivos que excedam o limite de arquivo tamanho (se existir). False = Whitelist; True = Blacklist [Padrão]."
-  pt-PT: "Que fazer com ficheiros que excedam o limite de ficheiro tamanho (se existir). False = Whitelist; True = Blacklist [Padrão]."
+  pt-BR: "O que fazer com arquivos que excedam o limite de tamanho de arquivo (se existir). False = Whitelist; True = Blacklist [Padrão]."
+  pt-PT: "O que fazer com ficheiros que excedam o limite de tamanho de ficheiro (se existir). False = Whitelist; True = Blacklist [Padrão]."
  files_filetype_archives:
-  pt-BR: "Herdar o arquivo tipo blacklist/whitelist para o conteúdo de compactados arquivos? False = Não (greylist tudo) [Padrão]; True = Sim."
-  pt-PT: "Herdar o ficheiro tipo blacklist/whitelist para o conteúdo de compactados ficheiros? False = Não (greylist tudo) [Padrão]; True = Sim."
+  pt-BR: "Herdar a blacklist/whitelist de tipo de arquivo para o conteúdo de arquivos compactados? False = Não (colocar tudo na greylist) [Padrão]; True = Sim."
+  pt-PT: "Herdar a blacklist/whitelist de tipo de ficheiro para o conteúdo de arquivos? False = Não (colocar tudo na greylist) [Padrão]; True = Sim."
  files_filetype_blacklist: "Blacklist:"
  files_filetype_greylist: "Greylist:"
  files_filetype_whitelist: "Whitelist:"
  files_max_decompressed_entry_size:
-  pt-BR: "Tamanho máximo que qualquer elemento de conteúdo pode atingir após ser descompactado ou decodificado quando phpMussel escanear arquivos comprimidos (como GZ, BZ, XZ, Zstandard, LZMA, Z e LZF), os arquivos contidos em arquivos compactados (como ZIP, RAR, 7Z, CAB, ISO, LHA, PHAR e AR), bem como do conteúdo de documentos PDF e arquivos compostos OLE (como documentos de versões anteriores do Microsoft Office). Arquivos TAR não são afetados, pois seu conteúdo não é compactado. O conteúdo que exceder esse tamanho é cortado nesse limite. Padrão = 32MB. Um valor igual ou inferior a zero restaura o padrão (deliberadamente, não existe uma configuração para "sem limite", pois isso deixaria o phpMussel exposto a "bombas de descompactado"). Escaneamento exige uma quantidade de memória várias vezes superior à dos dados que estão sendo analisados, portanto, assim como a diretiva scannable_threshold, esse valor não deve ultrapassar aproximadamente um quinto da memória alocada ao PHP (phpMussel reduz o limite automaticamente quando PHP dispõe de pouca memória). Este valor não deve ser superior ao limite de tamanho total."
-  pt-PT: "Tamanho máximo que qualquer elemento de conteúdo pode atingir após ser descompactado ou descodificado quando o phpMussel escanear ficheiros comprimidos (tais como GZ, BZ, XZ, Zstandard, LZMA, Z e LZF), os ficheiros contidos em arquivos (tais como ZIP, RAR, 7Z, CAB, ISO, LHA, PHAR e AR), bem como o conteúdo de documentos PDF e ficheiros compostos OLE (tais como documentos de versões anteriores do Microsoft Office). Os ficheiros TAR não são afetados, uma vez que o seu conteúdo não se encontra comprimido. O conteúdo que exceda esta dimensão é cortado nesta dimensão. Padrão = 32MB. Um valor igual ou inferior a zero restaura o padrão (deliberadamente, não existe uma configuração para "sem limite", pois isso deixaria o phpMussel exposto a "bombas de descompactado"). Escaneamento requer várias vezes mais memória do que os dados a ser analisados, por isso, tal como a directiva scannable_threshold, este valor não deve exceder aproximadamente um quinto da memória alocada ao PHP (o phpMussel reduz o limite automaticamente quando o PHP dispõe de pouca memória). Este valor não deve ser superior ao limite de tamanho total."
+  pt-BR: "Tamanho máximo que qualquer elemento de conteúdo pode atingir após ser descompactado ou decodificado quando o phpMussel analisa arquivos compactados (como GZ, BZ, XZ, Zstandard, LZMA, Z e LZF), arquivos contidos em arquivos compactados (como ZIP, RAR, 7Z, CAB, ISO, LHA, PHAR e AR), bem como o conteúdo de documentos PDF e arquivos compostos OLE (como documentos antigos do Microsoft Office). Arquivos TAR não são afetados, pois seu conteúdo não é compactado. O conteúdo que exceder esse tamanho é cortado nesse limite. Padrão = 32MB. Um valor igual ou inferior a zero restaura o padrão (não existe deliberadamente uma configuração para \"sem limite\", pois isso deixaria o phpMussel exposto a \"bombas de descompressão\"). A análise exige várias vezes mais memória do que os dados que estão sendo analisados; portanto, assim como a diretiva scannable_threshold, esse valor não deve ultrapassar aproximadamente um quinto da memória alocada ao PHP (o phpMussel reduz o limite automaticamente quando o PHP dispõe de pouca memória). Este valor não deve ser superior ao limite de tamanho total."
+  pt-PT: "Tamanho máximo que qualquer elemento de conteúdo pode atingir após ser descompactado ou descodificado quando o phpMussel analisa ficheiros comprimidos (tais como GZ, BZ, XZ, Zstandard, LZMA, Z e LZF), os ficheiros contidos em arquivos (tais como ZIP, RAR, 7Z, CAB, ISO, LHA, PHAR e AR), bem como o conteúdo de documentos PDF e ficheiros compostos OLE (tais como documentos antigos do Microsoft Office). Os ficheiros TAR não são afetados, uma vez que o seu conteúdo não se encontra comprimido. O conteúdo que exceda esta dimensão é cortado nesta dimensão. Padrão = 32MB. Um valor igual ou inferior a zero restaura o padrão (deliberadamente, não existe uma configuração para \"sem limite\", pois isso deixaria o phpMussel exposto a \"bombas de descompactação\"). A análise requer várias vezes mais memória do que os dados a analisar; por isso, tal como a diretiva scannable_threshold, este valor não deve exceder aproximadamente um quinto da memória alocada ao PHP (o phpMussel reduz o limite automaticamente quando o PHP dispõe de pouca memória). Este valor não deve ser superior ao limite de tamanho total."
  files_max_decompressed_total_size:
-  pt-BR: "Tamanho máximo combinado que todo o conteúdo extraído de um único arquivo (como ZIP, RAR, 7Z, CAB, ISO, LHA, PHAR ou AR), documento PDF ou arquivo composto OLE (como um documento antigo do Microsoft Office) pode atingir após ser descompactado ou decodificado quando phpMussel examina o conteúdo desse arquivo. Assim que esse tamanho é atingido, nenhum conteúdo adicional é extraído. Padrão = 128MB. Um valor igual ou inferior a zero restaura o padrão. Esta diretiva existe para impedir que um arquivo pequeno consuma memória em excesso ao ser decodificado. Assim como o limite de tamanho de entrada, ele é reduzido automaticamente quando o PHP dispõe de pouca memória."
-  pt-PT: "Tamanho combinado máximo que todo o conteúdo extraído de um único arquivo (como ZIP, RAR, 7Z, CAB, ISO, LHA, PHAR ou AR), documento PDF ou ficheiro composto OLE (como um documento antigo do Microsoft Office) pode atingir após a descompactação ou descodificação quando o phpMussel analisa o conteúdo desse ficheiro. Assim que este tamanho é atingido, qualquer conteúdo adicional não é extraído. Padrão = 128MB. Um valor de zero ou inferior restaura o padrão. Esta directiva existe para impedir que um ficheiro pequeno consuma memória em excesso quando descodificado. Tal como o limite de tamanho das entradas, este é reduzido automaticamente quando o PHP tem pouca memória disponível."
+  pt-BR: "Tamanho combinado máximo que todo o conteúdo extraído de um único arquivo compactado (como ZIP, RAR, 7Z, CAB, ISO, LHA, PHAR ou AR), documento PDF ou arquivo composto OLE (como um documento antigo do Microsoft Office) pode atingir após ser descompactado ou decodificado quando o phpMussel analisa o conteúdo desse arquivo. Assim que esse tamanho é atingido, nenhum conteúdo adicional é extraído. Padrão = 128MB. Um valor igual ou inferior a zero restaura o padrão. Esta diretiva existe para impedir que um arquivo pequeno consuma memória em excesso ao ser decodificado. Assim como o limite de tamanho de entrada, ele é reduzido automaticamente quando o PHP dispõe de pouca memória."
+  pt-PT: "Tamanho combinado máximo que todo o conteúdo extraído de um único arquivo (como ZIP, RAR, 7Z, CAB, ISO, LHA, PHAR ou AR), documento PDF ou ficheiro composto OLE (como um documento antigo do Microsoft Office) pode atingir após a descompactação ou descodificação quando o phpMussel analisa o conteúdo desse ficheiro. Assim que este tamanho é atingido, qualquer conteúdo adicional não é extraído. Padrão = 128MB. Um valor igual ou inferior a zero restaura o padrão. Esta diretiva existe para impedir que um ficheiro pequeno consuma memória em excesso quando descodificado. Tal como o limite de tamanho das entradas, este é reduzido automaticamente quando o PHP tem pouca memória disponível."
  files_max_files_in_archives:
-  pt-BR: "Número máximo de arquivos a serem analisados dentro dos arquivos antes de abortar o escaneamento. Padrão = 0 (nenhum máximo)."
-  pt-PT: "Número máximo de ficheiros a serem analisados dentro dos ficheiros antes de abortar o escaneamento. Padrão = 0 (nenhum máximo)."
+  pt-BR: "Número máximo de arquivos a analisar dentro de arquivos compactados antes de abortar a análise. Padrão = 0 (sem máximo)."
+  pt-PT: "Número máximo de ficheiros a analisar dentro de arquivos antes de abortar a análise. Padrão = 0 (sem máximo)."
  files_max_recursion:
-  pt-BR: "Máxima recursão profundidade limite por compactados arquivos. Padrão = 3."
-  pt-PT: "Máxima recursão profundidade limite por compactados ficheiros. Padrão = 3."
+  pt-BR: "Profundidade máxima de recursão para arquivos compactados. Padrão = 3."
+  pt-PT: "Profundidade máxima de recursão para arquivos. Padrão = 3."
  files_only_allow_images:
-  pt-BR: "Quando definido como true, todos os arquivos encontrados pelo scanner que não são imagens serão sinalizados imediatamente, sem serem analisados. Isso pode ajudar a reduzir o tempo necessário para concluir uma análise em alguns casos. Defina como false por padrão."
-  pt-PT: "Quando definido como true, todos os ficheiros encontrados pelo scanner que não são imagens serão sinalizados imediatamente, sem serem analisados. Isso pode ajudar a reduzir o tempo necessário para concluir uma análise em alguns casos. Defina como false por padrão."
+  pt-BR: "Quando definido como true, todos os arquivos encontrados pelo scanner que não sejam imagens serão sinalizados imediatamente, sem serem analisados. Isso pode ajudar a reduzir o tempo necessário para concluir uma análise em alguns casos. Definido como false por padrão."
+  pt-PT: "Quando definido como true, todos os ficheiros encontrados pelo scanner que não sejam imagens serão marcados imediatamente, sem serem analisados. Isto pode ajudar a reduzir o tempo necessário para concluir uma análise em alguns casos. Definido como false por padrão."
  files_scannable_threshold:
-  pt-BR: "Opcional limitação para o comprimento dos dados brutos para que phpMussel é permitido a ler e analisar (em caso de existirem quaisquer notável problemas de desempenho enquanto analisando). Padrão = 32MB. Zero ou nulo valor desativa o limitação. Em geral, esse valor não deve ser menor que o tamanho médio dos carregamentos que você quer e espera para receber no seu servidor ou website, não deve ser mais que o filesize_limit diretivo, e não deve ser menor que aproximadamente um quinto do total permissível memória alocação concedido para PHP através do "php.ini" configuração arquivo. Esta diretiva existe para tentar impedir phpMussel de usando demais memória (que seria impedir-lo de ser capaz de analisando arquivos acima de um certo tamanho com sucesso)."
-  pt-PT: "Opcional limitação para o comprimento dos dados brutos para que phpMussel é permitido a ler e analisar (em caso de existirem quaisquer notável problemas de desempenho enquanto analisa). Padrão = 32MB. Zero ou nulo valor desativa o limitação. Em geral, esse valor não deve ser menor que o tamanho médio dos carregamentos que quer e espera para receber no seu servidor ou website, não deve ser mais que o filesize_limit directivo, e não deve ser menor que aproximadamente um quinto do total permissível memória alocação concedido para PHP através do "php.ini" configuração ficheiro. Esta directiva existe para tentar impedir phpMussel de usar demasiada memória (que seria impedir-lo de ser capaz de analisar ficheiros acima de um certo tamanho com sucesso)."
+  pt-BR: "Limite para o comprimento de dados brutos que o phpMussel tem permissão para ler e analisar (caso existam problemas notáveis de desempenho durante a análise). Padrão = 32MB. Zero ou nulo desativa o limite. Em geral, esse valor não deve ser menor que o tamanho médio dos arquivos carregados que você quer e espera receber no seu servidor ou site, não deve ser superior à diretiva filesize_limit e não deve ser superior a aproximadamente um quinto da memória total permitida ao PHP pelo arquivo de configuração \"php.ini\". Esta diretiva existe para tentar impedir que o phpMussel use memória em excesso (o que o impediria de analisar com sucesso arquivos acima de um certo tamanho)."
+  pt-PT: "Limite para o comprimento de dados brutos que o phpMussel tem permissão para ler e analisar (caso existam problemas notáveis de desempenho durante a análise). Padrão = 32MB. Zero ou nulo desativa o limite. Em geral, este valor não deve ser menor que o tamanho médio dos ficheiros carregados que quer e espera receber no seu servidor ou site, não deve ser superior à diretiva filesize_limit e não deve ser superior a aproximadamente um quinto da memória total permitida ao PHP pelo ficheiro de configuração \"php.ini\". Esta diretiva existe para tentar impedir que o phpMussel use memória em excesso (o que o impediria de analisar com sucesso ficheiros acima de um certo tamanho)."
  frontend: "Configuração para o front-end."
  frontend_custom_footer:
-  pt-BR: "Inserido como HTML no final de todas as páginas do front-end. Isso pode ser útil caso você queira incluir um aviso legal, link de contato, informações comerciais ou algo semelhante em todas essas páginas."
-  pt-PT: "Inserido como HTML no final de todas as páginas do front-end. Isto pode ser útil caso queira incluir um aviso legal, ligação de contacto, informações comerciais ou algo semelhante em todas estas páginas."
+  pt-BR: "Inserido como HTML na parte inferior de todas as páginas do front-end. Isso pode ser útil se você quiser incluir um aviso legal, link de contato, informações comerciais ou algo semelhante em todas essas páginas."
+  pt-PT: "Inserido como HTML na parte inferior de todas as páginas do front-end. Isto pode ser útil se quiser incluir um aviso legal, ligação de contacto, informações comerciais ou algo semelhante em todas estas páginas."
  frontend_custom_header:
-  pt-BR: "Inserido como HTML no início de todas as páginas do front-end. Isso pode ser útil caso você queira incluir um logotipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas essas páginas."
-  pt-PT: "Inserido como HTML no início de todas as páginas do front-end. Isto pode ser útil caso queira incluir um logótipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas estas páginas."
+  pt-BR: "Inserido como HTML no início de todas as páginas do front-end. Isso pode ser útil se você quiser incluir um logotipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas essas páginas."
+  pt-PT: "Inserido como HTML no início de todas as páginas do front-end. Isto pode ser útil se quiser incluir um logótipo do site, cabeçalho personalizado, scripts ou algo semelhante em todas estas páginas."
  frontend_default_algo: "Define qual algoritmo usar para todas as futuras senhas e sessões."
  frontend_frontend_log:
-  pt-BR: "Um arquivo para registrar tentativas de login no front-end. Especifique o nome de um arquivo, ou deixe em branco para desativar."
-  pt-PT: "Um ficheiro para registar tentativas de início de sessão no front-end. Especifique o nome de um ficheiro, ou deixe em branco para desativar."
+  pt-BR: "Um arquivo para registrar tentativas de login no front-end. Especifique um nome de arquivo ou deixe em branco para desativar."
+  pt-PT: "Um ficheiro para registar tentativas de início de sessão no front-end. Especifique um nome de ficheiro ou deixe em branco para desativar."
  frontend_magnification: "Ampliação da fonte. Padrão = 1."
  frontend_max_login_attempts: "Número máximo de tentativas de login no front-end. Padrão = 5."
- frontend_numbers: "Como você prefere que os números sejam exibidos? Selecione o exemplo que parece mais correto para você."
+ frontend_numbers: "Como você prefere que os números sejam exibidos? Selecione o exemplo que lhe parecer mais correto."
  frontend_theme:
-  pt-BR: "O tema a ser usado no front-end."
+  pt-BR: "O tema a usar no front-end."
   pt-PT: "O tema a utilizar no front-end."
  frontend_theme_mode:
-  pt-BR: "O modo para o tema a ser usado no front-end."
-  pt-PT: "O modo para o tema a utilizar no front-end."
+  pt-BR: "O modo do tema a usar no front-end."
+  pt-PT: "O modo do tema a utilizar no front-end."
  legal: "Configuração para requisitos legais."
- legal_privacy_policy: "O endereço de uma política de privacidade relevante a ser exibida no rodapé de qualquer página gerada. Especifique um URL, ou deixe em branco para desativar."
+ legal_privacy_policy: "O endereço de uma política de privacidade relevante a exibir no rodapé de qualquer página gerada. Especifique um URL ou deixe em branco para desativar."
  legal_pseudonymise_ip_addresses:
-  pt-BR: "Pseudonimizar endereços IP ao gravar os arquivos de log? True = Sim [Padrão]; False = Não."
-  pt-PT: "Pseudonimiza endereços IP ao escrever os ficheiros de log? True = Sim [Predefinido]; False = Não."
+  pt-BR: "Pseudonimizar endereços IP ao registrar os arquivos de log? True = Sim [Padrão]; False = Não."
+  pt-PT: "Pseudonimizar endereços IP ao registar os ficheiros de log? True = Sim [Padrão]; False = Não."
  quarantine: "Configuração para a quarentena."
  quarantine_quarantine_key:
-  pt-BR: "O phpMussel pode colocar em quarentena os carregamentos de arquivos bloqueados, se isso é algo que você quer que ele faça. Casuais usuários de phpMussel de que simplesmente desejam proteger seus sites ou hospedagem sem ter qualquer interesse em profundamente analisando qualquer marcados tentados arquivos carregamentos deve deixar esta funcionalidade desativada, mas qualquer usuário interessado em mais profundamente analisando marcados tentados arquivos carregamentos para pesquisa de malware ou de semelhante tais coisas deve ativada essa funcionalidade. Quarentena de marcados tentados arquivos carregamentos às vezes pode também ajudar em depuração de falso-positivos, se isso é algo que ocorre com frequência para você. Por desativar a funcionalidade de quarentena, simplesmente deixar a diretiva <code>quarantine_key</code> vazio, ou apagar o conteúdo do diretivo, se ele não está já vazio. Por ativar a funcionalidade de quarentena, introduzir algum valor no diretiva. O <code>quarantine_key</code> é um importante segurança característica do quarentena funcionalidade necessária como um meio de prevenir a funcionalidade de quarentena de ser explorada por potenciais atacantes e como meio de evitar qualquer potencial execução de dados armazenados dentro da quarentena. O <code>quarantine_key</code> devem ser tratados da mesma maneira como suas senhas: O mais longo o mais melhor, e guardá-lo com força. Por melhor efeito, usar em conjunto com <code>delete_on_sight</code>."
-  pt-PT: "O phpMussel pode colocar em quarentena os carregamentos de ficheiros bloqueados, se isso é algo que quer que ele faça. Casuais utilizadores de phpMussel de que simplesmente desejam proteger seus sites ou hospedagem sem ter qualquer interesse em profundamente analisando qualquer marcados tentados ficheiros carregamentos deve deixar esta funcionalidade desativada, mas qualquer utilizador interessado em mais profundamente analisando marcados tentados ficheiros carregamentos para pesquisa de malware ou de semelhante tais coisas deve ativada essa funcionalidade. Quarentena de marcados tentados ficheiros carregamentos às vezes pode também ajudar em depuração de falso-positivos, se isso é algo que ocorre com frequência para você. Por desativar a funcionalidade de quarentena, simplesmente deixar a directiva <code>quarantine_key</code> vazio, ou apagar o conteúdo do directivo, se ele não está já vazio. Por ativar a funcionalidade de quarentena, introduzir algum valor no directiva. O <code>quarantine_key</code> é um importante segurança característica do quarentena funcionalidade necessária como um meio de prevenir a funcionalidade de quarentena de ser explorada por potenciais atacantes e como meio de evitar qualquer potencial execução de dados armazenados dentro da quarentena. O <code>quarantine_key</code> devem ser tratados da mesma maneira como as suas senhas: O mais longo o mais melhor, e guardá-lo com força. Por melhor efeito, usar em conjunto com <code>delete_on_sight</code>."
+  pt-BR: "O phpMussel pode colocar em quarentena os carregamentos de arquivos bloqueados, se for algo que você queira que ele faça. Usuários casuais do phpMussel que simplesmente desejam proteger seus sites ou ambiente de hospedagem, sem interesse em analisar profundamente carregamentos de arquivos sinalizados, devem deixar esta funcionalidade desativada; já os usuários interessados em analisar mais profundamente carregamentos de arquivos sinalizados para pesquisa de malware ou fins semelhantes devem ativar esta funcionalidade. Colocar em quarentena carregamentos de arquivos sinalizados às vezes também pode ajudar a depurar falsos positivos, se isso ocorrer com frequência para você. Para desativar a funcionalidade de quarentena, basta deixar a diretiva <code>quarantine_key</code> vazia ou apagar o conteúdo dessa diretiva, se ainda não estiver vazia. Para ativar a funcionalidade de quarentena, insira algum valor na diretiva. A <code>quarantine_key</code> é uma característica de segurança importante da funcionalidade de quarentena, necessária como meio de impedir que a funcionalidade de quarentena seja explorada por potenciais atacantes e como meio de evitar qualquer execução potencial de dados armazenados dentro da quarentena. A <code>quarantine_key</code> deve ser tratada da mesma maneira que suas senhas: quanto mais longa, melhor, e guarde-a com força. Para melhor efeito, use em conjunto com <code>delete_on_sight</code>."
+  pt-PT: "O phpMussel pode colocar em quarentena os carregamentos de ficheiros bloqueados, se for algo que queira que ele faça. Utilizadores casuais do phpMussel que simplesmente desejam proteger os seus sites ou ambiente de alojamento, sem interesse em analisar profundamente carregamentos de ficheiros sinalizados, devem deixar esta funcionalidade desativada; já os utilizadores interessados em analisar mais profundamente carregamentos de ficheiros sinalizados para investigação de malware ou fins semelhantes devem ativar esta funcionalidade. Colocar em quarentena carregamentos de ficheiros sinalizados às vezes também pode ajudar a depurar falsos positivos, se isso ocorrer com frequência consigo. Para desativar a funcionalidade de quarentena, basta deixar a diretiva <code>quarantine_key</code> vazia ou apagar o conteúdo dessa diretiva, se ainda não estiver vazia. Para ativar a funcionalidade de quarentena, introduza algum valor na diretiva. A <code>quarantine_key</code> é uma característica de segurança importante da funcionalidade de quarentena, necessária como meio de impedir que a funcionalidade de quarentena seja explorada por potenciais atacantes e como meio de evitar qualquer execução potencial de dados armazenados dentro da quarentena. A <code>quarantine_key</code> deve ser tratada da mesma maneira que as suas palavras-passe: quanto mais longa, melhor, e guarde-a com cuidado. Para melhor efeito, use em conjunto com <code>delete_on_sight</code>."
  quarantine_quarantine_max_files:
-  pt-BR: "O número máximo de arquivos que podem existir na quarentena. Quando novos arquivos são adicionados à quarentena, se esse número for excedido, os arquivos antigos serão excluídos até que o restante não exceda mais esse número. Padrão = 100."
-  pt-PT: "O número máximo de ficheiros que podem existir na quarentena. Quando novos ficheiros são adicionados à quarentena, se esse número for excedido, os ficheiros antigos serão excluídos até que o restante não exceda mais esse número. Padrão = 100."
+  pt-BR: "O número máximo de arquivos que podem existir na quarentena. Quando novos arquivos são adicionados à quarentena, se esse número for excedido, os arquivos mais antigos serão excluídos até que o restante não exceda mais esse número. Padrão = 100."
+  pt-PT: "O número máximo de ficheiros que podem existir na quarentena. Quando novos ficheiros são adicionados à quarentena, se esse número for excedido, os ficheiros mais antigos serão eliminados até que o restante não exceda mais esse número. Padrão = 100."
  quarantine_quarantine_max_filesize:
-  pt-BR: "O máximo permitido tamanho do arquivos serem colocados em quarentena. Arquivos maiores que este valor NÃO serão colocados em quarentena. Esta diretiva é importante como um meio de torná-lo mais difícil por qualquer potenciais atacante para inundar sua quarentena com indesejados dados potencialmente causando excesso uso de dados no seu hospedagem serviço. Padrão = 2MB."
-  pt-PT: "O máximo permitido tamanho do ficheiros serem colocados em quarentena. Ficheiros maiores que este valor NÃO serão colocados em quarentena. Esta directiva é importante como um meio de torná-lo mais difícil por qualquer potenciais atacante para inundar sua quarentena com indesejados dados potencialmente causando excesso uso de dados no seu hospedagem serviço. Padrão = 2MB."
+  pt-BR: "O tamanho máximo permitido para arquivos colocados em quarentena. Arquivos maiores que este valor NÃO serão colocados em quarentena. Esta diretiva é importante como meio de tornar mais difícil para qualquer potencial atacante inundar sua quarentena com dados indesejados, causando potencialmente uso excessivo de dados no seu serviço de hospedagem. Padrão = 2MB."
+  pt-PT: "O tamanho máximo permitido para ficheiros colocados em quarentena. Ficheiros maiores que este valor NÃO serão colocados em quarentena. Esta diretiva é importante como meio de tornar mais difícil para qualquer potencial atacante inundar a sua quarentena com dados indesejados, causando potencialmente uso excessivo de dados no seu serviço de alojamento. Padrão = 2MB."
  quarantine_quarantine_max_usage:
-  pt-BR: "O uso máximo de memória permitido através do quarentena. Se o total de memória utilizada pelo quarentena atingir este valor, os mais antigos arquivos em quarentena serão apagados até que a total memória utilizada já não atinge este valor. Esta diretiva é importante como um meio de torná-lo mais difícil por qualquer potenciais atacante para inundar sua quarentena com indesejados dados potencialmente causando excesso uso de dados no seu hospedagem serviço. Padrão = 64MB."
-  pt-PT: "O uso máximo de memória permitido através do quarentena. Se o total de memória utilizada pelo quarentena atingir este valor, os mais antigos ficheiros em quarentena serão apagados até que a total memória utilizada já não atinge este valor. Esta directiva é importante como um meio de torná-lo mais difícil por qualquer potenciais atacante para inundar sua quarentena com indesejados dados potencialmente causando excesso uso de dados no seu hospedagem serviço. Padrão = 64MB."
+  pt-BR: "O uso máximo de memória permitido para a quarentena. Se o total de memória utilizada pela quarentena atingir este valor, os arquivos em quarentena mais antigos serão excluídos até que o total de memória utilizada não atinja mais este valor. Esta diretiva é importante como meio de tornar mais difícil para qualquer potencial atacante inundar sua quarentena com dados indesejados, causando potencialmente uso excessivo de dados no seu serviço de hospedagem. Padrão = 64MB."
+  pt-PT: "O uso máximo de memória permitido para a quarentena. Se o total de memória utilizada pela quarentena atingir este valor, os ficheiros em quarentena mais antigos serão eliminados até que o total de memória utilizada não atinja mais este valor. Esta diretiva é importante como meio de tornar mais difícil para qualquer potencial atacante inundar a sua quarentena com dados indesejados, causando potencialmente uso excessivo de dados no seu serviço de alojamento. Padrão = 64MB."
  signatures:
-  pt-BR: "Configuração para assinaturas, arquivos de assinaturas, etc."
-  pt-PT: "Configuração para assinaturas, ficheiros de assinaturas, etc."
+  pt-BR: "Configuração para assinaturas, arquivos de assinatura, etc."
+  pt-PT: "Configuração para assinaturas, ficheiros de assinatura, etc."
  signatures_active:
-  pt-BR: "Uma lista dos arquivos de assinaturas ativos, delimitados por vírgulas. Nota: Arquivos de assinatura devem ser instalados primeiro, antes de você poder ativá-los. Para que os arquivos de teste funcionem corretamente, os arquivos de assinatura devem ser instalados e ativados."
-  pt-PT: "Uma lista dos ficheiros de assinaturas ativos, delimitados por vírgulas. Nota: Ficheiros de assinatura devem ser instalados primeiro, antes de você poder ativá-los. Para que os ficheiros de teste funcionem corretamente, os ficheiros de assinatura devem ser instalados e ativados."
+  pt-BR: "Uma lista dos arquivos de assinatura ativos, delimitados por vírgulas. Nota: os arquivos de assinatura devem ser instalados antes de você poder ativá-los. Para que os arquivos de teste funcionem corretamente, os arquivos de assinatura devem estar instalados e ativados."
+  pt-PT: "Uma lista dos ficheiros de assinatura ativos, delimitados por vírgulas. Nota: os ficheiros de assinatura devem ser instalados antes de os poder ativar. Para que os ficheiros de teste funcionem corretamente, os ficheiros de assinatura devem estar instalados e ativados."
  signatures_detect_adware:
   pt-BR: "O phpMussel deve usar assinaturas para detectar adware? False = Não; True = Sim [Padrão]."
   pt-PT: "O phpMussel deve utilizar assinaturas para detetar adware? False = Não; True = Sim [Padrão]."
  signatures_detect_deface:
-  pt-BR: "O phpMussel deve usar assinaturas para detectar vandalismo e vândalos? False = Não; True = Sim [Padrão]."
-  pt-PT: "O phpMussel deve utilizar assinaturas para detetar vandalismo e vândalos? False = Não; True = Sim [Padrão]."
+  pt-BR: "O phpMussel deve usar assinaturas para detectar desfigurações e defacers? False = Não; True = Sim [Padrão]."
+  pt-PT: "O phpMussel deve utilizar assinaturas para detetar desfigurações e defacers? False = Não; True = Sim [Padrão]."
  signatures_detect_encryption:
   pt-BR: "O phpMussel deve detectar e bloquear arquivos criptografados? False = Não; True = Sim [Padrão]."
   pt-PT: "O phpMussel deve detetar e bloquear ficheiros criptografados? False = Não; True = Sim [Padrão]."
  signatures_detect_joke_hoax:
-  pt-BR: "O phpMussel deve usar assinaturas para detectar piada/engano malwares/vírus? False = Não; True = Sim [Padrão]."
-  pt-PT: "O phpMussel deve utilizar assinaturas para detetar piada/engano malwares/vírus? False = Não; True = Sim [Padrão]."
+  pt-BR: "O phpMussel deve usar assinaturas para detectar malware/vírus de piada/engano? False = Não; True = Sim [Padrão]."
+  pt-PT: "O phpMussel deve utilizar assinaturas para detetar malware/vírus de piada/engano? False = Não; True = Sim [Padrão]."
  signatures_detect_packer_packed:
-  pt-BR: "O phpMussel deve usar assinaturas para detectar embaladores e dados embaladas? False = Não; True = Sim [Padrão]."
-  pt-PT: "O phpMussel deve utilizar assinaturas para detetar embaladores e dados embaladas? False = Não; True = Sim [Padrão]."
+  pt-BR: "O phpMussel deve usar assinaturas para detectar embaladores e dados embalados? False = Não; True = Sim [Padrão]."
+  pt-PT: "O phpMussel deve utilizar assinaturas para detetar embaladores e dados embalados? False = Não; True = Sim [Padrão]."
  signatures_detect_pua_pup:
   pt-BR: "O phpMussel deve usar assinaturas para detectar PUAs/PUPs? False = Não; True = Sim [Padrão]."
   pt-PT: "O phpMussel deve utilizar assinaturas para detetar PUAs/PUPs? False = Não; True = Sim [Padrão]."
@@ -268,15 +268,15 @@ config:
   pt-BR: "O phpMussel deve usar assinaturas para detectar shell scripts? False = Não; True = Sim [Padrão]."
   pt-PT: "O phpMussel deve utilizar assinaturas para detetar shell scripts? False = Não; True = Sim [Padrão]."
  signatures_fail_extensions_silently:
-  pt-BR: "O phpMussel deve relatar quando extensões não estão disponíveis? Se <code>fail_extensions_silently</code> está desativado, extensões indisponíveis serão relatado durante análise, e se <code>fail_extensions_silently</code> está ativado, extensões indisponíveis serão ignoradas, com a análise relatando por estes arquivos em que não há problemas. Desativando dessa diretiva pode potencialmente aumentar a sua segurança, mas também pode levar a um aumento de falsos positivos. False = Desativado; True = Ativado [Padrão]."
-  pt-PT: "O phpMussel deve relatar quando extensões não estão disponíveis? Se <code>fail_extensions_silently</code> está desativado, extensões indisponíveis serão relatado durante análise, e se <code>fail_extensions_silently</code> está ativado, extensões indisponíveis serão ignoradas, com a análise relatando por estes ficheiros em que não há problemas. Desativando dessa directiva pode potencialmente aumentar a sua segurança, mas também pode levar a um aumento de falsos positivos. False = Desativado; True = Ativado [Padrão]."
+  pt-BR: "O phpMussel deve relatar quando extensões estiverem ausentes? Se <code>fail_extensions_silently</code> estiver desativado, extensões ausentes serão relatadas durante a análise e, se <code>fail_extensions_silently</code> estiver ativado, extensões ausentes serão ignoradas e a análise relatará que não há problemas nesses arquivos. Desativar esta diretiva pode aumentar a sua segurança, mas também pode levar a um aumento de falsos positivos. False = Desativado; True = Ativado [Padrão]."
+  pt-PT: "O phpMussel deve relatar quando faltarem extensões? Se <code>fail_extensions_silently</code> estiver desativado, as extensões em falta serão relatadas durante a análise e, se <code>fail_extensions_silently</code> estiver ativado, as extensões em falta serão ignoradas e a análise relatará que não há problemas nesses ficheiros. Desativar esta diretiva pode aumentar a sua segurança, mas também pode levar a um aumento de falsos positivos. False = Desativado; True = Ativado [Padrão]."
  signatures_fail_silently:
-  pt-BR: "O phpMussel deve relatar quando os assinaturas arquivos estão perdido ou corrompido? Se <code>fail_silently</code> está desativado, perdidos e corrompidos arquivos serão relatado durante análise, e se <code>fail_silently</code> está ativado, perdidos e corrompidos arquivos serão ignoradas, com a análise relatando por estes arquivos em que não há problemas. Isso geralmente deve ser deixado sozinho a menos que você está experimentando PHP falhas ou semelhantes problemas. False = Desativado; True = Ativado [Padrão]."
-  pt-PT: "O phpMussel deve relatar quando os assinaturas ficheiros estão perdido ou corrompido? Se <code>fail_silently</code> está desativado, perdidos e corrompidos ficheiros serão relatado durante análise, e se <code>fail_silently</code> está ativado, perdidos e corrompidos ficheiros serão ignoradas, com a análise relatando por estes ficheiros em que não há problemas. Isso geralmente deve ser deixado sozinho a menos que você está experimentando PHP falhas ou semelhantes problemas. False = Desativado; True = Ativado [Padrão]."
+  pt-BR: "O phpMussel deve relatar quando arquivos de assinatura estiverem ausentes ou corrompidos? Se <code>fail_silently</code> estiver desativado, arquivos ausentes e corrompidos serão relatados durante a análise e, se <code>fail_silently</code> estiver ativado, arquivos ausentes e corrompidos serão ignorados e a análise relatará que não há problemas nesses arquivos. Isso geralmente deve ser deixado como está, a menos que você esteja enfrentando falhas ou problemas semelhantes. False = Desativado; True = Ativado [Padrão]."
+  pt-PT: "O phpMussel deve relatar quando faltarem ficheiros de assinatura ou estes estiverem corrompidos? Se <code>fail_silently</code> estiver desativado, os ficheiros em falta e corrompidos serão relatados durante a análise e, se <code>fail_silently</code> estiver ativado, os ficheiros em falta e corrompidos serão ignorados e a análise relatará que não há problemas nesses ficheiros. Isto deve geralmente ser deixado como está, a menos que esteja a enfrentar falhas ou problemas semelhantes. False = Desativado; True = Ativado [Padrão]."
  signatures_heuristic_threshold:
-  pt-BR: "Existem assinaturas específicas de phpMussel para identificando suspeitas e qualidades potencialmente maliciosos dos arquivos que estão sendo carregados sem por si só identificando aqueles arquivos que estão sendo carregados especificamente como sendo maliciosos. Este "threshold" (limiar) valor instrui phpMussel o que o total máximo peso de suspeitas e qualidades potencialmente maliciosos dos arquivos que estão sendo carregados que é permitida é antes que esses arquivos devem ser sinalizada como maliciosos. A definição de peso neste contexto é o número total de suspeitas e qualidades potencialmente maliciosos identificado. Por padrão, este valor será definido como 3. Um menor valor geralmente resultará numa maior ocorrência de falsos positivos mas um maior número de arquivos maliciosos sendo sinalizado, enquanto um maior valor geralmente resultará numa menor ocorrência de falsos positivos mas um menor número de arquivos maliciosos sendo sinalizado. É geralmente melhor a deixar esse valor em seu padrão a menos que você está enfrentando problemas relacionados a ela."
-  pt-PT: "Existem assinaturas específicas de phpMussel para identificar suspeitas e qualidades potencialmente maliciosos dos ficheiros que estão a ser carregados sem por si só identificar aqueles ficheiros que estão a ser carregados especificamente como a ser maliciosos. Este "threshold" (limiar) valor instrui phpMussel o que o total máximo peso de suspeitas e qualidades potencialmente maliciosos dos ficheiros que estão a ser carregados que é permitida é antes que esses ficheiros devem ser sinalizada como maliciosos. A definição de peso neste contexto é o número total de suspeitas e qualidades potencialmente maliciosas identificadas. Por padrão, este valor será definido como 3. Um menor valor geralmente resultará numa maior ocorrência de falsos positivos mas um maior número de ficheiros maliciosos a serem sinalizado, enquanto um valor mais elevado resultará geralmente numa menor ocorrência de falsos positivos mas um menor número de ficheiros maliciosos a serem sinalizados. É geralmente melhor a deixar este valor no seu padrão a menos que esteja a enfrentar problemas relacionados com ela."
- supplementary_cache_options: "Opções de cache suplementares. Nota: Alterar esses valores pode, potencialmente, desconectar você."
+  pt-BR: "Algumas assinaturas do phpMussel destinam-se a identificar indicadores suspeitos e potencialmente maliciosos em arquivos, sem por si só identificarem esses arquivos como maliciosos. Este valor de \"threshold\" (limiar) informa ao phpMussel o peso máximo permitido antes de sinalizar esses arquivos como maliciosos. A definição de peso neste contexto é o número total de indicadores suspeitos e potencialmente maliciosos identificados. Por padrão, este valor será definido como 3. Um valor mais baixo geralmente resultará em uma maior ocorrência de falsos positivos, mas em um maior número de arquivos maliciosos sinalizados, enquanto um valor mais alto geralmente resultará em uma menor ocorrência de falsos positivos, mas em um menor número de arquivos maliciosos sinalizados. Geralmente é melhor deixar este valor no padrão, a menos que você esteja enfrentando problemas relacionados a ele."
+  pt-PT: "Algumas assinaturas do phpMussel destinam-se a identificar indicadores suspeitos e potencialmente maliciosos em ficheiros, sem por si só identificarem esses ficheiros como maliciosos. Este valor de \"threshold\" (limiar) informa o phpMussel do peso máximo permitido antes de sinalizar esses ficheiros como maliciosos. A definição de peso neste contexto é o número total de indicadores suspeitos e potencialmente maliciosos identificados. Por padrão, este valor será definido como 3. Um valor mais baixo resultará geralmente numa maior ocorrência de falsos positivos, mas num maior número de ficheiros maliciosos sinalizados, enquanto um valor mais alto resultará geralmente numa menor ocorrência de falsos positivos, mas num menor número de ficheiros maliciosos sinalizados. Geralmente é melhor deixar este valor no padrão, a menos que esteja a enfrentar problemas relacionados com ele."
+ supplementary_cache_options: "Opções de cache suplementares. Nota: alterar estes valores pode potencialmente terminar a sua sessão."
  supplementary_cache_options_enable_apcu: "Especifica se deve tentar usar o APCu para armazenamento em cache. Padrão = True."
  supplementary_cache_options_enable_memcached: "Especifica se deve tentar usar o Memcached para armazenamento em cache. Padrão = False."
  supplementary_cache_options_enable_pdo: "Especifica se deve tentar usar o PDO para armazenamento em cache. Padrão = False."
@@ -289,48 +289,48 @@ config:
   pt-BR: "O nome de usuário do PDO."
   pt-PT: "O nome de utilizador do PDO."
  supplementary_cache_options_prefix:
-  pt-BR: "O valor especificado aqui será adicionado ao começo das chaves para todas as entradas de cache. Padrão = \"phpMussel_\". Quando existem várias instalações no mesmo servidor, isso pode ser útil para manter seus caches separados uns dos outros."
-  pt-PT: "O valor especificado aqui será adicionado ao começo das chaves para todas as entradas de cache. Predefinição = \"phpMussel_\". Quando existem várias instalações no mesmo servidor, isto pode ser útil para manter os seus caches separados uns dos outros."
+  pt-BR: "O valor especificado aqui será adicionado ao início das chaves de todas as entradas de cache. Padrão = \"phpMussel_\". Quando existem várias instalações no mesmo servidor, isso pode ser útil para manter os caches separados uns dos outros."
+  pt-PT: "O valor especificado aqui será adicionado ao início das chaves de todas as entradas de cache. Padrão = \"phpMussel_\". Quando existem várias instalações no mesmo servidor, isto pode ser útil para manter as caches separadas umas das outras."
  supplementary_cache_options_redis_database_number:
-  pt-BR: "Número do banco de dados Redis. Padrão = 0. Nota: Não é possível usar valores diferentes de 0 com Redis Cluster."
-  pt-PT: "Número da base de dados Redis. Predefinição = 0. Nota: Não é possível utilizar valores diferentes de 0 com o Redis Cluster."
+  pt-BR: "Número do banco de dados Redis. Padrão = 0. Nota: não é possível usar valores diferentes de 0 com o Redis Cluster."
+  pt-PT: "Número da base de dados Redis. Padrão = 0. Nota: não é possível utilizar valores diferentes de 0 com o Redis Cluster."
  supplementary_cache_options_redis_host: "Valor do host do Redis. Padrão = localhost."
  supplementary_cache_options_redis_port: "Valor da porta do Redis. Padrão = \"6379\"."
  supplementary_cache_options_redis_timeout: "Valor de tempo limite do Redis. Padrão = \"2.5\"."
  urlscanner: "Configuração para o analisador de URL."
- urlscanner_cache_time: "Quanto tempo (em segundos) devem os resultados da API ser armazenados em cache? Padrão é 3600 segundos (1 hora)."
- urlscanner_google_api_key: "Permite o uso do Google Safe Browsing API quando a API chave necessária está definida."
+ urlscanner_cache_time: "Por quanto tempo (em segundos) os resultados da API devem ser armazenados em cache? O padrão é 3600 segundos (1 hora)."
+ urlscanner_google_api_key: "Permite o uso da API Google Safe Browsing quando a chave de API necessária está definida."
  urlscanner_maximum_api_lookups:
-  pt-BR: "Número máximo admissível de API solicitações para executar por cada iteração de análise. Porque cada API solicitação adicional irá acrescentar ao tempo total necessário para completar cada iteração de análise, você pode querer estipular uma limitação a fim de acelerar o processo de análise. Quando definido para 0, nenhuma número máximo admissível será aplicada. Definido para 10 por padrão."
-  pt-PT: "Número máximo admissível de API pedidos a executar por cada iteração de análise. Porque cada API pedido adicional irá acrescentar ao tempo total necessário para completar cada iteração de análise, pode querer estipular uma limitação de forma a acelerar o processo de análise. Quando definido para 0, não será aplicado nenhum número máximo admissível. Definido para 10 por predefinição."
+  pt-BR: "Número máximo permitido de consultas à API a realizar por cada iteração de análise. Como cada consulta adicional à API aumenta o tempo total necessário para concluir cada iteração de análise, você pode querer definir um limite para acelerar o processo geral de análise. Quando definido como 0, nenhum número máximo permitido será aplicado. Definido como 10 por padrão."
+  pt-PT: "Número máximo permitido de consultas à API a realizar por cada iteração de análise. Como cada consulta adicional à API acrescenta ao tempo total necessário para concluir cada iteração de análise, pode querer definir um limite para acelerar o processo global de análise. Quando definido como 0, não será aplicado nenhum número máximo permitido. Definido como 10 por padrão."
  urlscanner_maximum_api_lookups_response:
-  pt-BR: "Que fazer se o número máximo admissível de API solicitações está ultrapassado? False = Fazer nada (continuar o processamento) [Padrão]; True = Marcar/bloquear o arquivo."
-  pt-PT: "Que fazer se o número máximo admissível de API pedidos está ultrapassado? False = Fazer nada (continuar o processamento) [Padrão]; True = Marcar/bloquear o ficheiro."
- virustotal: "Configuração para integração do Virus Total."
+  pt-BR: "O que fazer se o número máximo permitido de consultas à API for excedido? False = Não fazer nada (continuar o processamento) [Padrão]; True = Sinalizar/bloquear o arquivo."
+  pt-PT: "O que fazer se o número máximo permitido de consultas à API for excedido? False = Não fazer nada (continuar o processamento) [Padrão]; True = Marcar/bloquear o ficheiro."
+ virustotal: "Configuração para a integração com o VirusTotal."
  virustotal_vt_public_api_key:
-  pt-BR: "Opcionalmente, phpMussel é capaz de verificar os arquivos usando o Virus Total API como uma maneira de fornecer um nível de proteção muito maior contra vírus, trojans, malware e outras ameaças. Por padrão, verificação de arquivos usando o Virus Total API está desativado. Para ativá-lo, um Virus Total API chave é necessária. Devido ao benefício significativo que isso poderia fornecer a você, é algo que eu recomendo ativar. Esteja ciente, porém, que para usar o Virus Total API, você <strong><em>DEVE</em></strong> concordar com seus Termos de Uso e você <strong><em>DEVE</em></strong> aderir a todas as orientações conforme descrito pelo da Virus Total documentação! Você NÃO tem permissão para usar este recurso de integração EXCETO SE: Você leu e concorda com os Termos de Uso da Virus Total e sua API. Você leu e você compreender, no mínimo, o preâmbulo da Virus Total Pública API documentação (tudo depois "VirusTotal Public API v2.0" mas antes "Contents")."
-  pt-PT: "Opcionalmente, phpMussel é capaz de verificar os ficheiros utilizando o Virus Total API como uma maneira de fornecer um nível de proteção muito maior contra vírus, trojans, malware e outras ameaças. Por padrão, verificação de ficheiros utilizando o Virus Total API está desativado. Para ativá-lo, um Virus Total API chave é necessária. Devido ao benefício significativo que isso poderia fornecer a você, é algo que eu recomendo ativar. Esteja ciente, porém, que para usar o Virus Total API, você <strong><em>DEVE</em></strong> concordar com seus Termos de Uso e você <strong><em>DEVE</em></strong> aderir a todas as orientações conforme descrito pelo da Virus Total documentação! Você NÃO tem permissão para usar este recurso de integração EXCETO SE: Você leu e concorda com os Termos de Uso da Virus Total e sua API. Você leu e você compreender, no mínimo, o preâmbulo da Virus Total Pública API documentação (tudo depois "VirusTotal Public API v2.0" mas antes "Contents")."
+  pt-BR: "Opcionalmente, o phpMussel pode analisar arquivos usando a API do VirusTotal como forma de fornecer um nível muito maior de proteção contra vírus, trojans, malware e outras ameaças. Por padrão, a análise de arquivos usando a API do VirusTotal está desativada. Para ativá-la, é necessária uma chave de API do VirusTotal. Devido ao benefício significativo que isso pode proporcionar a você, recomendo fortemente ativá-la. Observe, no entanto, que para usar a API do VirusTotal, você <strong><em>DEVE</em></strong> concordar com os Termos de Serviço do VirusTotal e <strong><em>DEVE</em></strong> aderir a todas as diretrizes descritas na documentação do VirusTotal! Você NÃO tem permissão para usar este recurso de integração A MENOS QUE: tenha lido e concordado com os Termos de Serviço do VirusTotal e da sua API; e tenha lido e compreendido, no mínimo, o preâmbulo da documentação da API Pública do VirusTotal (tudo o que vem depois de \"VirusTotal Public API v2.0\" e antes de \"Contents\")."
+  pt-PT: "Opcionalmente, o phpMussel é capaz de analisar ficheiros utilizando a API do VirusTotal como forma de fornecer um nível muito maior de proteção contra vírus, trojans, malware e outras ameaças. Por padrão, a análise de ficheiros utilizando a API do VirusTotal está desativada. Para a ativar, é necessária uma chave de API do VirusTotal. Devido ao benefício significativo que isto lhe pode proporcionar, recomendo vivamente ativá-la. Tenha em atenção, no entanto, que para utilizar a API do VirusTotal, você <strong><em>DEVE</em></strong> concordar com os Termos de Serviço do VirusTotal e <strong><em>DEVE</em></strong> aderir a todas as diretrizes descritas na documentação do VirusTotal! Você NÃO tem permissão para utilizar este recurso de integração EXCETO SE: tenha lido e concordado com os Termos de Serviço do VirusTotal e da respetiva API; e tenha lido e compreendido, no mínimo, o preâmbulo da documentação da API Pública do VirusTotal (tudo o que vem depois de \"VirusTotal Public API v2.0\" e antes de \"Contents\")."
  virustotal_vt_quota_rate:
-  pt-BR: "De acordo com o Virus Total API documentação, é limitada a, no máximo, 4 solicitações de qualquer natureza dentro qualquer 1 minuto período de tempo. Se você executar um honeyclient, honeypot ou qualquer outro automação que vai fornecer recursos para Virus Total e não só recuperar relatórios você tem direito a uma melhor solicitações cota. Por padrão, phpMussel vai aderir estritamente a estas limitações, mas, devido à possibilidade de essas cotas a ser aumentada, estas duas diretivas são fornecidos como um meio para que você possa instruir phpMussel sobre o limite que deve aderir para. Excepto se tenha sido instruído a fazê-lo, não é recomendado para você aumentar esses valores, mas, se você encontrou problemas relacionados com a atingir sua cota, diminuir esses valores podem <strong><em>POR VEZES</em></strong> ajudá-lo em lidar com estes problemas. Seu taxa limite é determinada como <code>vt_quota_rate</code> solicitações de qualquer natureza dentro qualquer <code>vt_quota_time</code> minuto período de tempo."
-  pt-PT: "De acordo com o Virus Total API documentação, é limitada a, no máximo, 4 pedidos de qualquer natureza dentro qualquer 1 minuto período de tempo. Se executar um honeyclient, honeypot ou qualquer outro automação que vai fornecer recursos para Virus Total e não só recuperar relatórios você tem direito a uma melhor pedidos cota. Por padrão, phpMussel vai aderir estritamente a estas limitações, mas, devido à possibilidade de essas cotas a ser aumentada, estas duas directivas são fornecidos como um meio para que você possa instruir phpMussel sobre o limite que deve aderir para. Excepto se tenha sido instruído a fazê-lo, não é recomendado para você aumentar esses valores, mas, se você encontrou problemas relacionados com a atingir sua cota, diminuir esses valores podem <strong><em>POR VEZES</em></strong> ajudá-lo em lidar com estes problemas. Seu taxa limite é determinada como <code>vt_quota_rate</code> pedidos de qualquer natureza dentro qualquer <code>vt_quota_time</code> minuto período de tempo."
+  pt-BR: "De acordo com a documentação da API do VirusTotal, ela está limitada a, no máximo, 4 solicitações de qualquer natureza em qualquer período de 1 minuto. Se você executar um honeyclient, honeypot ou qualquer outra automação que fornecerá recursos ao VirusTotal e não apenas recuperará relatórios, você tem direito a uma cota de solicitações mais alta. Por padrão, o phpMussel aderirá estritamente a essas limitações, mas, devido à possibilidade de essas cotas serem aumentadas, estas duas diretivas são fornecidas como meio para você instruir o phpMussel sobre qual limite ele deve seguir. A menos que tenha sido instruído a fazê-lo, não é recomendável aumentar esses valores, mas, se você tiver encontrado problemas relacionados a atingir sua cota, diminuir esses valores <strong><em>PODE</em></strong> às vezes ajudá-lo a lidar com esses problemas. Seu limite de taxa é determinado como <code>vt_quota_rate</code> solicitações de qualquer natureza em qualquer período de <code>vt_quota_time</code> minutos."
+  pt-PT: "De acordo com a documentação da API do VirusTotal, esta está limitada a, no máximo, 4 pedidos de qualquer natureza em qualquer período de 1 minuto. Se executar um honeyclient, honeypot ou outra automação que forneça recursos ao VirusTotal e não se limite a obter relatórios, tem direito a uma cota de pedidos mais elevada. Por padrão, o phpMussel aderirá estritamente a estas limitações, mas, dada a possibilidade de estas cotas serem aumentadas, estas duas diretivas são fornecidas como meio para instruir o phpMussel sobre o limite que deve seguir. A menos que tenha sido instruído a fazê-lo, não é recomendável aumentar estes valores, mas, se tiver encontrado problemas relacionados com atingir a sua cota, diminuir estes valores <strong><em>PODE</em></strong> por vezes ajudá-lo a lidar com esses problemas. O seu limite de taxa é determinado como <code>vt_quota_rate</code> pedidos de qualquer natureza em qualquer período de <code>vt_quota_time</code> minutos."
  virustotal_vt_quota_time: "(Ver descrição acima)."
  virustotal_vt_suspicion_level:
-  pt-BR: "Por padrão, phpMussel restringirá os arquivos que são verificado usando o Virus Total API a esses arquivos que considera "suspeito". Opcionalmente, você pode ajustar essa restrição via alterando o valor ao <code>vt_suspicion_level</code> diretiva."
-  pt-PT: "Por padrão, phpMussel restringirá os ficheiros que são verificado utilizando o Virus Total API a esses ficheiros que considera "suspeito". Opcionalmente, pode ajustar essa restrição via alterando o valor ao <code>vt_suspicion_level</code> directiva."
+  pt-BR: "Por padrão, o phpMussel restringirá os arquivos que analisa usando a API do VirusTotal àqueles que considera \"suspeitos\". Opcionalmente, você pode ajustar essa restrição alterando o valor da diretiva <code>vt_suspicion_level</code>."
+  pt-PT: "Por padrão, o phpMussel restringirá os ficheiros que analisa utilizando a API do VirusTotal àqueles que considera \"suspeitos\". Opcionalmente, pode ajustar esta restrição alterando o valor da diretiva <code>vt_suspicion_level</code>."
  virustotal_vt_weighting:
-  pt-BR: "O phpMussel deve aplicar os resultados de analisando usando o Virus Total API como detecções ou como detecção ponderação? Esta diretiva existe, porque, embora verificando um arquivo usando múltiplos mecanismos (como Virus Total faz) deve resultar em um aumento da taxa de detecção (e por conseguinte em um maior número de arquivos maliciosos detectados), isto também pode resultar em um aumento número de falsos positivos, e por conseguinte, em algumas circunstâncias, os resultados de análise pode ser melhor utilizado como uma pontuação de confiança e não como uma conclusão definitiva. Se um valor de 0 é usado, os resultados de análise usando o Virus Total API será aplicado como detecções, e por conseguinte, Se qualquer mecanismo usado pelo Virus Total marca o arquivo que está sendo analisado como sendo malicioso, phpMussel considerará o arquivo a ser malicioso. Se qualquer outro valor é usado, os resultados de análise usando o Virus Total API será aplicado como detecção ponderação, e por conseguinte, o número de mecanismos utilizados pela Virus Total que marcar o arquivo que está sendo analisado como sendo malicioso servirá como uma pontuação de confiança (ou ponderação de detecção) para se ou não o arquivo que está sendo analisado deve ser considerado malicioso por phpMussel (o valor utilizado representará o mínima pontuação de confiança ou peso requerido a fim de ser considerado malicioso). Um valor de 0 é usado por padrão."
-  pt-PT: "O phpMussel deve aplicar os resultados de analisando utilizando o Virus Total API como deteções ou como deteção ponderação? Esta directiva existe, porque, embora verificando um ficheiro utilizando múltiplos mecanismos (como Virus Total faz) deve resultar num aumento da taxa de deteção (e por conseguinte em um maior número de ficheiros maliciosos detetados), isto também pode resultar em um aumento número de falsos positivos, e por conseguinte, em algumas circunstâncias, os resultados de análise pode ser melhor utilizado como uma pontuação de confiança e não como uma conclusão definitiva. Se um valor de 0 é usado, os resultados de análise utilizando o Virus Total API será aplicado como deteções, e por conseguinte, Se qualquer mecanismo usado pelo Virus Total marca o ficheiro que está a ser analisado como sendo malicioso, phpMussel considerará o ficheiro a ser malicioso. Se qualquer outro valor é usado, os resultados de análise utilizando o Virus Total API será aplicado como deteção ponderação, e por conseguinte, o número de mecanismos utilizados pela Virus Total que marcar o ficheiro que está sendo analisado como sendo malicioso servirá como uma pontuação de confiança (ou ponderação de deteção) para se ou não o ficheiro que está sendo analisado deve ser considerado malicioso por phpMussel (o valor utilizado representará o mínima pontuação de confiança ou peso requerido a fim de ser considerado malicioso). Um valor de 0 é usado por padrão."
+  pt-BR: "O phpMussel deve aplicar os resultados da análise usando a API do VirusTotal como detecções ou como ponderação de detecções? Esta diretiva existe porque, embora analisar um arquivo usando vários mecanismos (como o VirusTotal faz) deva resultar em uma taxa de detecção maior (e, portanto, em um número maior de arquivos maliciosos detectados), também pode resultar em um número maior de falsos positivos; assim, em algumas circunstâncias, pode ser melhor usar os resultados da análise como uma pontuação de confiança e não como uma conclusão definitiva. Se for usado um valor de 0, os resultados da análise usando a API do VirusTotal serão aplicados como detecções e, portanto, se qualquer mecanismo usado pelo VirusTotal marcar o arquivo que está sendo analisado como malicioso, o phpMussel considerará o arquivo malicioso. Se for usado qualquer outro valor, os resultados da análise usando a API do VirusTotal serão aplicados como ponderação de detecções e, portanto, o número de mecanismos usados pelo VirusTotal que marcarem o arquivo que está sendo analisado como malicioso servirá como pontuação de confiança (ou ponderação de detecções) para determinar se o arquivo que está sendo analisado deve ou não ser considerado malicioso pelo phpMussel (o valor usado representará a pontuação de confiança ou o peso mínimo exigido para ser considerado malicioso). Um valor de 0 é usado por padrão."
+  pt-PT: "O phpMussel deve aplicar os resultados da análise utilizando a API do VirusTotal como deteções ou como ponderação de deteções? Esta diretiva existe porque, embora analisar um ficheiro utilizando vários mecanismos (como o VirusTotal faz) deva resultar numa taxa de deteção mais elevada (e, por conseguinte, num número maior de ficheiros maliciosos detetados), também pode resultar num número maior de falsos positivos; assim, em algumas circunstâncias, pode ser melhor utilizar os resultados da análise como uma pontuação de confiança e não como uma conclusão definitiva. Se for utilizado um valor de 0, os resultados da análise utilizando a API do VirusTotal serão aplicados como deteções e, por conseguinte, se qualquer mecanismo utilizado pelo VirusTotal marcar o ficheiro que está a ser analisado como malicioso, o phpMussel considerará o ficheiro malicioso. Se for utilizado qualquer outro valor, os resultados da análise utilizando a API do VirusTotal serão aplicados como ponderação de deteções e, por conseguinte, o número de mecanismos utilizados pelo VirusTotal que marcarem o ficheiro que está a ser analisado como malicioso servirá como pontuação de confiança (ou ponderação de deteções) para determinar se o ficheiro que está a ser analisado deve ou não ser considerado malicioso pelo phpMussel (o valor utilizado representará a pontuação de confiança ou o peso mínimo exigido para ser considerado malicioso). Um valor de 0 é usado por padrão."
 confirm:
- Action: "Você tem certeza de que deseja \"%s\"?"
+ Action: "Tem certeza de que deseja \"%s\"?"
 field:
  2FA code: "Código 2FA"
- Clear all: "Cancelar tudo"
- Confirm: "Confirme"
+ Clear all: "Limpar tudo"
+ Confirm: "Confirmar"
  Create new account: "Criar nova conta"
- Delete account: "Deletar conta"
- Delete all: "Deletar tudo"
- Delete: "Deletar"
- Download: "Descarregar"
+ Delete account: "Excluir conta"
+ Delete all: "Excluir tudo"
+ Delete: "Excluir"
+ Download: "Baixar"
  False (False): "False (Falso)"
  File: {"pt-BR": "Arquivo", "pt-PT": "Ficheiro"}
  Latest version: "Última versão"
@@ -341,14 +341,14 @@ field:
  Password: "Senha"
  Permissions: "Permissões"
  Quarantine key: "Chave de quarentena"
- Reset: "Reiniciar"
+ Reset: "Redefinir"
  Restore: "Restaurar"
  Set new password: "Definir nova senha"
  True (True): "True (Verdadeiro)"
  Unknown: "Desconhecido"
  Update signature files:
-  pt-BR: "Atualizar arquivos de assinaturas"
-  pt-PT: "Atualizar ficheiros de assinaturas"
+  pt-BR: "Atualizar arquivos de assinatura"
+  pt-PT: "Atualizar ficheiros de assinatura"
  Update: "Atualizar"
  Use system default timezone: "Usar o fuso horário padrão do sistema."
  Username:
@@ -356,25 +356,25 @@ field:
   pt-PT: "Nome de utilizador"
  Your version: {"pt-BR": "Sua versão", "pt-PT": "A sua versão"}
  log_rotation_archive:
-  pt-BR: "Primeiro arquivar e depois excluir os arquivos de log mais antigos, até que o limite deixe de ser excedido."
+  pt-BR: "Primeiro arquivar e depois excluir os arquivos de log mais antigos, até que o limite não seja mais excedido."
   pt-PT: "Primeiro arquivar e depois eliminar os ficheiros de log mais antigos, até o limite deixar de ser excedido."
  log_rotation_delete:
-  pt-BR: "Excluir os arquivos de log mais antigos, até que o limite deixe de ser excedido."
+  pt-BR: "Excluir os arquivos de log mais antigos, até que o limite não seja mais excedido."
   pt-PT: "Eliminar os ficheiros de log mais antigos, até o limite deixar de ser excedido."
  vt_suspicion_level_all:
   pt-BR: "Analisar todos os arquivos."
   pt-PT: "Analisar todos os ficheiros."
  vt_suspicion_level_executable:
-  pt-BR: "Analisar arquivos com peso heurístico, arquivos executáveis, e arquivos potencialmente contendo dados executáveis.\nExemplos de arquivos executáveis, e arquivos potencialmente contendo dados executáveis, incluem arquivos Windows PE, arquivos Linux ELF, arquivos Mach-O, arquivos DOCX, arquivos ZIP, etc."
-  pt-PT: "Analisar ficheiros com peso heurístico, ficheiros executáveis, e ficheiros potencialmente contendo dados executáveis.\nExemplos de ficheiros executáveis, e ficheiros potencialmente contendo dados executáveis, incluem ficheiros Windows PE, ficheiros Linux ELF, ficheiros Mach-O, ficheiros DOCX, ficheiros ZIP, etc."
+  pt-BR: "Analisar arquivos com peso heurístico, arquivos executáveis e arquivos que contenham potencialmente dados executáveis.\nExemplos de arquivos executáveis e de arquivos que contenham potencialmente dados executáveis incluem arquivos Windows PE, arquivos Linux ELF, arquivos Mach-O, arquivos DOCX, arquivos ZIP, etc."
+  pt-PT: "Analisar ficheiros com peso heurístico, ficheiros executáveis e ficheiros que contenham potencialmente dados executáveis.\nExemplos de ficheiros executáveis e de ficheiros que contenham potencialmente dados executáveis incluem ficheiros Windows PE, ficheiros Linux ELF, ficheiros Mach-O, ficheiros DOCX, ficheiros ZIP, etc."
  vt_suspicion_level_heuristic_only:
-  pt-BR: "Analisar apenas arquivos com peso heurístico.\nArquivos serão analisados apenas se incorrerem em algum peso heurístico. O peso heurístico pode ser incorrido por meio de assinaturas destinadas a capturar impressões digitais comuns associadas a possíveis infecções que não garantem necessariamente a infecção. A pesquisa, nesses casos, pode servir para fornecer uma segunda opinião para resultados que justificam a suspeita, mas não fornecem nenhuma certeza."
-  pt-PT: "Analisar apenas ficheiros com peso heurístico.\nFicheiros serão analisados apenas se incorrerem em algum peso heurístico. O peso heurístico pode ser incorrido por meio de assinaturas destinadas a capturar impressões digitais comuns associadas a possíveis infeções que não garantem necessariamente a infeção. A pesquisa, nesses casos, pode servir para fornecer uma segunda opinião para resultados que justificam a suspeita, mas não fornecem nenhuma certeza."
+  pt-BR: "Analisar apenas arquivos com peso heurístico.\nOs arquivos serão analisados apenas se incorrerem em algum peso heurístico. O peso heurístico pode ser atribuído por assinaturas destinadas a identificar impressões digitais comuns associadas a uma possível infecção que não garante necessariamente a infecção. Nesses casos, a consulta pode servir para fornecer uma segunda opinião sobre resultados que justificam suspeita, mas não oferecem nenhuma certeza."
+  pt-PT: "Analisar apenas ficheiros com peso heurístico.\nOs ficheiros serão analisados apenas se incorrerem em algum peso heurístico. O peso heurístico pode ser atribuído por assinaturas destinadas a identificar impressões digitais comuns associadas a uma possível infeção que não garante necessariamente a infeção. Nestes casos, a consulta pode servir para fornecer uma segunda opinião sobre resultados que justificam suspeita, mas não oferecem qualquer certeza."
 hints_logging_datetime:
- pt-BR: "Dica útil: Você pode anexar informações de data/hora aos nomes dos arquivos de log usando espaços reservados de formato de hora. Os espaços reservados para formato de hora disponíveis são exibidos em {{Links.ConfigRef.time_format}}."
- pt-PT: "Dica útil: Pode anexar informações de data/hora aos nomes dos ficheiros de log utilizando espaços reservados de formato de hora. Os espaços reservados para formato de hora disponíveis são exibidos em {{Links.ConfigRef.time_format}}."
+ pt-BR: "Dica útil: você pode anexar informações de data/hora aos nomes dos arquivos de log usando espaços reservados de formato de hora. Os espaços reservados de formato de hora disponíveis são exibidos em {{Links.ConfigRef.time_format}}."
+ pt-PT: "Dica útil: pode anexar informações de data/hora aos nomes dos ficheiros de log utilizando espaços reservados de formato de hora. Os espaços reservados de formato de hora disponíveis são exibidos em {{Links.ConfigRef.time_format}}."
 hints_pdo_dsn:
- FAQ.: "<em><a href="{{Links.phpMussel.Docs Base Path}}readme.pt.md\#user-content-HOW_TO_USE_PDO" hreflang="pt">O que é um "PDO DSN"? Como posso usar o PDO com o phpMussel?</a></em>"
+ FAQ.: "<em><a href=\"{{Links.phpMussel.Docs Base Path}}readme.pt.md\#user-content-HOW_TO_USE_PDO\" hreflang=\"pt\">O que é um \"PDO DSN\"? Como posso usar o PDO com o phpMussel?</a></em>"
 hints_time_format: |
  <strong><em>Espaço reservado – Explicação – Exemplo baseado em 2024-04-30T18:27:49+08:00.</em></strong><br />
  <code class="s">{yyyy}</code> – O ano – Por exemplo, 2024.<br />
@@ -395,25 +395,25 @@ hints_time_format: |
  <code class="s">{t:z}</code> – O fuso horário (com dois pontos) – Por exemplo, +08:00.
 hints_xlists:
  Como isso funciona.:
-  pt-BR: "Se seu sistema só permite certos tipos de arquivos sejam carregado, ou se seu sistema explicitamente nega certos tipos de arquivos, especificando esses tipos de arquivos no whitelists, blacklists, e greylists pode aumentar a velocidado em que a análise é realizada através de permitindo o script para ignorar certos tipos de arquivos. O formato é CSV (Valores Separados Por Virgula)."
-  pt-PT: "Se o seu sistema só permite certos tipos de ficheiros sejam carregado, ou se o seu sistema explicitamente nega certos tipos de ficheiros, especificando esses tipos de ficheiros no whitelists, blacklists, e greylists pode aumentar a velocidado em que a análise é realizada através de permitir o script para ignorar certos tipos de ficheiros. O formato é CSV (Valores Separados Por Virgula)."
+  pt-BR: "Se seu sistema permite apenas que certos tipos de arquivos sejam carregados, ou se seu sistema nega explicitamente certos tipos de arquivos, especificar esses tipos de arquivos nas whitelists, blacklists e greylists pode aumentar a velocidade da análise, permitindo que o script ignore certos tipos de arquivos. O formato é CSV (valores separados por vírgula)."
+  pt-PT: "Se o seu sistema só permite que certos tipos de ficheiros sejam carregados, ou se o seu sistema nega explicitamente certos tipos de ficheiros, especificar esses tipos de ficheiros nas whitelists, blacklists e greylists pode aumentar a velocidade da análise, permitindo que o script ignore certos tipos de ficheiros. O formato é CSV (valores separados por vírgula)."
  Ordem lógica de processamento.:
-  pt-BR: "Se o tipo de arquivo está na whitelist, não escanear e não bloqueia o arquivo, e não escanear o arquivo contra o blacklist ou greylist. Se o tipo de arquivo está na blacklist, não escanear o arquivo, mas bloqueá-lo de qualquer maneira, e não escanear o arquivo contra o greylist. Se o greylist está vazia ou se o greylist não está vazia e o tipo de arquivo é no greylist, escanear o arquivo como por normal e determinar se a bloqueá-lo com base nos resultados do escaneamento, mas se o greylist não está vazia e o tipo de arquivo não é no greylist, tratar o arquivo da mesma maneira como está na blacklist, portanto não verificá-lo, mas bloqueá-lo de qualquer maneira."
-  pt-PT: "Se o tipo de ficheiro está na whitelist, não escanear e não bloqueia o ficheiro, e não escanear o ficheiro contra o blacklist ou greylist. Se o tipo de ficheiro está na blacklist, não escanear o ficheiro, mas bloqueá-lo de qualquer maneira, e não escanear o ficheiro contra o greylist. Se o greylist está vazia ou se o greylist não está vazia e o tipo de ficheiro é no greylist, escanear o ficheiro como por normal e determinar se a bloqueá-lo com base nos resultados do escaneamento, mas se o greylist não está vazia e o tipo de ficheiro não é no greylist, tratar o ficheiro da mesma maneira como está na blacklist, portanto não verificá-lo, mas bloqueá-lo de qualquer maneira."
+  pt-BR: "Se o tipo de arquivo estiver na whitelist, não analise o arquivo, não o bloqueie e não o verifique em relação à blacklist ou à greylist. Se o tipo de arquivo estiver na blacklist, não analise o arquivo, mas bloqueie-o de qualquer forma, e não o verifique em relação à greylist. Se a greylist estiver vazia ou se a greylist não estiver vazia e o tipo de arquivo estiver na greylist, analise o arquivo normalmente e determine se deve bloqueá-lo com base nos resultados da análise; mas, se a greylist não estiver vazia e o tipo de arquivo não estiver na greylist, trate o arquivo como se estivesse na blacklist, ou seja, não o analise, mas bloqueie-o de qualquer forma."
+  pt-PT: "Se o tipo de ficheiro estiver na whitelist, não analise o ficheiro, não o bloqueie e não o verifique em relação à blacklist nem à greylist. Se o tipo de ficheiro estiver na blacklist, não analise o ficheiro, mas bloqueie-o de qualquer forma, e não o verifique em relação à greylist. Se a greylist estiver vazia ou se a greylist não estiver vazia e o tipo de ficheiro estiver na greylist, analise o ficheiro normalmente e determine se deve bloqueá-lo com base nos resultados da análise; mas, se a greylist não estiver vazia e o tipo de ficheiro não estiver na greylist, trate o ficheiro como se estivesse na blacklist, ou seja, não o analise, mas bloqueie-o de qualquer forma."
 Some useful links:
  pt-BR: |+
   Alguns links úteis:<br />
       <ul class="pieul">
-        <li><span class="comCat" role="region" aria-controls="menuTRP" aria-expanded="false">Ferramentas, recursos, etc para o phpMussel.</span>
+        <li><span class="comCat" role="region" aria-controls="menuTRP" aria-expanded="false">Ferramentas, recursos, etc. para o phpMussel.</span>
           <ul class="comSub" id="menuTRP">
-            <li>{{Links.phpMussel.Issues}} – Página de problemas para phpMussel (apoio, assistência, etc.).</li>
+            <li>{{Links.phpMussel.Issues}} – Página de problemas do phpMussel (suporte, assistência, etc.).</li>
             <li>{{Links.phpMussel.SigTool}} – Cria arquivos de assinatura para o phpMussel usando o banco de dados de assinaturas do ClamAV.</li>
             <li>{{Links.phpMussel.Extras}} – Vários extras.</li>
           </ul>
         </li>
-        <li><span class="comCat" role="region" aria-controls="menuTRClamAV" aria-expanded="false">Ferramentas, recursos, etc para o ClamAV.</span>
+        <li><span class="comCat" role="region" aria-controls="menuTRClamAV" aria-expanded="false">Ferramentas, recursos, etc. para o ClamAV.</span>
           <ul class="comSub" id="menuTRClamAV">
-            <li>{{Links.ClamavNet}} – Página principal para ClamAV (ClamAV® ClamAV é um mecanismo de antivírus de código aberto para detectar trojans, vírus, malware e outras ameaças maliciosas).</li>
+            <li>{{Links.ClamavNet}} – Página principal do ClamAV (o ClamAV® é um mecanismo antivírus de código aberto para detectar trojans, vírus, malware e outras ameaças maliciosas).</li>
             <li>{{Links.SecuriteInfo}} – Empresa de segurança informática que oferece assinaturas complementares para o ClamAV.</li>
             <li>{{Links.Sanesecurity}} – Empresa de segurança informática que oferece assinaturas complementares para o ClamAV.</li>
             <li>{{Links.Malware Expert}} – Oferece assinaturas complementares para o ClamAV e regras suplementares para o ModSecurity.</li>
@@ -421,22 +421,22 @@ Some useful links:
         </li>
         <li><span class="comCat" role="region" aria-controls="menuGFC" aria-expanded="false">Grupos, fóruns, comunidades, etc.</span>
           <ul class="comSub" id="menuGFC">
-            <li>{{Links.PHP.Earth.Facebook}} – PHP recursos de aprendizagem e discussão.</li>
-            <li>{{Links.MalwareTips}} – Fórum de discussão focado em malware útil.</li>
+            <li>{{Links.PHP.Earth.Facebook}} – Recursos de aprendizagem e discussão sobre PHP.</li>
+            <li>{{Links.MalwareTips}} – Fóruns de discussão úteis focados em malware.</li>
           </ul>
         </li>
-        <li><span class="comCat" role="region" aria-controls="menuOUTRS" aria-expanded="false">Outras ferramentas, recursos, serviços, etc que são úteis.</span>
+        <li><span class="comCat" role="region" aria-controls="menuOUTRS" aria-expanded="false">Outras ferramentas, recursos, serviços, etc. que são úteis.</span>
           <ul class="comSub" id="menuOUTRS">
-            <li>{{Links.PhishTank}} – Banco de dados de phishing usado pelo phpMussel URL scanner.</li>
-            <li>{{Links.VirusTotal}} – VirusTotal é um serviço gratuito para analisar arquivos e URLs suspeitos.</li>
-            <li>{{Links.Hybrid Analysis}} – Hybrid Analysis é um serviço gratuito para análise de malware fornecido pela {{Links.Payload Security}}.</li>
-            <li>{{Links.Malwarebytes}} – Especialistas em malware de computador.</li>
+            <li>{{Links.PhishTank}} – Banco de dados de phishing usado pelo analisador de URL do phpMussel.</li>
+            <li>{{Links.VirusTotal}} – O VirusTotal é um serviço gratuito para analisar arquivos e URLs suspeitos.</li>
+            <li>{{Links.Hybrid Analysis}} – O Hybrid Analysis é um serviço gratuito de análise de malware fornecido pela {{Links.Payload Security}}.</li>
+            <li>{{Links.Malwarebytes}} – Especialistas em antimalware para computadores.</li>
           </ul>
         </li>
         <li><span class="comCat" role="region" aria-controls="menuILR" aria-expanded="false">Recursos informativos e de aprendizagem.</span>
           <ul class="comSub" id="menuILR">
-            <li>{{Links.PHP.Earth.Website}} – PHP recursos de aprendizagem e discussão.</li>
-            <li>{{Links.MDN.Homepage}} – Recursos para desenvolvedores, por desenvolvedores. Um recurso fantástico para aprender sobre HTML, CSS, JavaScript, acessibilidade, e muito mais.</li>
+            <li>{{Links.PHP.Earth.Website}} – Recursos de aprendizagem e discussão sobre PHP.</li>
+            <li>{{Links.MDN.Homepage}} – Recursos para desenvolvedores, por desenvolvedores. Um recurso fantástico para aprender sobre HTML, CSS, JavaScript, acessibilidade e muito mais.</li>
             <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Mapas de Vulnerabilidade</a> – Lista as versões seguras/inseguras de vários pacotes (HHVM, PHP, phpMyAdmin, Python, etc.).</li>
             <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Mapas de Compatibilidade</a> – Lista informações de compatibilidade para vários pacotes (CIDRAM, phpMussel, etc.).</li>
           </ul>
@@ -445,16 +445,16 @@ Some useful links:
  pt-PT: |+
   Alguns links úteis:<br />
       <ul class="pieul">
-        <li><span class="comCat" role="region" aria-controls="menuTRP" aria-expanded="false">Ferramentas, recursos, etc para o phpMussel.</span>
+        <li><span class="comCat" role="region" aria-controls="menuTRP" aria-expanded="false">Ferramentas, recursos, etc. para o phpMussel.</span>
           <ul class="comSub" id="menuTRP">
-            <li>{{Links.phpMussel.Issues}} – Página de problemas para phpMussel (apoio, assistência, etc.).</li>
+            <li>{{Links.phpMussel.Issues}} – Página de problemas do phpMussel (suporte, assistência, etc.).</li>
             <li>{{Links.phpMussel.SigTool}} – Cria ficheiros de assinatura para o phpMussel utilizando a base de dados de assinaturas do ClamAV.</li>
             <li>{{Links.phpMussel.Extras}} – Vários extras.</li>
           </ul>
         </li>
-        <li><span class="comCat" role="region" aria-controls="menuTRClamAV" aria-expanded="false">Ferramentas, recursos, etc para o ClamAV.</span>
+        <li><span class="comCat" role="region" aria-controls="menuTRClamAV" aria-expanded="false">Ferramentas, recursos, etc. para o ClamAV.</span>
           <ul class="comSub" id="menuTRClamAV">
-            <li>{{Links.ClamavNet}} – Página principal para ClamAV (ClamAV® ClamAV é um motor antivírus de código aberto para detetar trojans, vírus, malware e outras ameaças maliciosas).</li>
+            <li>{{Links.ClamavNet}} – Página principal do ClamAV (o ClamAV® é um mecanismo antivírus de código aberto para detetar trojans, vírus, malware e outras ameaças maliciosas).</li>
             <li>{{Links.SecuriteInfo}} – Empresa de segurança informática que oferece assinaturas complementares para o ClamAV.</li>
             <li>{{Links.Sanesecurity}} – Empresa de segurança informática que oferece assinaturas complementares para o ClamAV.</li>
             <li>{{Links.Malware Expert}} – Oferece assinaturas complementares para o ClamAV e regras suplementares para o ModSecurity.</li>
@@ -462,22 +462,22 @@ Some useful links:
         </li>
         <li><span class="comCat" role="region" aria-controls="menuGFC" aria-expanded="false">Grupos, fóruns, comunidades, etc.</span>
           <ul class="comSub" id="menuGFC">
-            <li>{{Links.PHP.Earth.Facebook}} – PHP recursos de aprendizagem e discussão.</li>
-            <li>{{Links.MalwareTips}} – Fórum de discussão focado em malware útil.</li>
+            <li>{{Links.PHP.Earth.Facebook}} – Recursos de aprendizagem e discussão sobre PHP.</li>
+            <li>{{Links.MalwareTips}} – Fóruns de discussão úteis focados em malware.</li>
           </ul>
         </li>
-        <li><span class="comCat" role="region" aria-controls="menuOUTRS" aria-expanded="false">Outras ferramentas, recursos, serviços, etc que são úteis.</span>
+        <li><span class="comCat" role="region" aria-controls="menuOUTRS" aria-expanded="false">Outras ferramentas, recursos, serviços, etc. que são úteis.</span>
           <ul class="comSub" id="menuOUTRS">
-            <li>{{Links.PhishTank}} – Base de dados de phishing utilizada pelo phpMussel URL scanner.</li>
+            <li>{{Links.PhishTank}} – Base de dados de phishing utilizada pelo analisador de URL do phpMussel.</li>
             <li>{{Links.VirusTotal}} – O VirusTotal é um serviço gratuito para analisar ficheiros e URLs suspeitos.</li>
-            <li>{{Links.Hybrid Analysis}} – O Hybrid Analysis é um serviço gratuito para análise de malware fornecido pela {{Links.Payload Security}}.</li>
-            <li>{{Links.Malwarebytes}} – Especialistas em malware de computador.</li>
+            <li>{{Links.Hybrid Analysis}} – O Hybrid Analysis é um serviço gratuito de análise de malware fornecido pela {{Links.Payload Security}}.</li>
+            <li>{{Links.Malwarebytes}} – Especialistas em antimalware para computadores.</li>
           </ul>
         </li>
         <li><span class="comCat" role="region" aria-controls="menuILR" aria-expanded="false">Recursos informativos e de aprendizagem.</span>
           <ul class="comSub" id="menuILR">
-            <li>{{Links.PHP.Earth.Website}} – PHP recursos de aprendizagem e discussão.</li>
-            <li>{{Links.MDN.Homepage}} – Recursos para desenvolvedores, por desenvolvedores. Um recurso fantástico para aprender sobre HTML, CSS, JavaScript, acessibilidade, e muito mais.</li>
+            <li>{{Links.PHP.Earth.Website}} – Recursos de aprendizagem e discussão sobre PHP.</li>
+            <li>{{Links.MDN.Homepage}} – Recursos para programadores, por programadores. Um recurso fantástico para aprender sobre HTML, CSS, JavaScript, acessibilidade e muito mais.</li>
             <li><a href="https://maikuolan.github.io/Vulnerability-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Mapas de Vulnerabilidade</a> – Lista as versões seguras/inseguras de vários pacotes (HHVM, PHP, phpMyAdmin, Python, etc.).</li>
             <li><a href="https://maikuolan.github.io/Compatibility-Charts/" hreflang="en-AU" rel="noopener noreferrer external" target="_blank">Mapas de Compatibilidade</a> – Lista informações de compatibilidade para vários pacotes (CIDRAM, phpMussel, etc.).</li>
           </ul>
@@ -491,12 +491,12 @@ label:
   pt-BR: "Arquivo de configuração ativo:"
   pt-PT: "Ficheiro de configuração ativo:"
  Active signature files:
-  pt-BR: "Arquivos de assinaturas ativos"
-  pt-PT: "Ficheiros de assinaturas ativos"
- Branch latest stable: "Mais novo de estável de branch:"
- Client information: "Informação ao cliente:"
+  pt-BR: "Arquivos de assinatura ativos"
+  pt-PT: "Ficheiros de assinatura ativos"
+ Branch latest stable: "Ramo estável mais recente:"
+ Client information: "Informações do cliente:"
  Complete access: "Acesso completo"
- Copy to clipboard: "Copiar para área de transferência"
+ Copy to clipboard: "Copiar para a área de transferência"
  Default: "Padrão"
  Duplicate to %s: "Duplicar para %s"
  Expires: "Expirará:"
@@ -505,45 +505,45 @@ label:
  Inactive: "Inativo"
  Installed Available: "Instalado/Disponível"
  Inverted: "Invertido"
- Latest stable: "Mais novo de estável:"
- Latest unstable: "Mais novo de instável:"
+ Latest stable: "Estável mais recente:"
+ Latest unstable: "Instável mais recente:"
  Loading_: "Carregando..."
- Logged in, 2FA pending: "Conectado, 2FA pendentes."
- Logged in: "Conectado."
- Logged out: "Desconectado."
+ Logged in, 2FA pending: "Sessão iniciada, 2FA pendente."
+ Logged in: "Sessão iniciada."
+ Logged out: "Sessão terminada."
  Login: "Login"
  No log file selected:
   pt-BR: "Nenhum arquivo de log selecionado."
   pt-PT: "Nenhum ficheiro de log selecionado."
  No log files available:
-  pt-BR: "Não há arquivos de log disponíveis."
-  pt-PT: "Não existem ficheiros de log disponíveis."
+  pt-BR: "Nenhum arquivo de log disponível."
+  pt-PT: "Nenhum ficheiro de log disponível."
  Normal: "Normal"
- Objects flagged: "Objetos marcados"
- Objects scanned: "Objetos escaneados"
+ Objects flagged: "Objetos sinalizados"
+ Objects scanned: "Objetos analisados"
  Operating system used:
-  pt-BR: "Sistema operacional usada:"
+  pt-BR: "Sistema operacional utilizado:"
   pt-PT: "Sistema operativo utilizado:"
  Other: "Outros"
  PHP version used:
-  pt-BR: "Versão do PHP usada:"
+  pt-BR: "Versão do PHP utilizada:"
   pt-PT: "Versão do PHP utilizada:"
- Page request completed in %s seconds: "Solicitação de página concluída em %s segundos."
+ Page request completed in %s seconds: "Pedido de página concluído em %s segundos."
  Partial access: "Acesso parcial"
  Password strength: "Força da senha: "
- Please log in to continue: "Por favor faça o login para continuar."
- Required: "Requisitos:"
+ Please log in to continue: "Faça login para continuar."
+ Required: "Necessário:"
  SAPI used:
-  pt-BR: "SAPI usada:"
+  pt-BR: "SAPI utilizada:"
   pt-PT: "SAPI utilizada:"
- Scan events: "Eventos de escaneamento"
+ Scan events: "Eventos de análise"
  See also: "Veja também:"
  Selected log file doesn_t exist:
   pt-BR: "O arquivo de log selecionado não existe!"
   pt-PT: "O ficheiro de log selecionado não existe!"
  Size in quarantine: "Tamanho em quarentena:"
  Start date: "Data de início"
- System information: "Informação do sistema:"
+ System information: "Informações do sistema:"
  The cache is empty: "O cache está vazio."
  Upload date: "Data do carregamento:"
  Upload hash: "Hash do carregamento:"
@@ -551,7 +551,7 @@ label:
  Upload size: "Tamanho do carregamento:"
  Uploads blocked: "Carregamentos bloqueados"
  Uploads quarantined: "Carregamentos em quarentena"
- Uploads scanned: "Carregamentos escaneados"
+ Uploads scanned: "Carregamentos analisados"
  Your IP address:
   pt-BR: "Seu endereço IP:"
   pt-PT: "O seu endereço IP:"
@@ -559,7 +559,7 @@ label:
   pt-BR: "Seu agente de usuário:"
   pt-PT: "O seu agente de utilizador:"
  phpMussel version used:
-  pt-BR: "Versão do phpMussel usada:"
+  pt-BR: "Versão do phpMussel utilizada:"
   pt-PT: "Versão do phpMussel utilizada:"
  risk:
   High: "Alto"
@@ -572,19 +572,19 @@ link:
  Discussions: "Discussões"
  Documentation: "Documentação"
  Glossary: "Glossário"
- Home: "Página principal"
+ Home: "Página inicial"
  Log Out: "Sair"
  Logs: {"pt-BR": "Arquivos de log", "pt-PT": "Ficheiros de log"}
  Quarantine: "Quarentena"
  Signature Information: "Informações de assinaturas"
  Statistics: "Estatísticas"
- Text formatting: "Formatação de texto: <a href="%1$sfalse">Simples</a> – <a href="%1$strue">Chique</a>"
+ Text formatting: "Formatação de texto: <a href=\"%1$sfalse\">Simples</a> – <a href=\"%1$strue\">Avançada</a>"
  Upload Testing: "Teste de carregamentos"
 msg_subject_2fa: "Autenticação de dois fatores"
 msg_template_2fa:
  pt-BR: |
   <center><p>Olá, %s.<br /><br />
-  Seu código de autenticação de dois fatores para efetuar login no front-end phpMussel:</p>
+  Seu código de autenticação de dois fatores para efetuar login no front-end do phpMussel:</p>
   <h1>%s</h1>
   <p>Este código expira em 10 minutos.</p></center>
  pt-PT: |
@@ -602,49 +602,49 @@ previewer:
  Years: "Anos"
 response:
  Account successfully created: "Conta criada com sucesso!"
- Account successfully deleted: "Conta deletada com sucesso!"
- An account with that username already exists: "Uma conta com esse nome já existe!"
+ Account successfully deleted: "Conta excluída com sucesso!"
+ An account with that username already exists: "Já existe uma conta com esse nome de usuário!"
  Configuration successfully updated: "Configuração atualizada com sucesso."
  Corrupted file: {"pt-BR": "Arquivo corrompido!", "pt-PT": "Ficheiro corrompido!"}
- Failed to create: "Criação falhada!"
- Failed to delete: "Eliminação falhada!"
- Failed to restore: "Falha ao restaurar"
+ Failed to create: "Falha ao criar!"
+ Failed to delete: "Falha ao excluir!"
+ Failed to restore: "Falha ao restaurar!"
  Failed to update configuration: "Falha ao atualizar a configuração!"
- Failed to update: "Atualização falhada!"
+ Failed to update: "Falha ao atualizar!"
  Failed: "Falhou"
- File successfully deleted: {"pt-BR": "Arquivo deletado com sucesso!", "pt-PT": "Ficheiro deletado com sucesso!"}
- File successfully restored: {"pt-BR": "Arquivo restaurado com sucesso!", "pt-PT": "Ficheiroo restaurado com sucesso!"}
+ File successfully deleted: {"pt-BR": "Arquivo excluído com sucesso!", "pt-PT": "Ficheiro eliminado com sucesso!"}
+ File successfully restored: {"pt-BR": "Arquivo restaurado com sucesso!", "pt-PT": "Ficheiro restaurado com sucesso!"}
  Incorrect 2FA code entered: "Código 2FA incorreto inserido. Autenticação falhou."
  Incorrect quarantine key: "Chave de quarentena incorreta!"
  Invalid password: "Falha no login! Senha inválida!"
- Maximum number of login attempts exceeded: "Número máximo de tentativas de login foi excedido; Acesso negado."
- Password field empty: "Entrada de senha vazio!"
+ Maximum number of login attempts exceeded: "Número máximo de tentativas de login excedido; acesso negado."
+ Password field empty: "Campo de senha vazio!"
  Password successfully updated: "Senha atualizada com sucesso!"
  Permissions not adequate to perform asynchronous requests:
-  pt-BR: "Permissões não adequadas para executar solicitações assíncronas. Tente fazer o login novamente."
-  pt-PT: "Permissões não adequadas para executar pedidos assíncronos. Tente fazer o login novamente."
+  pt-BR: "Permissões insuficientes para executar solicitações assíncronas. Tente fazer login novamente."
+  pt-PT: "Permissões insuficientes para executar pedidos assíncronos. Tente iniciar sessão novamente."
  Please enter a valid quarantine key: "Por favor, insira uma chave de quarentena válida."
- Statistics cleared: "Estatísticas apagadas."
+ Statistics cleared: "Estatísticas limpas."
  Successfully authenticated: "Autenticado com sucesso."
  That account doesn_t exist: "Essa conta não existe."
- Unable to send two-factor authentication code because an email event handler isn_t available: "Não foi possível enviar o código de autenticação de dois fatores porque um manipulador de eventos de e-mail não está disponível!"
+ Unable to send two-factor authentication code because an email event handler isn_t available: "Não foi possível enviar o código de autenticação de dois fatores porque não há um manipulador de eventos de e-mail disponível!"
  Username doesn_t exist:
   pt-BR: "Falha no login! Esse usuário não existe!"
   pt-PT: "Falha no início de sessão! Esse utilizador não existe!"
  Username field empty:
-  pt-BR: "Entrada de nome de usuário vazio!"
-  pt-PT: "Entrada de nome de utilizador vazio!"
+  pt-BR: "Campo de nome de usuário vazio!"
+  pt-PT: "Campo de nome de utilizador vazio!"
  _No: "Não"
  _Yes: "Sim"
 Signature information: !lazy
  key_CVE: "Assinaturas que tratam de CVEs (Vulnerabilidades e Exposições Comuns)."
- key_Chameleon: "Assinaturas que tratam de "ataques de camaleão"."
+ key_Chameleon: "Assinaturas que tratam de \"ataques de camaleão\"."
  key_FN:
-  pt-BR: "Assinaturas que trabalham com os nomes de arquivos (em oposição ao conteúdo dos arquivos)."
-  pt-PT: "Assinaturas que trabalham com os nomes de ficheiros (em oposição ao conteúdo dos ficheiros)."
+  pt-BR: "Assinaturas que trabalham com nomes de arquivos (em oposição ao conteúdo dos arquivos)."
+  pt-PT: "Assinaturas que trabalham com nomes de ficheiros (em oposição ao conteúdo dos ficheiros)."
  key_Fake:
-  pt-BR: "Detecções são falsas, variantes maliciosas de entidades benignas (softwares, scripts, etc.)."
-  pt-PT: "Deteções são falsas, variantes maliciosas de entidades benignas (softwares, scripts, etc.)."
+  pt-BR: "As detecções são falsas variantes maliciosas de entidades benignas (software, scripts, etc.)."
+  pt-PT: "As deteções são falsas variantes maliciosas de entidades benignas (software, scripts, etc.)."
  key_HEUR: "Assinaturas derivadas de dados heurísticos."
  key_META:
   pt-BR: "Assinaturas que trabalham com metadados de arquivos (em oposição aos dados dos arquivos)."
@@ -652,14 +652,14 @@ Signature information: !lazy
  key_Other: "Não identificado ou outro."
  key_Other_Metadata: "Nenhum metadado disponível."
  key_Suspect:
-  pt-BR: "Detecções são suspeitas, mas não confirmadas (podem envolver combinações de vários identificadores)."
-  pt-PT: "Deteções são suspeitas, mas não confirmadas (podem envolver combinações de vários identificadores)."
+  pt-BR: "As detecções são suspeitas, mas não confirmadas (podem envolver combinações de vários identificadores)."
+  pt-PT: "As deteções são suspeitas, mas não confirmadas (podem envolver combinações de vários identificadores)."
  key_Testfile:
-  pt-BR: "Assinaturas para arquivos de teste (ou seja, não detecções maliciosas)."
-  pt-PT: "Assinaturas para ficheiros de teste (ou seja, não deteções maliciosas)."
+  pt-BR: "Assinaturas para arquivos de teste (ou seja, não são detecções maliciosas)."
+  pt-PT: "Assinaturas para ficheiros de teste (ou seja, não são deteções maliciosas)."
  key_Total: "Total de assinaturas ativas."
- key_VT: "Assinaturas incluindo ou baseadas em dados do Virus Total."
- key_Werewolf: "Assinaturas que tratam de "ataques de lobisomens"."
+ key_VT: "Assinaturas que incluem ou se baseiam em dados do VirusTotal."
+ key_Werewolf: "Assinaturas que tratam de \"ataques de lobisomem\"."
  sub_Classes:
   pt-BR: "Contar por classe de arquivo de assinatura"
   pt-PT: "Contar por classe de ficheiro de assinatura"
@@ -670,56 +670,56 @@ Signature information: !lazy
   pt-BR: "Contar por infecção ou tipo de malware"
   pt-PT: "Contar por infeção ou tipo de malware"
  sub_SigTypes: "Contar por metadados de assinatura"
- sub_Targets: "Contar por vetor alvejados"
- sub_Vendors: "Contar por o fornecedor ou fonte de assinatura"
+ sub_Targets: "Contar por vetor visado"
+ sub_Vendors: "Contar por fornecedor ou fonte de assinatura"
  xkey: "Identificado como \"%s\"."
 state_quarantine:
- - {"pt-BR": "Atualmente existe %s arquivo em quarentena.", "pt-PT": "Atualmente existe %s ficheiro em quarentena."}
- - {"pt-BR": "Atualmente existem %s arquivos em quarentena.", "pt-PT": "Atualmente existem %s ficheiros em quarentena."}
+ - {"pt-BR": "Atualmente há %s arquivo em quarentena.", "pt-PT": "Atualmente existe %s ficheiro em quarentena."}
+ - {"pt-BR": "Atualmente há %s arquivos em quarentena.", "pt-PT": "Atualmente existem %s ficheiros em quarentena."}
 tip:
- 2FA Sent: "Um e-mail contendo um código de autenticação de dois fatores foi enviado para o seu endereço de e-mail. Por favor, confirme este código abaixo para obter acesso ao front-end. Se você não recebeu este e-mail, tente fazer logout, aguarde 10 minutos, e faça login novamente para receber um novo e-mail contendo um novo código."
+ 2FA Sent: "Um e-mail contendo um código de autenticação de dois fatores foi enviado para o seu endereço de e-mail. Confirme este código abaixo para obter acesso ao front-end. Se você não recebeu este e-mail, tente sair, aguarde 10 minutos e faça login novamente para receber um novo e-mail contendo um novo código."
  Accounts:
-  pt-BR: "A página de contas permite que você controle quem pode acessar o phpMussel front-end."
-  pt-PT: "A página de contas permite que controle quem pode aceder ao front-end do phpMussel."
+  pt-BR: "A página de contas permite que você controle quem pode acessar o front-end do phpMussel."
+  pt-PT: "A página de contas permite controlar quem pode aceder ao front-end do phpMussel."
  Cache Data:
-  pt-BR: "Aqui você pode rever o conteúdo do cache."
+  pt-BR: "Aqui você pode revisar o conteúdo do cache."
   pt-PT: "Aqui pode rever o conteúdo da cache."
  Configuration: "A página de configuração permite que você modifique a configuração do phpMussel a partir do front-end."
  Glossary:
-  pt-BR: "O glossário descreve alguns dos termos usados pelo phpMussel, para ajudar a esclarecer o significado pretendido no contexto em que são usados."
-  pt-PT: "O glossário descreve alguns dos termos utilizados pelo phpMussel, para ajudar a esclarecer o significado pretendido no contexto em que são utilizados."
+  pt-BR: "O glossário descreve alguns dos termos usados pelo phpMussel para ajudar a esclarecer o significado pretendido no contexto em que são usados."
+  pt-PT: "O glossário descreve alguns dos termos utilizados pelo phpMussel para ajudar a esclarecer o significado pretendido no contexto em que são utilizados."
  Greeting: "Olá, %s."
- Home: "Esta é a página principal do phpMussel front-end. Selecione um link no menu de navegação à esquerda para continuar."
+ Home: "Esta é a página inicial do front-end do phpMussel. Selecione um link no menu de navegação à esquerda para continuar."
  Logs:
-  pt-BR: "Selecionar um arquivo de log da lista abaixo para visualizar o conteúdo desse arquivo de log."
-  pt-PT: "Selecionar um ficheiro de log da lista abaixo para visualizar o conteúdo desse ficheiro de log."
- Quarantine is currently disabled: "Nota: A quarentena está atualmente desativada, mas pode ser ativada através da página de configuração."
+  pt-BR: "Selecione um arquivo de log da lista abaixo para visualizar o conteúdo desse arquivo de log."
+  pt-PT: "Selecione um ficheiro de log da lista abaixo para visualizar o conteúdo desse ficheiro de log."
+ Quarantine is currently disabled: "Nota: a quarentena está atualmente desativada, mas pode ser ativada através da página de configuração."
  Quarantine:
   pt-BR: "Esta página lista todos os arquivos atualmente em quarentena e facilita o gerenciamento desses arquivos."
-  pt-PT: "Esta página lista todos os ficheiros atualmente em quarentena e facilita a gestão destes ficheiros."
+  pt-PT: "Esta página lista todos os ficheiros atualmente em quarentena e facilita a gestão desses ficheiros."
  See the documentation:
-  pt-BR: "Consulte a <a href="{{Links.phpMussel.Docs Base Path}}readme.pt.md\#user-content-SECTION5" hreflang="pt" rel="noopener external"><span class=\"navicon documentation\"></span>documentação</a> para obter informações sobre as várias diretivas de configuração e seus objetivos."
-  pt-PT: "Consulte a <a href="{{Links.phpMussel.Docs Base Path}}readme.pt.md\#user-content-SECTION5" hreflang="pt" rel="noopener external"><span class=\"navicon documentation\"></span>documentação</a> para obter informações sobre as várias diretivas de configuração e os seus objetivos."
+  pt-BR: "Consulte a <a href=\"{{Links.phpMussel.Docs Base Path}}readme.pt.md\#user-content-SECTION5\" hreflang=\"pt\" rel=\"noopener external\"><span class=\"navicon documentation\"></span>documentação</a> para obter informações sobre as várias diretivas de configuração e os seus propósitos."
+  pt-PT: "Consulte a <a href=\"{{Links.phpMussel.Docs Base Path}}readme.pt.md\#user-content-SECTION5\" hreflang=\"pt\" rel=\"noopener external\"><span class=\"navicon documentation\"></span>documentação</a> para obter informações sobre as várias diretivas de configuração e as suas finalidades."
  Signature Information: "A página de informações de assinaturas fornece algumas informações básicas sobre as origens e os tipos das assinaturas atualmente ativas."
- Statistics tracking is currently disabled: "Nota: O monitoramento de estatísticas está desativado atualmente, mas pode ser ativado através da página de configuração."
- Statistics: "Esta página mostra algumas estatísticas de uso básicas relativas à instalação do phpMussel."
+ Statistics tracking is currently disabled: "Nota: o acompanhamento de estatísticas está atualmente desativado, mas pode ser ativado através da página de configuração."
+ Statistics: "Esta página mostra algumas estatísticas básicas de uso relativas à instalação do phpMussel."
  Upload Testing:
-  pt-BR: "A página de teste de carregamentos contém um formulário padrão para carregando arquivos, permitindo que você teste se um arquivo seria normalmente bloqueado através phpMussel quando carregando."
-  pt-PT: "A página de teste de carregamentos contém um formulário padrão para carregando ficheiros, a permitir que teste se um ficheiro seria normalmente bloqueado através phpMussel quando carregando."
+  pt-BR: "A página de teste de carregamentos contém um formulário padrão de carregamento de arquivos, permitindo que você teste se um arquivo seria normalmente bloqueado pelo phpMussel ao carregá-lo."
+  pt-PT: "A página de teste de carregamentos contém um formulário padrão de carregamento de ficheiros, permitindo testar se um ficheiro seria normalmente bloqueado pelo phpMussel ao carregá-lo."
 warning: !lazy
- Cookies: "Nota: phpMussel usa um cookie para autenticar logins. Ao efetuar o login, você dá seu consentimento para que um cookie seja criado e armazenado pelo seu navegador."
- Extremely common passwords should be avoided: "Atenção: Senhas extremamente comuns devem ser evitadas."
- JavaScript required: "Atenção: Algumas funcionalidades do front-end requerem JavaScript. Para garantir que todo o front-end se comporte conforme o esperado, é recomendável ativar o JavaScript."
- Maintenance mode is enabled: "Atenção: O modo de manutenção está ativado!"
+ Cookies: "Nota: o phpMussel usa um cookie para autenticar logins. Ao efetuar o login, você concorda que um cookie seja criado e armazenado pelo seu navegador."
+ Extremely common passwords should be avoided: "Atenção: senhas extremamente comuns devem ser evitadas."
+ JavaScript required: "Atenção: algumas funcionalidades do front-end exigem JavaScript. Para garantir que todo o front-end se comporte conforme o esperado, é recomendável ativar o JavaScript."
+ Maintenance mode is enabled: "Atenção: o modo de manutenção está ativado!"
  No signature files are active:
-  pt-BR: "Atenção: Nenhum arquivo de assinaturas está ativo!"
-  pt-PT: "Atenção: Nenhum ficheiro de assinaturas está ativo!"
+  pt-BR: "Atenção: nenhum arquivo de assinatura está ativo!"
+  pt-PT: "Atenção: nenhum ficheiro de assinatura está ativo!"
  Proceeding will log out all users:
-  pt-BR: "Atenção: Todos os usuários serão desconectados se você continuar."
-  pt-PT: "Atenção: A sessão de todos os utilizadores será terminada se continuar."
+  pt-BR: "Atenção: continuar encerrará a sessão de todos os usuários."
+  pt-PT: "Atenção: continuar terminará a sessão de todos os utilizadores."
  This account is not using a valid password:
-  pt-BR: "Atenção: Esta conta não está usando uma senha válida!"
-  pt-PT: "Atenção: Esta conta não usa uma palavra-passe válida!"
+  pt-BR: "Atenção: esta conta não está usando uma senha válida!"
+  pt-PT: "Atenção: esta conta não está a utilizar uma palavra-passe válida!"
  Using the default password:
-  pt-BR: "Atenção: Usando a senha padrão!"
-  pt-PT: "Atenção: A utilizar a palavra-passe predefinida!"
+  pt-BR: "Atenção: usando a senha padrão!"
+  pt-PT: "Atenção: a utilizar a palavra-passe padrão!"
