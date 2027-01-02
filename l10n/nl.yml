@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Dutch language data (last modified: 2027.01.01).
+# This file: Dutch language data (last modified: 2027.01.02).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -198,7 +198,7 @@ field:
  vt_suspicion_level_heuristic_only: "Scan alleen bestanden met heuristisch gewicht.\nBestanden worden alleen gescand als ze een heuristisch gewicht hebben. Heuristisch gewicht kan afkomstig zijn van signaturen die bedoeld zijn om veelvoorkomende vingerafdrukken op te vangen die verband houden met een mogelijke infectie die niet noodzakelijk een infectie garandeert. De zoekopdracht kan in dergelijke gevallen dienen als second opinion voor resultaten die verdenking rechtvaardigen, maar verder geen zekerheid bieden."
 hints_logging_datetime: "Handige tip: u kunt datum-/tijdinformatie aan logbestandsnamen toevoegen met tijdelijke aanduidingen voor de tijdnotatie. Beschikbare tijdelijke aanduidingen voor de tijdnotatie worden weergegeven bij {{Links.ConfigRef.time_format}}."
 hints_pdo_dsn:
- FAQ.: "<em><a href=\"{{Links.phpMussel.Docs Base Path}}readme.nl.md\\#user-content-HOW_TO_USE_PDO\" hreflang=\"nl-NL\">Wat is een \"PDO DSN\"? Hoe kan ik PDO gebruiken met phpMussel?</a></em>"
+ FAQ.: "<em><a href=\"{{Links.phpMussel.Docs Base Path}}readme.nl.md\#user-content-HOW_TO_USE_PDO\" hreflang=\"nl-NL\">Wat is een \"PDO DSN\"? Hoe kan ik PDO gebruiken met phpMussel?</a></em>"
 hints_time_format: |
  <strong><em>Tijdelijke aanduiding – Uitleg – Voorbeeld gebaseerd op 2024-04-30T18:27:49+08:00.</em></strong><br />
  <code class="s">{yyyy}</code> – Het jaartal – Bijv., 2024.<br />
@@ -415,7 +415,7 @@ tip:
  Logs: "Selecteer een logbestand uit de onderstaande lijst om de inhoud van dat logbestand te bekijken."
  Quarantine is currently disabled: "Let op: quarantaine is momenteel uitgeschakeld, maar kan via de configuratiepagina worden ingeschakeld."
  Quarantine: "Deze pagina bevat een lijst van alle bestanden die momenteel in quarantaine staan en vergemakkelijkt het beheer van die bestanden."
- See the documentation: "Zie de <a href=\"{{Links.phpMussel.Docs Base Path}}readme.nl.md\\#user-content-SECTION5\" hreflang=\"nl-NL\" rel=\"noopener external\"><span class=\\\"navicon documentation\\\"></span>documentatie</a> voor informatie over de verschillende configuratierichtlijnen en hun doeleinden."
+ See the documentation: "Zie de <a href=\"{{Links.phpMussel.Docs Base Path}}readme.nl.md\#user-content-SECTION5\" hreflang=\"nl-NL\" rel=\"noopener external\"><span class=\"navicon documentation\"></span>documentatie</a> voor informatie over de verschillende configuratierichtlijnen en hun doeleinden."
  Signature Information: "De pagina met signatuurinformatie biedt basisinformatie over de bronnen en typen van de momenteel actieve signaturen."
  Statistics tracking is currently disabled: "Let op: het bijhouden van statistieken is momenteel uitgeschakeld, maar kan via de configuratiepagina worden ingeschakeld."
  Statistics: "Deze pagina toont een aantal basisgebruiksstatistieken over uw phpMussel-installatie."

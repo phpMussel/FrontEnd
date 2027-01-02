@@ -198,7 +198,7 @@ field:
  vt_suspicion_level_heuristic_only: "Analizza solo i file con peso euristico.\nI file verranno scansionati solo se hanno un peso euristico. Il peso euristico può derivare da firme destinate a rilevare impronte digitali comuni associate a potenziali infezioni che non garantiscono necessariamente l'infezione. La richiesta, in questi casi, può servire a fornire una seconda opinione per risultati che giustificano il sospetto ma non forniscono alcuna certezza."
 hints_logging_datetime: "Consiglio utile: è possibile allegare informazioni su data/ora ai nomi dei file di log usando i segnaposto del formato ora. I segnaposto del formato ora disponibili sono mostrati in {{Links.ConfigRef.time_format}}."
 hints_pdo_dsn:
- FAQ.: "<em><a href=\"{{Links.phpMussel.Docs Base Path}}readme.it.md\\#user-content-HOW_TO_USE_PDO\" hreflang=\"it-IT\">Che cos'è un \"DSN PDO\"? Come si può usare PDO con phpMussel?</a></em>"
+ FAQ.: "<em><a href=\"{{Links.phpMussel.Docs Base Path}}readme.it.md\#user-content-HOW_TO_USE_PDO\" hreflang=\"it-IT\">Che cos'è un \"DSN PDO\"? Come si può usare PDO con phpMussel?</a></em>"
 hints_time_format: |
  <strong><em>Segnaposto – Spiegazione – Esempio basato sul 2024-04-30T18:27:49+08:00.</em></strong><br />
  <code class="s">{yyyy}</code> – L'anno – Per esempio, 2024.<br />
@@ -413,7 +413,7 @@ tip:
  Logs: "Selezionare un file di log dall'elenco riportato sotto per visualizzarne il contenuto."
  Quarantine is currently disabled: "Nota: la quarantena è attualmente disattivata, ma può essere attivata tramite la pagina di configurazione."
  Quarantine: "Questa pagina elenca tutti i file attualmente in quarantena e ne semplifica la gestione."
- See the documentation: "Vedere la <a href=\"{{Links.phpMussel.Docs Base Path}}readme.it.md\\#user-content-SECTION5\" hreflang=\"it-IT\" rel=\"noopener external\"><span class=\"navicon documentation\"></span>documentazione</a> per informazioni sulle varie direttive di configurazione e le loro finalità."
+ See the documentation: "Vedere la <a href=\"{{Links.phpMussel.Docs Base Path}}readme.it.md\#user-content-SECTION5\" hreflang=\"it-IT\" rel=\"noopener external\"><span class=\"navicon documentation\"></span>documentazione</a> per informazioni sulle varie direttive di configurazione e le loro finalità."
  Signature Information: "La pagina delle informazioni sulle firme fornisce alcune informazioni di base sulle origini e sui tipi delle firme attualmente attive."
  Statistics tracking is currently disabled: "Nota: il monitoraggio delle statistiche è attualmente disattivato, ma può essere attivato tramite la pagina di configurazione."
  Statistics: "Questa pagina mostra alcune statistiche di utilizzo di base relative all'installazione di phpMussel."
