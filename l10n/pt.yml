@@ -314,7 +314,9 @@ config:
  supplementary_cache_options_pdo_dsn:
   pt-BR: "Valor DSN do PDO. Padrão = \"mysql:dbname=phpmussel;host=localhost;port=3306\"."
   pt-PT: "Valor DSN do PDO. Predefinição = \"mysql:dbname=phpmussel;host=localhost;port=3306\"."
- supplementary_cache_options_pdo_password: "A senha do PDO."
+ supplementary_cache_options_pdo_password:
+  pt-BR: "A senha do PDO."
+  pt-PT: "A palavra-passe do PDO."
  supplementary_cache_options_pdo_username:
   pt-BR: "O nome de usuário do PDO."
   pt-PT: "O nome de utilizador do PDO."
